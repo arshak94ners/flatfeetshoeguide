@@ -104,7 +104,7 @@ ${womensWidthTable("en", WOMEN_HEAD)}
     crumbName: "Kids' Shoe Size Chart",
     date: DATE,
     title: "Kids' Shoe Size Chart by Foot Length (US, UK, EU, cm)",
-    description: "Kids' shoe size chart by foot length in inches and cm, with US, UK and EU sizes for toddlers, little kids and big kids, plus how much room to leave and how often to re-measure.",
+    description: "Kids' shoe size chart by foot length in inches and cm, with US, UK and EU sizes for toddlers, little kids and big kids, plus how much growing room to leave.",
     eyebrow: "Sizing tool",
     h1: "Kids' Shoe Size Chart by Foot Length: Toddler, Little Kid and Big Kid",
     lede: "Measure your child's foot in centimeters or inches, find the row, and you have their US, UK and EU size. Then add growing room, which matters more than the exact number.",
@@ -169,7 +169,7 @@ ${kidsTable("big", "en", KIDS_HEAD)}
     crumbName: "Women's to Men's Size Conversion",
     date: DATE,
     title: "Women's to Men's Shoe Size Conversion Chart (US, UK, EU)",
-    description: "Convert women's shoe sizes to men's and back: subtract 1.5 in US sizing. Full chart with UK and EU, plus how width changes when you switch, and why it helps wide flat feet.",
+    description: "Convert women's shoe sizes to men's and back: subtract 1.5 in US sizing. Full chart with UK and EU, and how width changes when you switch.",
     eyebrow: "Sizing tool",
     h1: "Women's to Men's Shoe Size Conversion Chart",
     lede: "In US sizing, a men's shoe is 1.5 sizes smaller than the women's shoe for the same foot. A women's 9 is a men's 7.5. UK and EU sizes don't change between men's and women's on most unisex charts.",
@@ -230,7 +230,7 @@ ${kidsTable("big", "en", KIDS_HEAD)}
     crumbName: "How to Measure Your Feet",
     date: DATE,
     title: "How to Measure Your Feet at Home: Length, Width and Arch",
-    description: "Measure your foot length, width and arch at home with paper, a pen and a ruler, then turn the numbers into your shoe size and width. Tips for flat feet and orthotics.",
+    description: "Measure your foot length, width and arch at home with paper, a pen and a ruler, then turn the numbers into your shoe size and width.",
     eyebrow: "Flat Feet Academy",
     h1: "How to Measure Your Feet at Home: Length, Width and Arch",
     lede: "You need a sheet of paper, a pen, a ruler and five minutes. You'll get your true length, your width letter, and a quick read on your arch type, which is more than most shoe store visits give you.",
@@ -671,7 +671,7 @@ ${womensWidthTable("ru", ["Размер US (жен.)", "Длина стопы", 
     crumbName: "Размеры детской обуви",
     date: DATE,
     title: "Размеры детской обуви по длине стопы в см: таблица US, UK, EU",
-    description: "Таблица размеров детской обуви по длине стопы в сантиметрах: американские, британские и европейские размеры для малышей, дошкольников и школьников, плюс сколько оставлять на вырост.",
+    description: "Размеры детской обуви по длине стопы в см: US, UK и EU для малышей, дошкольников и школьников, плюс сколько оставлять на вырост.",
     eyebrow: "Инструмент подбора размера",
     h1: "Размеры детской обуви по длине стопы: таблица US, UK и EU",
     lede: "Измерьте стопу ребёнка в сантиметрах, найдите строку — и вы знаете его размер по системам US, UK и EU. Затем добавьте запас на вырост: он важнее точного номера.",
@@ -910,7 +910,7 @@ ${footLengthTable("ru", ["Длина стопы", "EU", "RU (≈ EU − 1)", "US
     crumbName: "Lacing for Flat Feet",
     date: DATE,
     title: "How to Lace Shoes for Flat Feet: 5 Techniques That Help",
-    description: "Lacing techniques for flat feet: heel lock for heel slip, midfoot lockdown for arch support, wide forefoot lacing and window lacing for pressure points. Step by step.",
+    description: "Lacing techniques for flat feet: heel lock for heel slip, midfoot lockdown for arch support, wide forefoot and window lacing for pressure points.",
     eyebrow: "Flat Feet Academy",
     h1: "How to Lace Shoes for Flat Feet: 5 Techniques That Actually Help",
     lede: "Lacing is free and takes two minutes, and it changes how a shoe holds your foot more than most people expect. These five techniques fix the most common flat-foot fit problems: heel slip, a sloppy midfoot, a tight forefoot and pressure on top of the foot.",
@@ -1494,7 +1494,8 @@ ${footLengthTable("ru", ["Длина стопы", "EU", "RU (≈ EU − 1)", "US
   }
 ];
 
-// English head-to-head comparisons live in their own file.
+// More English guides and the head-to-head comparisons live in their own files.
+PAGES.push(...require("./reference-pages-guides2").PAGES);
 PAGES.push(...require("./reference-pages-compare").PAGES);
 
 // Translations: one file per language in scripts/reference-pages-i18n/,

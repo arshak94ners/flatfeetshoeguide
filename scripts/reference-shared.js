@@ -46,7 +46,10 @@ const SRC = {
   menzBack: ["https://pmc.ncbi.nlm.nih.gov/articles/PMC3828513/", "Menz et al. (2013), Rheumatology: Foot posture, foot function and low back pain (Framingham Foot Study)"],
   nielsenRun: ["https://pubmed.ncbi.nlm.nih.gov/23766439/", "Nielsen et al. (2014), British Journal of Sports Medicine: foot pronation and injury risk in novice runners"],
   ccohsStand: ["https://ccohs.gc.ca/oshanswers/ergonomics/standing/standing_basic.html", "CCOHS: Working in a Standing Position"],
-  ccohsMats: ["https://ccohs.gc.ca/oshanswers/ergonomics/mats.html", "CCOHS: Anti-fatigue Mats"]
+  ccohsMats: ["https://ccohs.gc.ca/oshanswers/ergonomics/mats.html", "CCOHS: Anti-fatigue Mats"],
+  powerstepLife: ["https://powerstep.com/blogs/news/what-to-expect-from-powerstep", "Powerstep: What to Expect from PowerStep (insole lifespan)"],
+  powerstepSigns: ["https://powerstep.com/blogs/news/4-signs-you-should-get-new-shoe-inserts", "Powerstep: 4 Signs You Should Get New Shoe Inserts"],
+  ccFlat: ["https://my.clevelandclinic.org/health/diseases/flat-feet-pes-planus", "Cleveland Clinic: Flat Feet (Pes Planus)"]
 };
 
 const WIDTH_CALC = (t) => `      </div>

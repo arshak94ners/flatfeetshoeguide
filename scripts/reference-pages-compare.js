@@ -305,6 +305,113 @@ ${SCORES_NOTE}`
       { q: "Is the New Balance 990 good for flat feet?", a: "It's a good everyday sneaker for wide, flat feet thanks to its stable midsole and width range, but it has less arch support than a dedicated stability shoe." },
       { q: "Do I need an insole with these shoes?", a: "Not always. If you overpronate noticeably or get arch pain, a semi-rigid insole adds the arch support neither shoe has built in." }
     ]
+  },
+
+  {
+    lang: "en",
+    path: "comparisons/powerstep-pinnacle-vs-sof-sole-insoles",
+    crumbs: [{ name: "Comparisons", path: "comparisons/" }],
+    crumbName: "Powerstep Pinnacle vs. Sof Sole Insoles",
+    date: DATE,
+    title: "Powerstep Pinnacle vs. Sof Sole Insoles for Flat Feet",
+    description: "Semi-rigid support or budget cushioning? How the Powerstep Pinnacle and Sof Sole Plantar Fasciitis insoles compare for flat feet, and who should buy which.",
+    eyebrow: "Comparison",
+    h1: "Powerstep Pinnacle vs. Sof Sole Plantar Fasciitis Insoles: Which Should You Buy?",
+    lede: "Both are popular first insoles for flat feet, and both cost far less than custom orthotics. The Pinnacle adds real arch structure under a cushioned top. Sof Sole is mainly cushioning, for the lowest price.",
+    sections: [
+      {
+        id: "verdict", h2: "Quick verdict",
+        html: `        <ul>
+          <li><strong>Choose the Powerstep Pinnacle</strong> if you want noticeable arch support for everyday wear, for mild to moderate flat feet.</li>
+          <li><strong>Choose Sof Sole</strong> if your flat feet are mild, your main issue is tired or sore heels, and you want the cheapest way to try an insole.</li>
+        </ul>`
+      },
+      {
+        id: "scores", h2: "Scores side by side",
+        html: `${scoreTable("powerstepPinnacle", "sofSole", "en", ["", "Powerstep Pinnacle", "Sof Sole"], ROWS)}
+${SCORES_NOTE}`
+      },
+      {
+        id: "how", h2: "How they work",
+        html: `        <p>The <strong>Pinnacle</strong> has a semi-rigid arch shell under a dual-layer cushioned top cover. It sits between a soft cushioned insole and a rigid orthotic like the <a href="/shoe-reviews/superfeet-green-review/">Superfeet GREEN</a> (7 for stability, 7 for cushioning).</p>
+        <p><strong>Sof Sole</strong> uses a foam base with gel at the heel and arch and a moderate arch bump. It cushions rather than corrects (5 for stability, 7.5 for cushioning).</p>`
+      },
+      {
+        id: "practical", h2: "Price, lifespan and fit",
+        html: `        <ul>
+          <li><strong>Price:</strong> Sof Sole is the cheaper of the two (9 for value vs. 8).</li>
+          <li><strong>Lifespan:</strong> the Pinnacle's shell keeps its shape longer, but its soft top cover compresses over time (6.5 for durability). Sof Sole's foam and gel compress sooner (5.5). See <a href="/guides/how-long-do-insoles-last/">how long insoles last</a>.</li>
+          <li><strong>Fit:</strong> both are trim-to-fit and replace your shoe's factory insole.</li>
+          <li><strong>Break-in:</strong> the Pinnacle may need a few days to get used to. See <a href="/guides/how-to-break-in-orthotics/">how to break in orthotics</a>.</li>
+        </ul>
+        <p>Full reviews: <a href="/shoe-reviews/powerstep-pinnacle-review/">Powerstep Pinnacle</a> and <a href="/shoe-reviews/sof-sole-plantar-fasciitis-insoles-review/">Sof Sole</a>. Need firmer support? See <a href="/comparisons/superfeet-green-vs-powerstep-pinnacle/">Superfeet GREEN vs. Powerstep Pinnacle</a>.</p>`
+      }
+    ],
+    shop: {
+      h2: "Check current prices",
+      ids: [["powerstepPinnacle", "Semi-rigid support"], ["sofSole", "Budget cushioning"]],
+      all: ["/best-insoles-for-flat-feet/", "See every pick in Best Insoles for Flat Feet &rarr;"]
+    },
+    faq: [
+      { q: "Is Powerstep Pinnacle better than Sof Sole for flat feet?", a: "For arch support, yes: its semi-rigid shell holds the arch better. Sof Sole is mainly cushioning and suits mild flat feet or a tight budget." },
+      { q: "Which is better for plantar fasciitis?", a: "Many people do better with the Pinnacle's firmer arch support, which reduces strain on the plantar fascia. Sof Sole's gel heel cushioning can ease heel pain for milder cases. Neither replaces medical care for persistent pain." },
+      { q: "Which lasts longer?", a: "The Powerstep Pinnacle, thanks to its semi-rigid shell. Sof Sole's foam and gel compress faster with daily use." },
+      { q: "Do I need to remove my shoe's insole?", a: "Yes, for both. They're full-length insoles designed to replace the factory insole." }
+    ]
+  },
+
+  {
+    lang: "en",
+    path: "comparisons/asics-gel-kayano-vs-hoka-bondi",
+    crumbs: [{ name: "Comparisons", path: "comparisons/" }],
+    crumbName: "ASICS Gel-Kayano vs. Hoka Bondi",
+    date: DATE,
+    title: "ASICS Gel-Kayano vs. Hoka Bondi for Flat Feet",
+    description: "Firm stability or maximum cushioning? How the ASICS Gel-Kayano and Hoka Bondi compare for flat feet: support, cushioning, fit, price and who should buy which.",
+    eyebrow: "Comparison",
+    h1: "ASICS Gel-Kayano vs. Hoka Bondi: Which Is Better for Flat Feet?",
+    lede: "Both are premium, well-cushioned shoes, but they solve different problems. The Gel-Kayano is one of the most structured stability shoes you can buy. The Bondi is about maximum cushioning on a wide, stable base.",
+    sections: [
+      {
+        id: "verdict", h2: "Quick verdict",
+        html: `        <ul>
+          <li><strong>Choose the ASICS Gel-Kayano</strong> if your arch collapses noticeably, softer stability shoes haven't been enough, or you run higher mileage.</li>
+          <li><strong>Choose the Hoka Bondi</strong> if hard floors are your main problem and you want the softest, most cushioned shoe for walking and standing.</li>
+        </ul>`
+      },
+      {
+        id: "scores", h2: "Scores side by side",
+        html: `${scoreTable("asicsGelKayano", "hokaBondi", "en", ["", "ASICS Gel-Kayano", "Hoka Bondi"], ROWS)}
+${SCORES_NOTE}`
+      },
+      {
+        id: "support", h2: "Support",
+        html: `        <p>The <strong>Gel-Kayano</strong> uses a firmer, more traditional structure on the inner side of the midsole (9.5 for stability, among the highest on the site). It's built for moderate to severe overpronation and can feel like too much for mild, flexible flat feet.</p>
+        <p>The <strong>Bondi</strong> has no dedicated stability system. A very wide platform keeps its tall stack stable (7 for stability), but the support is softer and less targeted.</p>`
+      },
+      {
+        id: "feel", h2: "Cushioning, fit and price",
+        html: `        <ul>
+          <li><strong>Cushioning:</strong> both are well cushioned. The Bondi is softer (9.5 vs. 8.5).</li>
+          <li><strong>Fit:</strong> the Kayano's midfoot runs a little narrow; it comes in standard and wide. The Bondi comes in standard and wide too. Check the <a href="/shoe-width-chart/">shoe width chart</a>.</li>
+          <li><strong>Drop:</strong> about 10 mm on the Kayano. The Bondi is a tall-stack shoe on a wide base.</li>
+          <li><strong>Price:</strong> the Kayano is the more expensive of the two.</li>
+          <li><strong>Durability:</strong> the Kayano scores 8.5, the Bondi 7.5.</li>
+        </ul>
+        <p>Full reviews: <a href="/shoe-reviews/asics-gel-kayano-review/">ASICS Gel-Kayano</a> and <a href="/shoe-reviews/hoka-bondi-review/">Hoka Bondi</a>. Want something gentler than the Kayano? See <a href="/comparisons/brooks-adrenaline-gts-vs-asics-gel-kayano/">Brooks Adrenaline GTS vs. ASICS Gel-Kayano</a>.</p>`
+      }
+    ],
+    shop: {
+      h2: "Check current prices",
+      ids: [["asicsGelKayano", "Firm stability"], ["hokaBondi", "Maximum cushioning"]],
+      all: ["/best-shoes-for-overpronation/", "See every pick in Best Shoes for Overpronation &rarr;"]
+    },
+    faq: [
+      { q: "Is the ASICS Gel-Kayano or Hoka Bondi better for flat feet?", a: "For noticeable arch collapse and overpronation, the Gel-Kayano, which is one of the most structured stability shoes available. For long days on hard floors, the Bondi, for its maximal cushioning." },
+      { q: "Is the Hoka Bondi supportive enough for overpronation?", a: "For mild cases it can be, thanks to its wide base. For moderate to severe overpronation, a stability shoe like the Gel-Kayano gives more control." },
+      { q: "Which is better for running?", a: "The Gel-Kayano, especially at higher mileage. The Bondi is mostly chosen for walking and standing." },
+      { q: "Is the Gel-Kayano too firm for mild flat feet?", a: "It can be. For mild, flexible flat feet, a gentler stability shoe like the Brooks Adrenaline GTS is often more comfortable." }
+    ]
   }
 ];
 
