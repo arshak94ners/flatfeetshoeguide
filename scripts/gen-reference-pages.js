@@ -29,6 +29,7 @@ const REVIEWED = ctx.FFSG_PRODUCTS;
 
 const UI = {
   en: {
+    updated: "Updated",
     home: "Home", crumbsLabel: "Breadcrumb", onThisPage: "On this page", faq: "Frequently asked questions", faqToc: "FAQ", sources: "Sources",
     cta: "Check Price", newTab: " (opens in a new tab)",
     note: `Affiliate links: if you buy through them, I may earn a commission at no extra cost to you. See the <a href="/affiliate-disclosure/">affiliate disclosure</a>.`,
@@ -36,6 +37,7 @@ const UI = {
     bio: `I'm 32, based in Yerevan, Armenia, and I have grade 2 flat feet myself. Guides like this one combine that first-hand perspective with published medical and sizing sources, not clinical training. Read more <a href="/about/">about my approach</a>, or see my <a href="/medical-disclaimer/">medical disclaimer</a>.`
   },
   ru: {
+    updated: "Обновлено",
     home: "Главная", crumbsLabel: "Хлебные крошки", onThisPage: "На этой странице", faq: "Частые вопросы", faqToc: "Вопросы и ответы", sources: "Источники",
     cta: "Узнать цену", newTab: " (открывается в новой вкладке)",
     note: `Партнёрские ссылки: если вы покупаете по ним, я могу получить комиссию без дополнительных затрат для вас. Подробнее — в <a href="/ru/affiliate-disclosure/">раскрытии партнёрских связей</a>.`,
@@ -45,6 +47,7 @@ const UI = {
   // cta/newTab/note match scripts/add-shop-blocks.js; author boxes match the
   // existing translated pages.
   uk: {
+    updated: "Оновлено",
     home: "Головна", crumbsLabel: "Навігаційний ланцюжок", onThisPage: "На цій сторінці", faq: "Часті запитання", faqToc: "Часті запитання", sources: "Джерела",
     cta: "Дізнатися ціну", newTab: " (відкриється в новій вкладці)",
     note: `Партнерські посилання: якщо ви купуєте за ними, я можу отримати комісію без додаткових витрат для вас. Докладніше — у <a href="/uk/affiliate-disclosure/">розкритті партнерських зв'язків</a>.`,
@@ -52,6 +55,7 @@ const UI = {
     bio: `Мені 32 роки, я живу в Єревані, Вірменія, і сам маю плоскостопість 2 ступеня. Цей гід поєднує мій власний досвід з опублікованими медичними джерелами та даними про розміри, а не з клінічною освітою. Читайте більше <a href="/uk/about/">про мій підхід</a> або ознайомтеся з <a href="/uk/medical-disclaimer/">медичним застереженням</a>.`
   },
   hy: {
+    updated: "Թարմացվել է",
     home: "Գլխավոր", crumbsLabel: "Նավիգացիա", onThisPage: "Այս էջում", faq: "Հաճախակի տրվող հարցեր", faqToc: "Հաճախակի հարցեր", sources: "Աղբյուրներ",
     cta: "Տեսնել գինը", newTab: " (բացվում է նոր ներդիրում)",
     note: `Աֆիլիեյթ հղումներ. եթե գնում եք դրանցով, ես կարող եմ կոմիսիոն ստանալ՝ առանց ձեզ համար լրացուցիչ ծախսի։ Տեսեք <a href="/hy/affiliate-disclosure/">աֆիլիեյթ բացահայտումը</a>։`,
@@ -59,6 +63,7 @@ const UI = {
     bio: `Ես 32 տարեկան եմ, ապրում եմ Երևանում, Հայաստան, և ինքս ունեմ 2-րդ աստիճանի տափակ ոտքեր։ Այս ուղեցույցը համադրում է իմ անձնական փորձը հրապարակված բժշկական աղբյուրների և չափսերի տվյալների հետ, ոչ թե կլինիկական պատրաստվածություն։ Կարդացեք ավելին <a href="/hy/about/">իմ մոտեցման մասին</a>, կամ տեսեք իմ <a href="/hy/medical-disclaimer/">բժշկական հրաժարումը</a>։`
   },
   kk: {
+    updated: "Жаңартылған",
     home: "Басты бет", crumbsLabel: "Навигация", onThisPage: "Бұл бетте", faq: "Жиі қойылатын сұрақтар", faqToc: "Жиі сұрақтар", sources: "Дереккөздер",
     cta: "Бағасын көру", newTab: " (жаңа бетте ашылады)",
     note: `Серіктестік сілтемелер: олар арқылы сатып алсаңыз, мен сізге қосымша шығынсыз комиссия алуым мүмкін. <a href="/kk/affiliate-disclosure/">Серіктестік ашықтығын</a> қараңыз.`,
@@ -66,6 +71,7 @@ const UI = {
     bio: `Мен 32 жастамын, Ереван, Армения қаласында тұрамын, және өзімде 2-дәрежелі жалпақ табан бар. Бұл нұсқаулық менің жеке тәжірибемді жарияланған медициналық дереккөздермен және өлшем деректерімен біріктіреді, клиникалық дайындыққа емес. <a href="/kk/about/">Тәсілім туралы</a> толығырақ оқыңыз, немесе <a href="/kk/medical-disclaimer/">медициналық ескертуімді</a> қараңыз.`
   },
   uz: {
+    updated: "Yangilangan",
     home: "Bosh sahifa", crumbsLabel: "Navigatsiya", onThisPage: "Ushbu sahifada", faq: "Ko'p so'raladigan savollar", faqToc: "Savollar", sources: "Manbalar",
     cta: "Narxni ko'rish", newTab: " (yangi oynada ochiladi)",
     note: `Hamkorlik havolalari: ular orqali xarid qilsangiz, sizga qo'shimcha xarajatsiz komissiya olishim mumkin. <a href="/uz/affiliate-disclosure/">Hamkorlik oshkoraligini</a> ko'ring.`,
@@ -202,6 +208,7 @@ ${crumbs.map((b, i) => (i === crumbs.length - 1 ? `      <li>${b.name}</li>` : `
       <div class="article-body">
         <p class="eyebrow">${page.eyebrow}</p>
         <h1>${page.h1}</h1>
+        <p class="muted">${ui.updated} <time datetime="${page.date}">${new Date(page.date + "T00:00:00Z").toLocaleDateString(page.lang, { month: "long", year: "numeric", timeZone: "UTC" })}</time> &middot; <a href="/${home}about/">Arshak Nersisyan</a></p>
         <p class="lede">${page.lede}</p>
 
         <div class="toc">
@@ -288,6 +295,51 @@ ${pages.map((p) => `            <li><a href="/${p.path}/">${p.crumbName}</a></li
   fs.writeFileSync(file, crlf ? html.replace(/\n/g, "\r\n") : html);
 }
 
+// ---------- Homepages ----------
+// Each language's homepage gets a section linking its reference pages, before
+// </main>, between <!-- ref-home --> markers (rewritten every run).
+const HOME = {
+  en: ["Free tools &amp; guides", "Size charts, calculators and answers", "Tool", "Guide"],
+  ru: ["Бесплатные инструменты и гиды", "Таблицы размеров, калькуляторы и ответы", "Инструмент", "Гид"],
+  uk: ["Безкоштовні інструменти й гіди", "Таблиці розмірів, калькулятори та відповіді", "Інструмент", "Гід"],
+  hy: ["Անվճար գործիքներ և ուղեցույցներ", "Չափսերի աղյուսակներ, հաշվիչներ և պատասխաններ", "Գործիք", "Ուղեցույց"],
+  kk: ["Тегін құралдар мен нұсқаулықтар", "Өлшем кестелері, калькуляторлар және жауаптар", "Құрал", "Нұсқаулық"],
+  uz: ["Bepul vositalar va qo'llanmalar", "O'lcham jadvallari, kalkulyatorlar va javoblar", "Vosita", "Qo'llanma"]
+};
+
+function updateHomepage(lang) {
+  const file = path.join(ROOT, lang === "en" ? "" : lang, "index.html");
+  const pages = PAGES.filter((p) => p.lang === lang);
+  if (!pages.length || !fs.existsSync(file)) return;
+  let html = fs.readFileSync(file, "utf8");
+  const crlf = html.includes("\r\n");
+  if (crlf) html = html.replace(/\r\n/g, "\n");
+  html = html.replace(/\n*<!-- ref-home -->[\s\S]*?<!-- \/ref-home -->\n*/, "\n\n");
+  const [eyebrow, h2, toolTag, guideTag] = HOME[lang];
+  // Tools first, then guides, in data order.
+  const sorted = [...pages.filter((p) => !p.path.includes("guides/")), ...pages.filter((p) => p.path.includes("guides/"))];
+  const block = `<!-- ref-home -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">${eyebrow}</p>
+        <h2>${h2}</h2>
+      </div>
+      <div class="grid grid-3">
+${sorted.map((p) => `        <a class="category-card" href="/${p.path}/">
+          <span class="tag">${p.path.includes("guides/") ? guideTag : toolTag}</span>
+          <h3>${p.crumbName}</h3>
+        </a>`).join("\n")}
+      </div>
+    </div>
+  </section>
+<!-- /ref-home -->`;
+  const end = html.lastIndexOf("</main>");
+  if (end < 0) throw new Error(`${file}: no </main>`);
+  html = `${html.slice(0, end).replace(/\n*$/, "\n\n")}${block}\n\n${html.slice(end)}`;
+  fs.writeFileSync(file, crlf ? html.replace(/\n/g, "\r\n") : html);
+}
+
 const only = process.argv[2];
 for (const page of PAGES) if (!only || page.path === only) renderPage(page);
-if (!only) for (const lang of Object.keys(UI)) updateSitemap(lang);
+if (!only) for (const lang of Object.keys(UI)) { updateSitemap(lang); updateHomepage(lang); }

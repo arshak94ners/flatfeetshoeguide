@@ -10,6 +10,8 @@
  *   a photo strip of the page's picks under the table of contents, an id on
  *   every product card, and a copy of the card's buy button in its header.
  * - Guides in GUIDES below: a short "products that help" strip before the FAQ.
+ *   An entry can name another page with `path` (e.g. "foot-pain") and a
+ *   different insertion point with `before` (the HTML the block goes in front of).
  * - Homepages: the flagship's top three picks under the hero.
  *
  * Roundup labels and buttons are read from each page, so they are already in
@@ -136,6 +138,37 @@ function roundup(file, lang) {
 // ids: [product id, label per language]. all: the roundup to point to.
 // English names the roundup in its link; translations use UI.seeAll.
 const GUIDES = {
+  // Non-guide pages with high buying intent.
+  "size-chart": {
+    path: "shoe-size-conversion-chart",
+    h2: { en: "Supportive shoes sold in many sizes and widths", ru: "Поддерживающая обувь в разных размерах и полнотах", uk: "Підтримувальне взуття в різних розмірах і повнотах", hy: "Աջակցող կոշիկներ տարբեր չափսերով և լայնություններով", kk: "Әртүрлі өлшем мен кеңдіктегі тірек аяқ киім", uz: "Turli o'lcham va kenglikdagi tayanchli poyabzallar" },
+    ids: [
+      ["newBalance990", { en: "Narrow to extra wide", ru: "От узкой до очень широкой", uk: "Від вузької до дуже широкої", hy: "Նեղից մինչև հավելյալ լայն", kk: "Тардан өте кеңге дейін", uz: "Tordan juda kenggacha" }],
+      ["brooksAdrenaline", { en: "Stability, wide options", ru: "Стабилизация, широкие полноты", uk: "Стабілізація, широкі повноти", hy: "Կայունացնող, լայն տարբերակներ", kk: "Тұрақтандыратын, кең нұсқалар", uz: "Stabillik, keng variantlar" }],
+      ["hokaBondi", { en: "Max cushion, wide option", ru: "Максимальная амортизация", uk: "Максимальна амортизація", hy: "Առավելագույն մեղմացում", kk: "Барынша амортизация", uz: "Maksimal amortizatsiya" }]
+    ],
+    all: ["/best-shoes-for-flat-feet/", "Best Shoes for Flat Feet"]
+  },
+  "foot-pain": {
+    path: "foot-pain",
+    h2: { en: "Where to start for the most common pains", ru: "С чего начать при самой частой боли", uk: "З чого почати при найчастішому болю", hy: "Որտեղից սկսել ամենատարածված ցավերի դեպքում", kk: "Ең жиі ауырсынуда неден бастау керек", uz: "Eng ko'p uchraydigan og'riqlarda nimadan boshlash kerak" },
+    ids: [
+      ["brooksAdrenaline", { en: "Arch, shin &amp; knee pain", ru: "Боль в своде, голени и колене", uk: "Біль у склепінні, гомілці й коліні", hy: "Կամարի, սրունքի և ծնկի ցավ", kk: "Күмбез, сирақ және тізе ауыруы", uz: "Gumbaz, boldir va tizza og'rig'i" }],
+      ["tulisHeelCups", { en: "Heel pain", ru: "Боль в пятке", uk: "Біль у п'яті", hy: "Կրունկի ցավ", kk: "Өкше ауыруы", uz: "Tovon og'rig'i" }],
+      ["superfeetGreen", { en: "Arch support for any shoe", ru: "Супинатор для любой обуви", uk: "Підтримка склепіння для будь-якого взуття", hy: "Կամարային հենարան ցանկացած կոշիկի համար", kk: "Кез келген аяқ киімге табан салғыш", uz: "Har qanday poyabzal uchun gumbaz tayanchi" }]
+    ],
+    all: ["/best-shoes-for-plantar-fasciitis-and-flat-feet/", "Best Shoes for Plantar Fasciitis and Flat Feet"]
+  },
+  "shoe-and-foot-glossary": {
+    before: '<hr class="divider">',
+    h2: { en: "The terms in practice: three examples", ru: "Термины на практике: три примера", uk: "Терміни на практиці: три приклади", hy: "Տերմինները գործնականում՝ երեք օրինակ", kk: "Терминдер іс жүзінде: үш мысал", uz: "Atamalar amalda: uchta misol" },
+    ids: [
+      ["brooksAdrenaline", { en: "Stability shoe", ru: "Стабилизирующая обувь", uk: "Стабілізуюче взуття", hy: "Կայունացնող կոշիկ", kk: "Тұрақтандыратын аяқ киім", uz: "Stabillik poyabzali" }],
+      ["hokaBondi", { en: "Rocker sole, max cushion", ru: "Подошва-роккер, макс. амортизация", uk: "Підошва-рокер, макс. амортизація", hy: "Ռոքեր ներբան, առավելագույն մեղմացում", kk: "Рокер табан, барынша амортизация", uz: "Rocker taglik, maksimal amortizatsiya" }],
+      ["superfeetGreen", { en: "Rigid orthotic insole", ru: "Жёсткая ортопедическая стелька", uk: "Жорстка ортопедична устілка", hy: "Կոշտ օրթոպեդիկ ներդիր", kk: "Қатты ортопедиялық табан салғыш", uz: "Qattiq ortopedik taglik" }]
+    ],
+    all: ["/best-shoes-for-flat-feet/", "Best Shoes for Flat Feet"]
+  },
   "custom-vs-otc-orthotics": {
     h2: { en: "OTC insoles worth trying first" },
     ids: [["superfeetGreen", { en: "Firm, structured support" }], ["powerstepPinnacle", { en: "Semi-rigid, more cushion" }], ["sofSole", { en: "Budget starter insole" }]],
@@ -200,7 +233,7 @@ const GUIDES = {
 };
 
 function guide(slug, cfg, lang) {
-  const file = `${lang === "en" ? "" : `${lang}/`}guides/${slug}/index.html`;
+  const file = `${lang === "en" ? "" : `${lang}/`}${cfg.path || `guides/${slug}`}/index.html`;
   if (!exists(file)) return false;
   if (!cfg.h2[lang]) throw new Error(`${file}: no ${lang} text in GUIDES`);
   const picks = cfg.ids.map(([id, label]) => ({ ...product(id, lang), label: label[lang] }));
@@ -213,7 +246,14 @@ function guide(slug, cfg, lang) {
           ${pickList(picks)}
           <p class="shop-more"><a href="${allUrl}">${allText}</a></p>
         </aside>`;
-  const html = upsert(read(file), "guide", body, (h, b) => h.replace(/(\n\s*<h2 id="faq">)/, `\n${b}\n$1`));
+  // Goes on its own line in front of cfg.before (default: the FAQ heading) in <main>.
+  const before = cfg.before || '<h2 id="faq">';
+  const html = upsert(read(file), "guide", body, (h, b) => {
+    const at = h.indexOf(before, h.indexOf('<main id="main">'));
+    if (at < 0) return h;
+    const lineStart = h.lastIndexOf("\n", at);
+    return `${h.slice(0, lineStart)}\n${b}${h.slice(lineStart)}`;
+  });
   fs.writeFileSync(path.join(ROOT, file), html);
   return true;
 }

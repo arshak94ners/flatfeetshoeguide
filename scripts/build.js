@@ -367,6 +367,45 @@ function writeIfChanged(file, content, changed) {
 
 // ---------- main ----------
 
+// ---------- llms.txt ----------
+// A plain-text map of the English site for AI assistants (llmstxt.org format):
+// every indexable English page with its title and meta description, grouped.
+const LLMS_GROUPS = [
+  ["Best shoes for flat feet (roundups)", (p) => p.startsWith("best-")],
+  ["Sizing tools", (p) => /^(shoe-size-conversion-chart|shoe-width-chart|kids-shoe-size-chart|womens-to-mens-shoe-size-conversion|foot-length-to-shoe-size)\/$/.test(p)],
+  ["Interactive tools", (p) => /^(shoe-finder|foot-pain|compare|shoe-database)\/$/.test(p)],
+  ["Guides", (p) => p.startsWith("guides/")],
+  ["Shoe reviews", (p) => p.startsWith("shoe-reviews/")],
+  ["Comparisons", (p) => p.startsWith("comparisons/")],
+  ["About this site", (p) => /^(about|affiliate-disclosure|medical-disclaimer|contact)\/$/.test(p)]
+];
+
+function renderLlms(pages) {
+  const attr = (html, re) => ((html.match(re) || [])[1] || "").replace(/&amp;/g, "&").replace(/&mdash;/g, "—").replace(/&ndash;/g, "–").replace(/&rsquo;/g, "'").replace(/&quot;/g, '"');
+  const en = pages
+    .filter((p) => p.ctx.lang === config.defaultLang && p.ctx.relPath !== null && !p.noindex)
+    .map((p) => {
+      const html = fs.readFileSync(path.join(ROOT, p.ctx.rel), "utf8");
+      return { rel: p.ctx.relPath, title: attr(html, /<title>([^<]*)<\/title>/), desc: attr(html, /<meta name="description" content="([^"]*)"/) };
+    })
+    .sort((a, b) => a.rel.localeCompare(b.rel));
+  const sections = LLMS_GROUPS.map(([name, test]) => {
+    const items = en.filter((p) => test(p.rel));
+    return items.length ? `## ${name}\n\n${items.map((p) => `- [${p.title}](${config.siteUrl}/${p.rel}): ${p.desc}`).join("\n")}\n` : "";
+  }).filter(Boolean);
+  const langs = config.langs.filter((l) => l !== config.defaultLang).map((l) => `${config.langNames[l]} (${config.siteUrl}/${l}/)`).join(", ");
+  return `# Flat Feet Shoe Guide
+
+> Independent shoe and insole recommendations, sizing tools and plain-language guides for people with flat feet, low arches and overpronation. Written by Arshak Nersisyan, who has grade 2 flat feet. Recommendations are research-based (manufacturer specifications, published medical sources and verified buyer feedback), not clinical advice.
+
+- Product links go to Amazon and are affiliate links (Amazon Associates); see ${config.siteUrl}/affiliate-disclosure/.
+- Health content is general information, not medical advice; see ${config.siteUrl}/medical-disclaimer/.
+- The site is also available in ${langs}.
+- Generated from the site's pages by scripts/build.js; the full URL list is ${config.siteUrl}/sitemap.xml.
+
+${sections.join("\n")}`;
+}
+
 function build() {
   const files = walk(ROOT);
   const changed = [];
@@ -403,6 +442,7 @@ function build() {
   } catch (e) { /* not a git checkout: lastmod falls back to today */ }
   writeIfChanged("sitemap.xml", renderSitemap(pages), changed);
   writeIfChanged("_redirects", renderRedirects(pages, fs.readFileSync(path.join(ROOT, "_redirects"), "utf8").replace(/\r\n/g, "\n")), changed);
+  writeIfChanged("llms.txt", renderLlms(pages), changed);
 
   for (const w of warnings) console.warn("warning: " + w);
   if (CHECK) {

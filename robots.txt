@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+# AI assistants: a summary of this site is at https://flatfeetshoeguide.com/llms.txt
 Sitemap: https://flatfeetshoeguide.com/sitemap.xml
