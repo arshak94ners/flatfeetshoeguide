@@ -1494,6 +1494,9 @@ ${footLengthTable("ru", ["Длина стопы", "EU", "RU (≈ EU − 1)", "US
   }
 ];
 
+// English head-to-head comparisons live in their own file.
+PAGES.push(...require("./reference-pages-compare").PAGES);
+
 // Translations: one file per language in scripts/reference-pages-i18n/,
 // each exporting { PAGES } in the same shape as the pages above.
 const I18N = require("path").join(__dirname, "reference-pages-i18n");

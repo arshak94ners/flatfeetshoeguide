@@ -309,7 +309,8 @@ const HOME = {
 
 function updateHomepage(lang) {
   const file = path.join(ROOT, lang === "en" ? "" : lang, "index.html");
-  const pages = PAGES.filter((p) => p.lang === lang);
+  // Comparisons are listed on the comparisons index instead (updateComparisons).
+  const pages = PAGES.filter((p) => p.lang === lang && !p.path.includes("comparisons/"));
   if (!pages.length || !fs.existsSync(file)) return;
   let html = fs.readFileSync(file, "utf8");
   const crlf = html.includes("\r\n");
@@ -340,6 +341,35 @@ ${sorted.map((p) => `        <a class="category-card" href="/${p.path}/">
   fs.writeFileSync(file, crlf ? html.replace(/\n/g, "\r\n") : html);
 }
 
+// ---------- Comparisons index ----------
+// New comparisons go first in each language's /comparisons/ card grid,
+// between <!-- ref-compare --> markers (rewritten every run). The tag text
+// matches the existing cards on each index.
+const COMPARE_TAG = { en: "Comparison", ru: "Сравнение", uk: "Порівняння", hy: "Համեմատում", kk: "Салыстыру", uz: "Taqqoslash" };
+
+function updateComparisons(lang) {
+  const file = path.join(ROOT, lang === "en" ? "" : lang, "comparisons", "index.html");
+  const pages = PAGES.filter((p) => p.lang === lang && p.path.includes("comparisons/"));
+  if (!pages.length || !fs.existsSync(file)) return;
+  let html = fs.readFileSync(file, "utf8");
+  const crlf = html.includes("\r\n");
+  if (crlf) html = html.replace(/\r\n/g, "\n");
+  html = html.replace(/<!-- ref-compare -->[\s\S]*?<!-- \/ref-compare -->\n/, "");
+  const grid = '<div class="grid grid-3">\n';
+  const at = html.indexOf(grid, html.indexOf('<main id="main">'));
+  if (at < 0) throw new Error(`${file}: no card grid`);
+  const block = `<!-- ref-compare -->
+${pages.map((p) => `        <a class="category-card" href="/${p.path}/">
+          <span class="tag">${COMPARE_TAG[lang]}</span>
+          <h3>${p.crumbName}</h3>
+          <p class="muted">${p.description}</p>
+        </a>`).join("\n")}
+<!-- /ref-compare -->
+`;
+  html = html.slice(0, at + grid.length) + block + html.slice(at + grid.length);
+  fs.writeFileSync(file, crlf ? html.replace(/\n/g, "\r\n") : html);
+}
+
 const only = process.argv[2];
 for (const page of PAGES) if (!only || page.path === only) renderPage(page);
-if (!only) for (const lang of Object.keys(UI)) { updateSitemap(lang); updateHomepage(lang); }
+if (!only) for (const lang of Object.keys(UI)) { updateSitemap(lang); updateHomepage(lang); updateComparisons(lang); }

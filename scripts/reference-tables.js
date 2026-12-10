@@ -127,4 +127,25 @@ function footLengthTable(lang, head) {
   }));
 }
 
-module.exports = { mensWidthTable, womensWidthTable, kidsTable, womensToMensTable, footLengthTable, table };
+// Side-by-side review scores for two products in assets/js/products-data.js
+// (the same 0-10 scores their reviews show; Overall is their average).
+const REVIEWED = (() => {
+  const ctx = {};
+  const src = require("fs").readFileSync(require("path").join(__dirname, "..", "assets/js/products-data.js"), "utf8");
+  require("vm").runInNewContext(src.replace(/^var FFSG_PRODUCTS/m, "this.FFSG_PRODUCTS"), ctx);
+  return ctx.FFSG_PRODUCTS;
+})();
+const SCORE_KEYS = ["stability", "cushioning", "wideFoot", "value", "durability"];
+
+// rows: translated labels for [stability, cushioning, wideFoot, value, durability, overall]
+function scoreTable(a, b, lang, head, rows) {
+  const pa = REVIEWED[a], pb = REVIEWED[b];
+  if (!pa || !pb) throw new Error(`Unknown product ${pa ? b : a}`);
+  const avg = (p) => SCORE_KEYS.reduce((s, k) => s + p.scores[k], 0) / SCORE_KEYS.length;
+  const cellFor = (x, y) => (x > y ? `<strong>${dec(x, 1, lang)}</strong>` : dec(x, 1, lang));
+  const body = SCORE_KEYS.map((k, i) => [`<strong>${rows[i]}</strong>`, cellFor(pa.scores[k], pb.scores[k]), cellFor(pb.scores[k], pa.scores[k])]);
+  body.push([`<strong>${rows[5]}</strong>`, cellFor(avg(pa), avg(pb)), cellFor(avg(pb), avg(pa))]);
+  return table(head, body);
+}
+
+module.exports = { mensWidthTable, womensWidthTable, kidsTable, womensToMensTable, footLengthTable, scoreTable, table };
