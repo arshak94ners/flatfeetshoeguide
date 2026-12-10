@@ -1,0 +1,81 @@
+/*
+ * Shared pieces for the reference pages: the publish date, sources, and the
+ * calculator markup (labels passed in per language). Used by
+ * scripts/reference-pages-data.js (English and Russian) and the translations
+ * in scripts/reference-pages-i18n/.
+ */
+"use strict";
+
+const DATE = "2026-12-10";
+
+// The size calculator from /shoe-size-conversion-chart/ (assets/js/size-calculator.js),
+// with centimeters listed first for the foot-length pages.
+const SIZE_CALC = (t) => `      </div>
+      <div class="calculator">
+        <form id="size-calculator" class="calc-form">
+          <div class="calc-field">
+            <label for="calc-value">${t.value}</label>
+            <input type="number" id="calc-value" name="calc-value" step="any" min="1" max="60" inputmode="decimal" placeholder="${t.ph}" required>
+          </div>
+          <div class="calc-field">
+            <label for="calc-system">${t.system}</label>
+            <select id="calc-system" name="calc-system">
+              <option value="cm">${t.cm}</option>
+              <option value="eu">EU</option>
+              <option value="usM">${t.usM}</option>
+              <option value="usW">${t.usW}</option>
+              <option value="uk">UK</option>
+            </select>
+          </div>
+          <div class="calc-field">
+            <button class="btn btn-primary btn-block" type="submit">${t.go}</button>
+          </div>
+        </form>
+        <div id="calc-result" class="calc-result" aria-live="polite" hidden></div>
+      </div>
+      <div class="article-body">`;
+
+const SRC = {
+  brannock: ["https://lemelson.mit.edu/resources/charles-brannock", "Lemelson Center, MIT: Charles Brannock and the Brannock Device"],
+  bigfeet: ["https://www.2bigfeet.com/measure.php", "2bigfeet.com: inch-to-size chart for length and width"],
+  nikeKids: ["https://www.nike.com/size-fit/kids-footwear", "Nike: kids' footwear size chart"],
+  aaosKids: ["https://www.orthoinfo.org/en/diseases--conditions/flexible-flatfoot-in-children/", "AAOS OrthoInfo: Flexible Flatfoot in Children"],
+  aaosPcfd: ["https://www.orthoinfo.org/bodypart/foot-ankle/posterior-tibial-tendon-dysfunction/", "AAOS OrthoInfo: Progressive Collapsing Foot Deformity (Flatfoot)"],
+  hssPttd: ["https://www.hss.edu/health-library/conditions-and-treatments/list/posterior-tibial-tendon-dysfunction", "Hospital for Special Surgery: Posterior Tibial Tendon Dysfunction"],
+  aaosShin: ["https://www.orthoinfo.org/bodypart/kneelower-leg/shin-splints/", "AAOS OrthoInfo: Shin Splints"]
+};
+
+const WIDTH_CALC = (t) => `      </div>
+      <div class="calculator">
+        <form id="width-calculator" class="calc-form calc-form-wide">
+          <div class="calc-field">
+            <label for="wc-sex">${t.sex}</label>
+            <select id="wc-sex" name="wc-sex">
+              <option value="m">${t.men}</option>
+              <option value="w">${t.women}</option>
+            </select>
+          </div>
+          <div class="calc-field">
+            <label for="wc-unit">${t.unit}</label>
+            <select id="wc-unit" name="wc-unit">
+              <option value="cm">${t.cm}</option>
+              <option value="in">${t.inches}</option>
+            </select>
+          </div>
+          <div class="calc-field">
+            <label for="wc-length">${t.length}</label>
+            <input type="number" id="wc-length" name="wc-length" step="any" min="1" max="40" inputmode="decimal" placeholder="${t.lengthPh}" required>
+          </div>
+          <div class="calc-field">
+            <label for="wc-width">${t.width}</label>
+            <input type="number" id="wc-width" name="wc-width" step="any" min="1" max="20" inputmode="decimal" placeholder="${t.widthPh}" required>
+          </div>
+          <div class="calc-field">
+            <button class="btn btn-primary btn-block" type="submit">${t.go}</button>
+          </div>
+        </form>
+        <div id="wc-result" class="calc-result" aria-live="polite" hidden></div>
+      </div>
+      <div class="article-body">`;
+
+module.exports = { DATE, SRC, SIZE_CALC, WIDTH_CALC };

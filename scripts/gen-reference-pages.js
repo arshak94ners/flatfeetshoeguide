@@ -33,16 +33,63 @@ const UI = {
     cta: "Check Price", newTab: " (opens in a new tab)",
     note: `Affiliate links: if you buy through them, I may earn a commission at no extra cost to you. See the <a href="/affiliate-disclosure/">affiliate disclosure</a>.`,
     author: "Written by Arshak Nersisyan",
-    bio: `I'm 32, based in Yerevan, Armenia, and I have grade 2 flat feet myself. Guides like this one combine that first-hand perspective with published sources (listed above), not clinical training. Read more <a href="/about/">about my approach</a>, or see my <a href="/medical-disclaimer/">medical disclaimer</a>.`
+    bio: `I'm 32, based in Yerevan, Armenia, and I have grade 2 flat feet myself. Guides like this one combine that first-hand perspective with published medical and sizing sources, not clinical training. Read more <a href="/about/">about my approach</a>, or see my <a href="/medical-disclaimer/">medical disclaimer</a>.`
   },
   ru: {
     home: "Главная", crumbsLabel: "Хлебные крошки", onThisPage: "На этой странице", faq: "Частые вопросы", faqToc: "Вопросы и ответы", sources: "Источники",
     cta: "Узнать цену", newTab: " (открывается в новой вкладке)",
     note: `Партнёрские ссылки: если вы покупаете по ним, я могу получить комиссию без дополнительных затрат для вас. Подробнее — в <a href="/ru/affiliate-disclosure/">раскрытии партнёрских связей</a>.`,
     author: "Автор: Arshak Nersisyan",
-    bio: `Мне 32, я живу в Ереване, Армения, и у меня самого плоскостопие 2-й степени. Этот гид сочетает мой личный опыт с опубликованными источниками (они перечислены выше), а не с клинической подготовкой. Узнайте больше <a href="/ru/about/">о моём подходе</a> или посмотрите мой <a href="/ru/medical-disclaimer/">медицинский дисклеймер</a>.`
+    bio: `Мне 32, я живу в Ереване, Армения, и у меня самого плоскостопие 2-й степени. Этот гид сочетает мой личный опыт с опубликованными медицинскими источниками и данными о размерах, а не с клинической подготовкой. Узнайте больше <a href="/ru/about/">о моём подходе</a> или посмотрите мой <a href="/ru/medical-disclaimer/">медицинский дисклеймер</a>.`
+  },
+  // cta/newTab/note match scripts/add-shop-blocks.js; author boxes match the
+  // existing translated pages.
+  uk: {
+    home: "Головна", crumbsLabel: "Навігаційний ланцюжок", onThisPage: "На цій сторінці", faq: "Часті запитання", faqToc: "Часті запитання", sources: "Джерела",
+    cta: "Дізнатися ціну", newTab: " (відкриється в новій вкладці)",
+    note: `Партнерські посилання: якщо ви купуєте за ними, я можу отримати комісію без додаткових витрат для вас. Докладніше — у <a href="/uk/affiliate-disclosure/">розкритті партнерських зв'язків</a>.`,
+    author: "Автор: Arshak Nersisyan",
+    bio: `Мені 32 роки, я живу в Єревані, Вірменія, і сам маю плоскостопість 2 ступеня. Цей гід поєднує мій власний досвід з опублікованими медичними джерелами та даними про розміри, а не з клінічною освітою. Читайте більше <a href="/uk/about/">про мій підхід</a> або ознайомтеся з <a href="/uk/medical-disclaimer/">медичним застереженням</a>.`
+  },
+  hy: {
+    home: "Գլխավոր", crumbsLabel: "Նավիգացիա", onThisPage: "Այս էջում", faq: "Հաճախակի տրվող հարցեր", faqToc: "Հաճախակի հարցեր", sources: "Աղբյուրներ",
+    cta: "Տեսնել գինը", newTab: " (բացվում է նոր ներդիրում)",
+    note: `Աֆիլիեյթ հղումներ. եթե գնում եք դրանցով, ես կարող եմ կոմիսիոն ստանալ՝ առանց ձեզ համար լրացուցիչ ծախսի։ Տեսեք <a href="/hy/affiliate-disclosure/">աֆիլիեյթ բացահայտումը</a>։`,
+    author: "Հեղինակ՝ Arshak Nersisyan",
+    bio: `Ես 32 տարեկան եմ, ապրում եմ Երևանում, Հայաստան, և ինքս ունեմ 2-րդ աստիճանի տափակ ոտքեր։ Այս ուղեցույցը համադրում է իմ անձնական փորձը հրապարակված բժշկական աղբյուրների և չափսերի տվյալների հետ, ոչ թե կլինիկական պատրաստվածություն։ Կարդացեք ավելին <a href="/hy/about/">իմ մոտեցման մասին</a>, կամ տեսեք իմ <a href="/hy/medical-disclaimer/">բժշկական հրաժարումը</a>։`
+  },
+  kk: {
+    home: "Басты бет", crumbsLabel: "Навигация", onThisPage: "Бұл бетте", faq: "Жиі қойылатын сұрақтар", faqToc: "Жиі сұрақтар", sources: "Дереккөздер",
+    cta: "Бағасын көру", newTab: " (жаңа бетте ашылады)",
+    note: `Серіктестік сілтемелер: олар арқылы сатып алсаңыз, мен сізге қосымша шығынсыз комиссия алуым мүмкін. <a href="/kk/affiliate-disclosure/">Серіктестік ашықтығын</a> қараңыз.`,
+    author: "Автор: Arshak Nersisyan",
+    bio: `Мен 32 жастамын, Ереван, Армения қаласында тұрамын, және өзімде 2-дәрежелі жалпақ табан бар. Бұл нұсқаулық менің жеке тәжірибемді жарияланған медициналық дереккөздермен және өлшем деректерімен біріктіреді, клиникалық дайындыққа емес. <a href="/kk/about/">Тәсілім туралы</a> толығырақ оқыңыз, немесе <a href="/kk/medical-disclaimer/">медициналық ескертуімді</a> қараңыз.`
+  },
+  uz: {
+    home: "Bosh sahifa", crumbsLabel: "Navigatsiya", onThisPage: "Ushbu sahifada", faq: "Ko'p so'raladigan savollar", faqToc: "Savollar", sources: "Manbalar",
+    cta: "Narxni ko'rish", newTab: " (yangi oynada ochiladi)",
+    note: `Hamkorlik havolalari: ular orqali xarid qilsangiz, sizga qo'shimcha xarajatsiz komissiya olishim mumkin. <a href="/uz/affiliate-disclosure/">Hamkorlik oshkoraligini</a> ko'ring.`,
+    author: "Muallif — Arshak Nersisyan",
+    bio: `Men 32 yoshdaman, Armaniston, Yerevan shahrida yashayman va o'zimda 2-darajali yassi tovon bor. Ushbu qo'llanma shaxsiy tajribamni nashr etilgan tibbiy manbalar va o'lcham ma'lumotlari bilan birlashtiradi, klinik ta'limga emas. <a href="/uz/about/">Yondashuvim haqida</a> batafsil o'qing yoki <a href="/uz/medical-disclaimer/">tibbiy ogohlantirishimni</a> ko'ring.`
   }
 };
+
+// Every page this run will write, so links can point at translations that
+// don't exist on disk yet.
+const GENERATED = new Set(PAGES.map((p) => p.path.replace(/\/$/, "")));
+const pageExists = (p) => GENERATED.has(p.replace(/^\/|\/$/g, "")) || fs.existsSync(path.join(ROOT, p, "index.html"));
+
+// On a translated page, send each internal link to this language's version
+// when there is one and to the English page when there isn't.
+function localizeLinks(html, lang) {
+  if (lang === "en") return html;
+  return html.replace(/href="\/([^"#]*)"/g, (whole, rel) => {
+    if (rel.startsWith("assets/")) return whole;
+    const en = rel.startsWith(`${lang}/`) ? rel.slice(lang.length + 1) : rel;
+    if (/^(hy|kk|ru|uk|uz)\//.test(en)) return whole;
+    return pageExists(`/${lang}/${en}`) ? `href="/${lang}/${en}"` : `href="/${en}"`;
+  });
+}
 
 const stripTags = (s) => s.replace(/<[^>]+>/g, "").replace(/&mdash;/g, "—").replace(/&ndash;/g, "–").replace(/&amp;/g, "&").replace(/&rsquo;/g, "'").replace(/&nbsp;/g, " ").replace(/&Prime;/g, "″").replace(/&times;/g, "×");
 const jsonld = (obj) => `<script type="application/ld+json">\n${JSON.stringify(obj, null, 2)}\n</script>`;
@@ -199,9 +246,48 @@ ${page.script ? `<script src="${page.script}" defer></script>\n` : ""}
 
   const out = path.join(ROOT, page.path, "index.html");
   fs.mkdirSync(path.dirname(out), { recursive: true });
-  fs.writeFileSync(out, html);
+  fs.writeFileSync(out, localizeLinks(html, page.lang));
   console.log("wrote /" + page.path + "/");
+}
+
+// ---------- Human-readable sitemaps ----------
+// Each language's /sitemap/ page gets one card listing that language's
+// reference pages, between <!-- ref-pages --> markers (rewritten every run).
+const SITEMAP_H3 = {
+  en: "Size Charts &amp; Foot Guides", ru: "Таблицы размеров и гиды по стопе", uk: "Таблиці розмірів і гіди про стопу",
+  hy: "Չափսերի աղյուսակներ և ուղեցույցներ", kk: "Өлшем кестелері мен нұсқаулықтар", uz: "O'lcham jadvallari va qo'llanmalar"
+};
+
+function updateSitemap(lang) {
+  const file = path.join(ROOT, lang === "en" ? "" : lang, "sitemap", "index.html");
+  if (!fs.existsSync(file)) return;
+  let html = fs.readFileSync(file, "utf8");
+  const crlf = html.includes("\r\n");
+  if (crlf) html = html.replace(/\r\n/g, "\n");
+  const pages = PAGES.filter((p) => p.lang === lang);
+  if (!pages.length) return;
+  const hrefs = new Set(pages.map((p) => `/${p.path}/`));
+  html = html.replace(/\n?<!-- ref-pages -->[\s\S]*?<!-- \/ref-pages -->/, "");
+  // Drop older hand-added links to these pages so each is listed once.
+  html = html.replace(/\n *<li><a href="([^"]+)">[^<]*<\/a><\/li>/g, (whole, href) => (hrefs.has(href) ? "" : whole));
+  const block = `<!-- ref-pages -->
+        <div class="card">
+          <h3>${SITEMAP_H3[lang]}</h3>
+          <ul>
+${pages.map((p) => `            <li><a href="/${p.path}/">${p.crumbName}</a></li>`).join("\n")}
+          </ul>
+        </div>
+<!-- /ref-pages -->`;
+  // The guides card in <main>; the header menu links to /guides/ too.
+  const main = html.indexOf('<main id="main">');
+  const found = html.slice(main).search(new RegExp(`<li><a href="(/${lang})?/guides/">`));
+  if (main < 0 || found < 0) throw new Error(`${file}: no guides card to insert after`);
+  const guides = main + found;
+  const end = html.indexOf("</div>", guides) + "</div>".length;
+  html = `${html.slice(0, end)}\n\n        ${block}${html.slice(end)}`;
+  fs.writeFileSync(file, crlf ? html.replace(/\n/g, "\r\n") : html);
 }
 
 const only = process.argv[2];
 for (const page of PAGES) if (!only || page.path === only) renderPage(page);
+if (!only) for (const lang of Object.keys(UI)) updateSitemap(lang);

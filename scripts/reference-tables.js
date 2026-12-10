@@ -18,16 +18,22 @@
 
 const STEP = 3 / 16; // inches per width letter
 const mm = (inches) => Math.round(inches * 25.4);
-const cm = (inches) => (inches * 2.54).toFixed(1);
-const fmtSize = (s) => String(s);
+// Decimal comma everywhere except English.
+const dec = (n, digits, lang) => (lang === "en" ? n.toFixed(digits) : n.toFixed(digits).replace(".", ","));
+const cm = (inches, lang) => dec(inches * 2.54, 1, lang);
+const fmtSize = (s, lang) => (lang === "en" ? String(s) : String(s).replace(".", ","));
 
 const L = {
   en: { in: "in", mm: "mm", cm: "cm" },
-  ru: { in: "дюйм.", mm: "мм", cm: "см" }
+  ru: { in: "дюйм.", mm: "мм", cm: "см" },
+  uk: { in: "дюйм.", mm: "мм", cm: "см" },
+  kk: { in: "дюйм", mm: "мм", cm: "см" },
+  uz: { in: "dyuym", mm: "mm", cm: "sm" },
+  hy: { in: "դյույմ", mm: "մմ", cm: "սմ" }
 };
 
 function cell(inches, lang) {
-  return `${inches.toFixed(2)} ${L[lang].in}<br><span class="muted">${mm(inches)} ${L[lang].mm}</span>`;
+  return `${dec(inches, 2, lang)} ${L[lang].in}<br><span class="muted">${mm(inches)} ${L[lang].mm}</span>`;
 }
 
 function table(head, rows) {
@@ -59,7 +65,7 @@ function mensWidthTable(lang, head) {
   return table(head, sizes.map((s) => {
     const len = (s + 22) / 3;
     const d = 0.375 * len;
-    return [`<strong>${fmtSize(s)}</strong>`, `${len.toFixed(2)} ${L[lang].in}<br><span class="muted">${cm(len)} ${L[lang].cm}</span>`, cell(d - 2 * STEP, lang), cell(d, lang), cell(d + 2 * STEP, lang), cell(d + 4 * STEP, lang)];
+    return [`<strong>${fmtSize(s, lang)}</strong>`, `${dec(len, 2, lang)} ${L[lang].in}<br><span class="muted">${cm(len, lang)} ${L[lang].cm}</span>`, cell(d - 2 * STEP, lang), cell(d, lang), cell(d + 2 * STEP, lang), cell(d + 4 * STEP, lang)];
   }));
 }
 
@@ -69,7 +75,7 @@ function womensWidthTable(lang, head) {
   return table(head, sizes.map((s) => {
     const len = (s + 20.5) / 3;
     const b = 0.375 * len;
-    return [`<strong>${fmtSize(s)}</strong>`, `${len.toFixed(2)} ${L[lang].in}<br><span class="muted">${cm(len)} ${L[lang].cm}</span>`, cell(b - 2 * STEP, lang), cell(b, lang), cell(b + 2 * STEP, lang), cell(b + 4 * STEP, lang)];
+    return [`<strong>${fmtSize(s, lang)}</strong>`, `${dec(len, 2, lang)} ${L[lang].in}<br><span class="muted">${cm(len, lang)} ${L[lang].cm}</span>`, cell(b - 2 * STEP, lang), cell(b, lang), cell(b + 2 * STEP, lang), cell(b + 4 * STEP, lang)];
   }));
 }
 
@@ -81,7 +87,7 @@ const KIDS = {
 };
 
 function kidsTable(group, lang, head) {
-  return table(head, KIDS[group].map(([us, uk, eu, len]) => [`<strong>${us}</strong>`, uk, eu, `${len.toFixed(2)} ${L[lang].in}`, `${cm(len)} ${L[lang].cm}`]));
+  return table(head, KIDS[group].map(([us, uk, eu, len]) => [`<strong>${us}</strong>`, uk, eu, `${dec(len, 2, lang)} ${L[lang].in}`, `${cm(len, lang)} ${L[lang].cm}`]));
 }
 
 // [US women's, US men's, UK, EU]: men's = women's - 1.5; UK and EU as on
@@ -97,4 +103,28 @@ function womensToMensTable(lang, head) {
   return table(head, WM.map(([w, m, uk, eu]) => [`<strong>${w}</strong>`, `<strong>${m}</strong>`, uk, eu]));
 }
 
-module.exports = { mensWidthTable, womensWidthTable, kidsTable, womensToMensTable, table };
+// Foot length (cm) to size, every 0.5 cm. Rows that exist in the EU 35-50
+// table on /shoe-size-conversion-chart/ copy it exactly (including its
+// ranges); the 0.5 cm steps between its rows are filled in from the rows
+// either side. [cm, EU, US men's, US women's, UK]
+const FOOT = [
+  [22.5, "35", "3.5", "5", "2.5"], [23, "36", "4.5", "6", "3.5"], [23.5, "37", "5", "6.5", "4"], [24, "37&ndash;38", "5.5", "7", "4.5"],
+  [24.5, "38", "6", "7.5", "5"], [25, "39", "6.5", "8", "5.5"], [25.5, "40", "7.5", "9", "6.5"], [26, "40&ndash;41", "7.5&ndash;8", "9&ndash;9.5", "6.5&ndash;7"],
+  [26.5, "41", "8", "9.5", "7"], [27, "42", "8.5&ndash;9", "10&ndash;10.5", "7.5&ndash;8"], [27.5, "43", "9.5&ndash;10", "11&ndash;11.5", "8.5&ndash;9"], [28, "43&ndash;44", "10", "11.5", "9"],
+  [28.5, "44", "10.5", "12", "9.5"], [29, "45", "11&ndash;11.5", "12.5&ndash;13", "10&ndash;10.5"], [29.5, "46", "12", "13.5", "11"], [30, "46&ndash;47", "12.5", "14", "11.5"],
+  [30.5, "47", "13", "14.5", "12"], [31, "48", "13.5", "&mdash;", "12.5"], [31.5, "49", "14.5", "&mdash;", "13.5"], [32, "49&ndash;50", "15", "&mdash;", "14"],
+  [32.5, "50", "15.5", "&mdash;", "14.5"]
+];
+
+// ru adds a Russian-size column: RU is commonly EU minus 1.
+function footLengthTable(lang, head) {
+  const minusOne = (eu) => eu.replace(/\d+/g, (n) => String(Number(n) - 1));
+  return table(head, FOOT.map(([c, eu, m, w, uk]) => {
+    const len = fmtSize(c, lang);
+    const row = [`<strong>${len} ${L[lang].cm}</strong>`, eu, m, w, uk];
+    if (lang === "ru") row.splice(2, 0, minusOne(eu));
+    return row;
+  }));
+}
+
+module.exports = { mensWidthTable, womensWidthTable, kidsTable, womensToMensTable, footLengthTable, table };

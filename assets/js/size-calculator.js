@@ -44,13 +44,113 @@
     cm: [18, 34]
   };
 
-  var SYSTEM_LABELS = {
-    eu: "EU",
-    usM: "US Men's",
-    usW: "US Women's",
-    uk: "UK",
-    cm: "CM"
+  // Interface text follows the page's <html lang>; English is the fallback.
+  var TEXT = {
+    en: {
+      labels: { eu: "EU", usM: "US Men's", usW: "US Women's", uk: "UK", cm: "CM" },
+      invalid: "Please enter a valid size, e.g. 9 or 9.5.",
+      unknown: "Unknown sizing system.",
+      range: function (label, lo, hi) { return label + " sizes are generally between " + lo + " and " + hi + " for adults. Double-check the value and system you selected."; },
+      beyond: "That size is past the edge of our EU 35–50 reference table, so this is the closest boundary estimate, not a precise interpolation. Please check the manufacturer's own size chart directly.",
+      note: "Estimated by interpolating our EU 35–50 reference table. Fit varies by brand and last — always confirm against the manufacturer’s official size chart before buying, especially for EU 42–45 and half sizes.",
+      ph: { eu: "e.g. 42", usM: "e.g. 9.5", usW: "e.g. 11", uk: "e.g. 8.5", cm: "e.g. 27" }
+    },
+    ru: {
+      labels: { eu: "EU", usM: "US муж.", usW: "US жен.", uk: "UK", cm: "см" },
+      invalid: "Введите корректный размер, например 42 или 27,5.",
+      unknown: "Неизвестная система размеров.",
+      range: function (label, lo, hi) { return "Размеры " + label + " у взрослых обычно от " + lo + " до " + hi + ". Проверьте значение и выбранную систему."; },
+      beyond: "Этот размер за пределами нашей таблицы EU 35–50, поэтому показана ближайшая граничная оценка, а не точный расчёт. Сверьтесь с таблицей производителя.",
+      note: "Оценка по нашей таблице EU 35–50. Посадка зависит от бренда и колодки — перед покупкой сверяйтесь с официальной таблицей производителя, особенно для EU 42–45 и половинных размеров.",
+      ph: { eu: "напр. 42", usM: "напр. 9.5", usW: "напр. 11", uk: "напр. 8.5", cm: "напр. 27" }
+    },
+    hy: {
+      labels: {
+        eu: "EU",
+        usM: "US տղամարդու",
+        usW: "US կանացի",
+        uk: "UK",
+        cm: "սմ"
+      },
+      invalid: "Մուտքագրեք ճիշտ չափս, օրինակ 42 կամ 27,5։",
+      unknown: "Անհայտ չափսերի համակարգ։",
+      range: function (label, lo, hi) { return label + " չափսերը մեծահասակների համար սովորաբար " + lo + "-ից " + hi + " են։ Ստուգեք արժեքը և ընտրված համակարգը։"; },
+      beyond: "Այս չափսը մեր EU 35–50 աղյուսակի սահմաններից դուրս է, ուստի ցույց է տրված ամենամոտ սահմանային գնահատականը, ոչ թե ճշգրիտ հաշվարկ։ Ստուգեք արտադրողի սեփական չափսերի աղյուսակը։",
+      note: "Գնահատված է մեր EU 35–50 աղյուսակի ինտերպոլացիայով։ Նստվածքը կախված է բրենդից և կաղապարից. գնելուց առաջ միշտ ստուգեք արտադրողի պաշտոնական չափսերի աղյուսակը, հատկապես EU 42–45 և կես չափսերի համար։",
+      ph: {
+        eu: "օր. 42",
+        usM: "օր. 9.5",
+        usW: "օր. 11",
+        uk: "օր. 8.5",
+        cm: "օր. 27"
+      }
+    },
+    kk: {
+      labels: {
+        eu: "EU",
+        usM: "US ерлер",
+        usW: "US әйелдер",
+        uk: "UK",
+        cm: "см"
+      },
+      invalid: "Дұрыс өлшем енгізіңіз, мысалы 42 немесе 27,5.",
+      unknown: "Белгісіз өлшем жүйесі.",
+      range: function (label, lo, hi) { return label + " өлшемдері ересектерде әдетте " + lo + "–" + hi + " аралығында болады. Мәнді және таңдалған жүйені тексеріңіз."; },
+      beyond: "Бұл өлшем EU 35–50 анықтамалық кестеміздің шегінен тыс, сондықтан нақты есеп емес, ең жақын шекаралық баға көрсетілді. Өндірушінің өз өлшем кестесін тексеріңіз.",
+      note: "EU 35–50 анықтамалық кестеміз бойынша шамаланған. Аяққа отыруы бренд пен қолыпқа байланысты, сондықтан сатып алар алдында өндірушінің ресми өлшем кестесімен міндетті түрде салыстырыңыз, әсіресе EU 42–45 және жарты өлшемдер үшін.",
+      ph: {
+        eu: "мыс. 42",
+        usM: "мыс. 9.5",
+        usW: "мыс. 11",
+        uk: "мыс. 8.5",
+        cm: "мыс. 27"
+      }
+    },
+    uk: {
+      labels: {
+        eu: "EU",
+        usM: "US (чол.)",
+        usW: "US (жін.)",
+        uk: "UK",
+        cm: "см"
+      },
+      invalid: "Введіть коректний розмір, наприклад 42 або 27,5.",
+      unknown: "Невідома система розмірів.",
+      range: function (label, lo, hi) { return "Розміри " + label + " у дорослих зазвичай від " + lo + " до " + hi + ". Перевірте значення й обрану систему."; },
+      beyond: "Цей розмір за межами нашої довідкової таблиці EU 35–50, тому показано найближчу граничну оцінку, а не точний розрахунок. Звіртеся з таблицею розмірів виробника.",
+      note: "Оцінка за інтерполяцією нашої довідкової таблиці EU 35–50. Посадка залежить від бренду й колодки — перед покупкою завжди звіряйтеся з офіційною таблицею розмірів виробника, особливо для EU 42–45 і половинних розмірів.",
+      ph: {
+        eu: "напр. 42",
+        usM: "напр. 9.5",
+        usW: "напр. 11",
+        uk: "напр. 8.5",
+        cm: "напр. 27"
+      }
+    },
+    uz: {
+      labels: {
+        eu: "EU",
+        usM: "US erkaklar",
+        usW: "US ayollar",
+        uk: "UK",
+        cm: "SM"
+      },
+      invalid: "Iltimos, to'g'ri o'lcham kiriting, masalan 42 yoki 27,5.",
+      unknown: "Noma'lum o'lcham tizimi.",
+      range: function (label, lo, hi) { return label + " o'lchamlari kattalarda odatda " + lo + " dan " + hi + " gacha bo'ladi. Kiritilgan qiymat va tanlangan tizimni tekshiring."; },
+      beyond: "Bu o'lcham EU 35–50 ma'lumotnoma jadvalimiz chegarasidan tashqarida, shuning uchun aniq interpolyatsiya emas, eng yaqin chegaraviy taxmin ko'rsatildi. Ishlab chiqaruvchining o'z o'lcham jadvalini tekshiring.",
+      note: "EU 35–50 ma'lumotnoma jadvalimiz asosida interpolyatsiya qilib hisoblangan. Mos kelish brend va qolipga bog'liq: sotib olishdan oldin har doim ishlab chiqaruvchining rasmiy o'lcham jadvali bilan solishtiring, ayniqsa EU 42–45 va yarim o'lchamlarda.",
+      ph: {
+        eu: "masalan, 42",
+        usM: "masalan, 9.5",
+        usW: "masalan, 11",
+        uk: "masalan, 8.5",
+        cm: "masalan, 27"
+      }
+    }
   };
+  var T = TEXT[(document.documentElement.lang || "en").slice(0, 2)] || TEXT.en;
+  var SYSTEM_LABELS = T.labels;
 
   function roundHalf(x) {
     return Math.round(x * 2) / 2;
@@ -73,25 +173,17 @@
   // (except eu/cm, which are looked up directly), then interpolate
   // across the table to derive every other system.
   function convert(system, rawValue) {
-    var value = parseFloat(rawValue);
+    var value = parseFloat(String(rawValue).replace(",", "."));
     if (isNaN(value) || value <= 0) {
-      return { error: "Please enter a valid size, e.g. 9 or 9.5." };
+      return { error: T.invalid };
     }
 
     var plausible = PLAUSIBLE[system];
     if (!plausible) {
-      return { error: "Unknown sizing system." };
+      return { error: T.unknown };
     }
     if (value < plausible[0] || value > plausible[1]) {
-      return {
-        error:
-          SYSTEM_LABELS[system] +
-          " sizes are generally between " +
-          formatSize(plausible[0]) +
-          " and " +
-          formatSize(plausible[1]) +
-          " for adults. Double-check the value and system you selected."
-      };
+      return { error: T.range(SYSTEM_LABELS[system], formatSize(plausible[0]), formatSize(plausible[1])) };
     }
 
     var mapped = toKeyAndTarget(system, value);
@@ -146,11 +238,11 @@
     }
 
     var items = [
-      { key: "eu", label: "EU", value: formatSize(result.eu) },
-      { key: "usM", label: "US Men's", value: formatSize(result.usM) },
-      { key: "usW", label: "US Women's", value: formatSize(result.usW) },
-      { key: "uk", label: "UK", value: formatSize(result.uk) },
-      { key: "cm", label: "CM", value: formatSize(result.cm) }
+      { key: "eu", label: SYSTEM_LABELS.eu, value: formatSize(result.eu) },
+      { key: "usM", label: SYSTEM_LABELS.usM, value: formatSize(result.usM) },
+      { key: "usW", label: SYSTEM_LABELS.usW, value: formatSize(result.usW) },
+      { key: "uk", label: SYSTEM_LABELS.uk, value: formatSize(result.uk) },
+      { key: "cm", label: SYSTEM_LABELS.cm, value: formatSize(result.cm) }
     ];
 
     var html = '<div class="calc-result-grid">';
@@ -165,11 +257,9 @@
     html += "</div>";
 
     if (result.beyondTable) {
-      html +=
-        '<p class="calc-error">That size is past the edge of our EU 35–50 reference table, so this is the closest boundary estimate, not a precise interpolation. Please check the manufacturer\'s own size chart directly.</p>';
+      html += '<p class="calc-error">' + T.beyond + "</p>";
     } else {
-      html +=
-        '<p class="calc-note">Estimated by interpolating the reference table above. Fit varies by brand and last — always confirm against the manufacturer’s official size chart before buying, especially for EU 42–45 and half sizes.</p>';
+      html += '<p class="calc-note">' + T.note + "</p>";
     }
 
     container.hidden = false;
@@ -183,7 +273,7 @@
     var systemSelect = document.getElementById("calc-system");
     if (!form || !result || !valueInput || !systemSelect) return;
 
-    var PLACEHOLDERS = { eu: "e.g. 42", usM: "e.g. 9.5", usW: "e.g. 11", uk: "e.g. 8.5", cm: "e.g. 27" };
+    var PLACEHOLDERS = T.ph;
 
     function syncBoundsToSystem() {
       var bounds = PLAUSIBLE[systemSelect.value];

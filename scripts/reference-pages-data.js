@@ -9,56 +9,13 @@
  */
 "use strict";
 
-const { mensWidthTable, womensWidthTable, kidsTable, womensToMensTable } = require("./reference-tables");
-
-const DATE = "2026-12-10";
-
-const SRC = {
-  brannock: ["https://lemelson.mit.edu/resources/charles-brannock", "Lemelson Center, MIT: Charles Brannock and the Brannock Device"],
-  bigfeet: ["https://www.2bigfeet.com/measure.php", "2bigfeet.com: inch-to-size chart for length and width"],
-  nikeKids: ["https://www.nike.com/size-fit/kids-footwear", "Nike: kids' footwear size chart"],
-  aaosKids: ["https://www.orthoinfo.org/en/diseases--conditions/flexible-flatfoot-in-children/", "AAOS OrthoInfo: Flexible Flatfoot in Children"],
-  aaosPcfd: ["https://www.orthoinfo.org/bodypart/foot-ankle/posterior-tibial-tendon-dysfunction/", "AAOS OrthoInfo: Progressive Collapsing Foot Deformity (Flatfoot)"],
-  hssPttd: ["https://www.hss.edu/health-library/conditions-and-treatments/list/posterior-tibial-tendon-dysfunction", "Hospital for Special Surgery: Posterior Tibial Tendon Dysfunction"]
-};
+const { mensWidthTable, womensWidthTable, kidsTable, womensToMensTable, footLengthTable } = require("./reference-tables");
+const { DATE, SRC, SIZE_CALC, WIDTH_CALC } = require("./reference-shared");
 
 // ---------- Shared English table headers ----------
 const MEN_HEAD = ["US men's size", "Foot length", "B (narrow)", "D (medium)", "2E (wide)", "4E (extra wide)"];
 const WOMEN_HEAD = ["US women's size", "Foot length", "2A (narrow)", "B (medium)", "D (wide)", "2E (extra wide)"];
 const KIDS_HEAD = ["US", "UK", "EU", "Foot length (in)", "Foot length (cm)"];
-
-const WIDTH_CALC = (t) => `      </div>
-      <div class="calculator">
-        <form id="width-calculator" class="calc-form calc-form-wide">
-          <div class="calc-field">
-            <label for="wc-sex">${t.sex}</label>
-            <select id="wc-sex" name="wc-sex">
-              <option value="m">${t.men}</option>
-              <option value="w">${t.women}</option>
-            </select>
-          </div>
-          <div class="calc-field">
-            <label for="wc-unit">${t.unit}</label>
-            <select id="wc-unit" name="wc-unit">
-              <option value="cm">${t.cm}</option>
-              <option value="in">${t.inches}</option>
-            </select>
-          </div>
-          <div class="calc-field">
-            <label for="wc-length">${t.length}</label>
-            <input type="number" id="wc-length" name="wc-length" step="any" min="1" max="40" inputmode="decimal" placeholder="${t.lengthPh}" required>
-          </div>
-          <div class="calc-field">
-            <label for="wc-width">${t.width}</label>
-            <input type="number" id="wc-width" name="wc-width" step="any" min="1" max="20" inputmode="decimal" placeholder="${t.widthPh}" required>
-          </div>
-          <div class="calc-field">
-            <button class="btn btn-primary btn-block" type="submit">${t.go}</button>
-          </div>
-        </form>
-        <div id="wc-result" class="calc-result" aria-live="polite" hidden></div>
-      </div>
-      <div class="article-body">`;
 
 const PAGES = [
   // ===================================================================
@@ -237,7 +194,7 @@ ${kidsTable("big", "en", KIDS_HEAD)}
         <ul>
           <li><strong>Women with wide or flat feet:</strong> a men's shoe in the converted size is often the easiest way to get more volume, and men's models come in more wide widths (2E and 4E) than women's.</li>
           <li><strong>Men with narrow feet:</strong> a women's shoe in the converted size can fit a narrow heel better.</li>
-          <li><strong>Heel slip</strong> is the most common problem when women switch to men's shoes. A heel-lock lacing pattern usually fixes it.</li>
+          <li><strong>Heel slip</strong> is the most common problem when women switch to men's shoes. A <a href="/guides/how-to-lace-shoes-for-flat-feet/">heel-lock lacing pattern</a> usually fixes it.</li>
         </ul>
         <p>Not sure of your width? Use our <a href="/shoe-width-chart/">shoe width chart and calculator</a>.</p>`
       },
@@ -815,7 +772,366 @@ ${kidsTable("big", "ru", ["US", "UK", "EU", "Длина стопы (дюйм.)",
       { q: "Мужская обувь шире женской?", a: "В средней полноте обе рассчитаны на среднюю стопу, но мужские колодки обычно просторнее в пятке и подъёме, и у них больше широких вариантов." },
       { q: "Отличается ли EU-размер у мужчин и женщин?", a: "Обычно нет: EU-размер основан на длине обуви, поэтому 40 — это 40 для всех. Посадка всё равно может отличаться, потому что модели шьются на разных колодках." }
     ]
+  },
+
+  // =================== Batch 2 (2026-12-10) ===================
+  {
+    lang: "en",
+    path: "foot-length-to-shoe-size",
+    crumbs: [{ name: "Shoe Size Chart", path: "shoe-size-conversion-chart/" }],
+    crumbName: "Foot Length to Shoe Size",
+    date: DATE,
+    title: "Foot Length to Shoe Size Chart (cm to EU, US, UK)",
+    description: "Find your shoe size from your foot length in centimeters: a 0.5 cm chart from 22.5 to 32.5 cm with EU, US men's, US women's and UK sizes, plus a converter.",
+    eyebrow: "Sizing tool",
+    h1: "Foot Length to Shoe Size: Centimeter Chart for EU, US and UK",
+    lede: "Measure your foot in centimeters, find the row, and read off your size in every system. It's the most reliable way to buy shoes online, because centimeters mean the same thing at every brand.",
+    script: "/assets/js/size-calculator.js",
+    sections: [
+      {
+        id: "converter", h2: "Converter",
+        html: `        <p>Enter your foot length in centimeters (or a size you already know) to see every equivalent.</p>
+${SIZE_CALC({ value: "Your measurement or size", ph: "e.g. 27", system: "In this system", cm: "CM (foot length)", usM: "US Men's", usW: "US Women's", go: "Convert" })}`
+      },
+      {
+        id: "chart", h2: "Foot length to shoe size chart (22.5&ndash;32.5 cm)", toc: "Foot length chart",
+        html: `        <p>Rows match our main <a href="/shoe-size-conversion-chart/">shoe size conversion chart</a>. Where a cell shows a range, brands split between the two sizes. Steps between that chart's rows are filled in from the rows on either side.</p>
+${footLengthTable("en", ["Foot length", "EU", "US men's", "US women's", "UK"])}
+        <p class="muted">US women's sizes are rarely made above about EU 47, so those cells are left blank.</p>`
+      },
+      {
+        id: "measure", h2: "How to measure for this chart",
+        html: `        <ol>
+          <li>Stand on a sheet of paper with your heel against a wall, wearing the socks you'll wear.</li>
+          <li>Mark the tip of your longest toe and measure from the wall in centimeters.</li>
+          <li>Measure both feet and use the longer one.</li>
+          <li>If you land between two rows, choose the larger size.</li>
+        </ol>
+        <p>Full instructions, including width and arch type: <a href="/guides/how-to-measure-your-feet/">how to measure your feet at home</a>.</p>`
+      },
+      {
+        id: "foot-vs-insole", h2: "Foot length vs. insole length",
+        html: `        <p>Some brand charts list the length of the shoe's insole instead of the foot. An insole is normally about 1 to 1.5 cm longer than the foot it fits, because you need room in front of the toes. If a listing gives "insole length", add about 1 cm to your foot length before comparing.</p>
+        <p>Japanese and Mondopoint sizing (used for ski boots and many Asian brands) are labeled directly in centimeters or millimeters of foot length, so you can use your measurement as is.</p>`
+      },
+      {
+        id: "flat-feet", h2: "Tips for flat feet",
+        html: `        <ul>
+          <li><strong>Measure standing, in the evening.</strong> A flat arch lengthens under load, and feet swell during the day.</li>
+          <li><strong>Plan for an orthotic.</strong> A firm insert uses some of the shoe's volume. If you're at the top of a row, go up a size.</li>
+          <li><strong>Check width separately.</strong> Length doesn't tell you if a shoe will be wide enough. Use the <a href="/shoe-width-chart/">shoe width chart</a>.</li>
+        </ul>`
+      }
+    ],
+    shop: {
+      h2: "Supportive shoes with wide size ranges",
+      ids: [["brooksAdrenaline", "Stability, many widths"], ["newBalance990", "Narrow to extra wide"], ["hokaBondi", "Max cushion, wide option"]],
+      all: ["/best-shoes-for-flat-feet/", "See every pick in Best Shoes for Flat Feet &rarr;"]
+    },
+    faq: [
+      { q: "What shoe size is a 27 cm foot?", a: "A 27 cm foot is about EU 42, US men's 8.5 to 9, US women's 10 to 10.5, UK 7.5 to 8." },
+      { q: "What shoe size is a 25 cm foot?", a: "A 25 cm foot is about EU 39, US men's 6.5, US women's 8, UK 5.5." },
+      { q: "What size is a 29 cm foot?", a: "A 29 cm foot is about EU 45, US men's 11 to 11.5, UK 10 to 10.5." },
+      { q: "Should I round my foot length up or down?", a: "Up. If your foot is between two rows, choose the larger size, especially if you'll wear thicker socks or an orthotic." },
+      { q: "Is centimeter sizing the same at every brand?", a: "Your foot length in centimeters is the same everywhere, which is why it's the safest number to shop with. What changes is how each brand maps it to EU or US sizes, so check the brand's chart when you're between rows." }
+    ]
+  },
+
+  {
+    lang: "ru",
+    path: "ru/foot-length-to-shoe-size",
+    crumbs: [{ name: "Таблица размеров обуви", path: "ru/shoe-size-conversion-chart/" }],
+    crumbName: "Размер обуви по длине стопы",
+    date: DATE,
+    title: "Размер обуви по длине стопы в см: таблица EU, RU, US, UK",
+    description: "Как узнать размер обуви по длине стопы в сантиметрах: таблица от 22,5 до 32,5 см с европейским, российским, американским и британским размером, плюс конвертер.",
+    eyebrow: "Инструмент подбора размера",
+    h1: "Размер обуви по длине стопы: таблица в сантиметрах",
+    lede: "Измерьте стопу в сантиметрах, найдите строку — и вы знаете свой размер во всех системах. Это самый надёжный способ покупать обувь онлайн: сантиметры одинаковы у любого бренда.",
+    script: "/assets/js/size-calculator.js",
+    sections: [
+      {
+        id: "converter", h2: "Конвертер",
+        html: `        <p>Введите длину стопы в сантиметрах (или известный вам размер), чтобы увидеть все соответствия.</p>
+${SIZE_CALC({ value: "Ваш замер или размер", ph: "напр. 27", system: "В этой системе", cm: "см (длина стопы)", usM: "US мужской", usW: "US женский", go: "Перевести" })}`
+      },
+      {
+        id: "chart", h2: "Таблица: длина стопы и размер обуви (22,5&ndash;32,5 см)", toc: "Таблица по длине стопы",
+        html: `        <p>Строки совпадают с нашей основной <a href="/ru/shoe-size-conversion-chart/">таблицей размеров обуви</a>. Там, где указан диапазон, бренды расходятся между двумя размерами. Промежуточные значения через 0,5 см рассчитаны по соседним строкам.</p>
+${footLengthTable("ru", ["Длина стопы", "EU", "RU (≈ EU − 1)", "US муж.", "US жен.", "UK"])}
+        <p class="muted">Российский размер обычно на единицу меньше европейского (EU 42 ≈ RU 41), но у разных фабрик бывают отличия. Женские американские размеры выше примерно EU 47 почти не выпускаются, поэтому эти ячейки пустые.</p>`
+      },
+      {
+        id: "measure", h2: "Как измерить стопу для этой таблицы",
+        html: `        <ol>
+          <li>Встаньте на лист бумаги пяткой к стене, в тех носках, с которыми будете носить обувь.</li>
+          <li>Отметьте кончик самого длинного пальца и измерьте расстояние от стены в сантиметрах.</li>
+          <li>Измерьте обе стопы и берите бо́льшую.</li>
+          <li>Если вы между двумя строками, выбирайте больший размер.</li>
+        </ol>`
+      },
+      {
+        id: "foot-vs-insole", h2: "Длина стопы и длина стельки — не одно и то же",
+        html: `        <p>В некоторых таблицах брендов указана длина стельки, а не стопы. Стелька обычно на 1–1,5 см длиннее стопы, потому что перед пальцами нужен запас. Если в карточке товара указана «длина по стельке», прибавьте к длине стопы около 1 см и только потом сравнивайте.</p>`
+      },
+      {
+        id: "flat-feet", h2: "Советы при плоскостопии",
+        html: `        <ul>
+          <li><strong>Измеряйте стоя и вечером.</strong> Под нагрузкой плоский свод удлиняет стопу, а к вечеру стопа отекает.</li>
+          <li><strong>Учитывайте стельку.</strong> Жёсткий супинатор занимает часть объёма обуви. Если вы на верхней границе строки, берите размер больше.</li>
+          <li><strong>Проверьте полноту отдельно.</strong> Длина не говорит, будет ли обувь достаточно широкой. Смотрите <a href="/ru/shoe-width-chart/">таблицу полноты обуви</a>.</li>
+          <li><strong>Детям</strong> — отдельная <a href="/ru/kids-shoe-size-chart/">таблица размеров детской обуви</a>.</li>
+        </ul>`
+      }
+    ],
+    shop: {
+      h2: "Поддерживающая обувь с широкой размерной линейкой",
+      ids: [["brooksAdrenaline", "Стабилизация, много полнот"], ["newBalance990", "От узкой до очень широкой"], ["hokaBondi", "Максимальная амортизация"]],
+      all: ["/ru/best-shoes-for-flat-feet/", "Все наши рекомендации &rarr;"]
+    },
+    faq: [
+      { q: "Какой размер обуви при длине стопы 27 см?", a: "Длина стопы 27 см — это примерно EU 42 (российский 41), US мужской 8.5–9, UK 7.5–8." },
+      { q: "Какой размер при длине стопы 25 см?", a: "Длина стопы 25 см — это примерно EU 39 (российский 38), US женский 8, UK 5.5." },
+      { q: "45 размер — это сколько сантиметров?", a: "EU 45 соответствует длине стопы около 29 см (российский 44)." },
+      { q: "Как перевести европейский размер в российский?", a: "Обычно российский размер на единицу меньше европейского: EU 40 ≈ RU 39. У отдельных фабрик бывают отличия, поэтому надёжнее сверяться с длиной стопы в сантиметрах." },
+      { q: "Округлять длину стопы вверх или вниз?", a: "Вверх. Если вы между двумя строками, берите больший размер, особенно если носите толстые носки или ортопедическую стельку." }
+    ]
+  },
+
+  {
+    lang: "en",
+    path: "guides/how-to-lace-shoes-for-flat-feet",
+    crumbs: [{ name: "Guides", path: "guides/" }],
+    crumbName: "Lacing for Flat Feet",
+    date: DATE,
+    title: "How to Lace Shoes for Flat Feet: 5 Techniques That Help",
+    description: "Lacing techniques for flat feet: heel lock for heel slip, midfoot lockdown for arch support, wide forefoot lacing and window lacing for pressure points. Step by step.",
+    eyebrow: "Flat Feet Academy",
+    h1: "How to Lace Shoes for Flat Feet: 5 Techniques That Actually Help",
+    lede: "Lacing is free and takes two minutes, and it changes how a shoe holds your foot more than most people expect. These five techniques fix the most common flat-foot fit problems: heel slip, a sloppy midfoot, a tight forefoot and pressure on top of the foot.",
+    sections: [
+      {
+        id: "heel-lock", h2: "1. Heel lock (runner's loop): stops heel slip",
+        html: `        <p>Heel slip is common with flat feet, especially if you wear an orthotic that lifts the heel or switched from women's to men's shoes. The heel lock uses the extra top eyelet most running shoes have.</p>
+        <ol>
+          <li>Lace normally up to the second-to-last eyelet.</li>
+          <li>On each side, take the lace straight up into the top eyelet on the same side, leaving a small loop.</li>
+          <li>Cross each lace over and thread it through the loop on the opposite side.</li>
+          <li>Pull down and back, then tie as usual.</li>
+        </ol>
+        <p>The heel is pulled back into the heel counter, which is what keeps a flat, rolling foot stable.</p>`
+      },
+      {
+        id: "midfoot", h2: "2. Midfoot lockdown: more support under a low arch",
+        html: `        <p>A firm midfoot hold stops the foot sliding and lets the shoe's arch support do its job. Lace the middle eyelets a little tighter than the toe and the top. If your laces loosen during the day, tie a simple overhand knot at the midfoot before continuing up. The tension then stays separate in each zone.</p>`
+      },
+      {
+        id: "wide-forefoot", h2: "3. Wide forefoot lacing: room for the toes",
+        html: `        <p>Flat feet spread when loaded, and the forefoot often feels squeezed. Skip the first pair of eyelets nearest the toes and start lacing from the second. The front of the shoe can then open more. For even more room, lace the bottom section loosely and the top section firmly, using the midfoot knot from technique 2.</p>
+        <p>If you need this every time, the shoe may be too narrow. Check the <a href="/shoe-width-chart/">shoe width chart</a> before buying the next pair.</p>`
+      },
+      {
+        id: "window", h2: "4. Window lacing: relieves pressure on top of the foot",
+        html: `        <p>When the arch collapses, the top of the midfoot can rise and press against the laces. Find the eyelets over the sore spot. Instead of crossing there, run each lace straight up on its own side to the next eyelet, then go back to crossing. This leaves a "window" with no lace pressing down.</p>`
+      },
+      {
+        id: "parallel", h2: "5. Straight bar (parallel) lacing: even pressure",
+        html: `        <p>Criss-cross lacing puts pressure at every crossing point. Straight bar lacing runs the lace horizontally across the top, so pressure spreads more evenly. It's a good choice for people with sensitive feet or nerve symptoms on top of the foot. Search the shoe brand's site or a lacing diagram for the exact pattern, because it depends on the number of eyelets.</p>`
+      },
+      {
+        id: "combine", h2: "Which one to use",
+        html: `      </div>
+      <div class="container" style="padding:0;">
+        <div class="table-wrap">
+          <table class="compare">
+            <thead>
+              <tr><th scope="col">Problem</th><th scope="col">Try</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Heel lifts out of the shoe</td><td>Heel lock</td></tr>
+              <tr><td>Foot slides, arch feels unsupported</td><td>Midfoot lockdown + heel lock</td></tr>
+              <tr><td>Toes or forefoot squeezed</td><td>Wide forefoot lacing</td></tr>
+              <tr><td>Pressure or numbness on top of the foot</td><td>Window lacing or straight bar</td></tr>
+              <tr><td>Orthotic makes the shoe feel shallow</td><td>Window lacing over the high spot + heel lock</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="article-body">
+        <p>Lacing improves fit, but it can't add support a shoe doesn't have. If the shoe still feels unstable, look at a stability model from our <a href="/best-shoes-for-overpronation/">overpronation picks</a>.</p>`
+      }
+    ],
+    shop: {
+      h2: "Shoes with a heel-lock eyelet and good midfoot hold",
+      ids: [["brooksAdrenaline", "Stability running shoe"], ["asicsGelKayano", "Firm heel counter"], ["sauconyGuide", "Lighter stability"]],
+      all: ["/best-running-shoes-flat-feet/", "See every pick in Best Running Shoes for Flat Feet &rarr;"]
+    },
+    faq: [
+      { q: "What is the best lacing technique for flat feet?", a: "For most people, a heel lock plus a firm midfoot. The heel lock keeps the heel in the heel counter and the midfoot lacing keeps the arch area of the shoe snug against the foot." },
+      { q: "What is the extra hole at the top of running shoes for?", a: "It's for a heel lock (runner's loop), which stops the heel slipping out of the shoe." },
+      { q: "Can lacing replace arch support?", a: "No. Lacing improves how the shoe holds your foot, but it can't add support that isn't built into the shoe or an insole." },
+      { q: "Why does the top of my foot hurt when I tie my shoes?", a: "Laces can press on a high point of the midfoot, which is common when the arch collapses. Window lacing over that spot removes the pressure." }
+    ]
+  },
+
+  {
+    lang: "en",
+    path: "guides/shin-splints-and-flat-feet",
+    crumbs: [{ name: "Guides", path: "guides/" }],
+    crumbName: "Shin Splints and Flat Feet",
+    date: DATE,
+    title: "Shin Splints and Flat Feet: Causes, Treatment and Shoes",
+    description: "Why flat feet raise the risk of shin splints, how to treat them, when it might be a stress fracture, and which shoes and insoles help you get back to running.",
+    eyebrow: "Flat Feet Academy",
+    h1: "Shin Splints and Flat Feet: Why They Happen and How to Stop Them",
+    lede: "Shin splints are pain along the inner edge of the shinbone, usually after running or a sudden jump in activity. The American Academy of Orthopaedic Surgeons lists flat feet as one of the risk factors, which is why so many flat-footed runners get them.",
+    sections: [
+      {
+        id: "what", h2: "What shin splints are",
+        html: `        <p>The medical name is medial tibial stress syndrome. It's irritation of the muscles, tendons and bone tissue along the inner edge of the tibia. The pain can be sharp or dull, it often comes during or after exercise, and the area is tender to press. It's most common in runners, dancers, military recruits and anyone starting a new exercise program.</p>`
+      },
+      {
+        id: "why-flat-feet", h2: "Why flat feet make them more likely",
+        html: `        <p>With a flat foot, the arch collapses and the foot rolls inward (overpronates) after landing. The muscles on the inner side of the lower leg, which help control that roll, have to work harder and longer on every step. Repeated thousands of times, that extra pull on the shinbone is a common route to shin splints.</p>
+        <p>Other causes add up with it: increasing distance or speed too quickly, adding hills, hard surfaces, and worn-out shoes.</p>`
+      },
+      {
+        id: "treatment", h2: "Treatment",
+        html: `        <p>Most shin splints get better with self-care. Based on AAOS guidance:</p>
+        <ul>
+          <li><strong>Rest from running or jumping for several weeks.</strong> Swim, cycle or use an elliptical instead.</li>
+          <li><strong>Ice</strong> for 20 minutes at a time, several times a day, never directly on the skin.</li>
+          <li><strong>Anti-inflammatory medicine</strong> such as ibuprofen for pain, if it's safe for you.</li>
+          <li><strong>Compression</strong> with an elastic bandage or sleeve.</li>
+          <li><strong>Stretch the calf and lower leg.</strong> Our <a href="/guides/flat-feet-exercises-and-stretches/">flat feet exercise routine</a> covers this.</li>
+          <li><strong>Supportive, cushioned shoes, and orthotics</strong> if you have flat feet or keep getting shin splints.</li>
+        </ul>`
+      },
+      {
+        id: "return", h2: "Getting back to running",
+        html: `        <ol>
+          <li>Wait until you've been pain-free for at least two weeks.</li>
+          <li>Restart at a lower distance, frequency and speed than before.</li>
+          <li>Warm up, and build up slowly over several weeks.</li>
+          <li>If pain comes back, stop, ice, rest a day or two, then restart with shorter, easier sessions.</li>
+        </ol>
+        <div class="callout">
+          <strong>When it might be a stress fracture</strong>
+          Pain in one small spot that you can point to, pain at rest or at night, or pain that doesn't improve with rest needs a doctor. A stress fracture is a small crack in the bone and needs different treatment.
+        </div>`
+      },
+      {
+        id: "shoes", h2: "Shoes and insoles that help",
+        html: `        <ul>
+          <li><strong>A stability shoe</strong> limits inward roll and takes load off the inner shin muscles. See our <a href="/best-running-shoes-flat-feet/">best running shoes for flat feet</a>.</li>
+          <li><strong>Enough cushioning</strong> for your mileage and surface.</li>
+          <li><strong>An arch-support insole</strong> in shoes that don't have much support. See <a href="/best-insoles-for-flat-feet/">best insoles for flat feet</a>.</li>
+          <li><strong>Replace worn shoes.</strong> Midsoles lose support long before the upper looks worn. Use our <a href="/guides/shoe-lifespan-and-rotation/">shoe lifespan calculator</a>.</li>
+          <li><strong>Compression sleeves or socks</strong> can make running feel better for some people. See our <a href="/best-compression-socks-for-flat-feet/">compression socks picks</a>.</li>
+        </ul>`
+      }
+    ],
+    shop: {
+      h2: "Stability shoes and insoles for shin-splint-prone runners",
+      ids: [["brooksAdrenaline", "Guided stability"], ["asicsGelKayano", "Firmer stability, more cushion"], ["superfeetGreen", "Arch support for any shoe"]],
+      all: ["/best-running-shoes-flat-feet/", "See every pick in Best Running Shoes for Flat Feet &rarr;"]
+    },
+    faq: [
+      { q: "Can flat feet cause shin splints?", a: "They're a recognized risk factor. A flat, overpronating foot makes the muscles on the inner side of the lower leg work harder, which strains the shinbone over time." },
+      { q: "How long do shin splints take to heal?", a: "Usually several weeks of rest from high-impact activity. AAOS advises being pain-free for at least two weeks before you start running again." },
+      { q: "Do insoles help shin splints?", a: "They can, especially with flat feet. AAOS lists orthotics for flat feet or recurring shin splints as part of treatment." },
+      { q: "Should I run through shin splints?", a: "No. Running through the pain can turn shin splints into a stress fracture. Switch to low-impact exercise until you're pain-free." },
+      { q: "How do I know if it's a stress fracture?", a: "Pain in one small spot, pain at rest or at night, or pain that doesn't get better with rest. See a doctor; imaging such as an MRI may be needed." }
+    ],
+    sources: [SRC.aaosShin]
+  },
+
+  {
+    lang: "en",
+    path: "guides/how-to-break-in-orthotics",
+    crumbs: [{ name: "Guides", path: "guides/" }],
+    crumbName: "How to Break In Orthotics",
+    date: DATE,
+    title: "How to Break In Orthotics and Insoles: A 2-Week Schedule",
+    description: "A day-by-day schedule for breaking in new orthotics or arch-support insoles, what soreness is normal, what isn't, and how to fit them in your shoes.",
+    eyebrow: "Flat Feet Academy",
+    h1: "How to Break In Orthotics and Insoles: A Two-Week Schedule",
+    lede: "New arch supports often feel strange, and sometimes sore, for the first days. That's normal: your feet are being held in a new position. Building up wear time gradually avoids most of the discomfort that makes people give up on them.",
+    sections: [
+      {
+        id: "why", h2: "Why you need a break-in period",
+        html: `        <p>A flat foot is used to collapsing. A firm orthotic stops that, which changes how the muscles, tendons and joints of the foot and leg share the load. It takes a while to adapt. Rigid and semi-rigid supports, like the <a href="/shoe-reviews/superfeet-green-review/">Superfeet GREEN</a> or <a href="/shoe-reviews/powerstep-pinnacle-review/">Powerstep Pinnacle</a>, need more break-in than soft cushioned insoles.</p>`
+      },
+      {
+        id: "schedule", h2: "A typical schedule",
+        html: `      </div>
+      <div class="container" style="padding:0;">
+        <div class="table-wrap">
+          <table class="compare">
+            <thead>
+              <tr><th scope="col">Days</th><th scope="col">Wear time</th><th scope="col">Notes</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>1&ndash;2</strong></td><td>1&ndash;2 hours</td><td>Normal walking around the house or office.</td></tr>
+              <tr><td><strong>3&ndash;4</strong></td><td>3&ndash;4 hours</td><td>Add an hour a day if it feels fine.</td></tr>
+              <tr><td><strong>5&ndash;7</strong></td><td>Half a day</td><td>Still no runs or long walks in them.</td></tr>
+              <tr><td><strong>8&ndash;10</strong></td><td>Most of the day</td><td>Short easy walks or runs are fine.</td></tr>
+              <tr><td><strong>11&ndash;14</strong></td><td>All day</td><td>Build up to your normal exercise.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="article-body">
+        <p>If a step feels uncomfortable, stay at that step for a few more days instead of pushing on. Some people adapt in a week, some take three or four. If your orthotics came from a podiatrist, follow their schedule if it differs.</p>`
+      },
+      {
+        id: "normal", h2: "What's normal and what isn't",
+        html: `        <p><strong>Normal in the first weeks:</strong></p>
+        <ul>
+          <li>Feeling the arch pressing up into your foot.</li>
+          <li>Mild muscle tiredness in the arch, calves or even knees and hips.</li>
+          <li>The shoe feeling a little tighter.</li>
+        </ul>
+        <p><strong>Not normal. Stop and get the orthotic checked:</strong></p>
+        <ul>
+          <li>Sharp pain, or pain that gets worse each day.</li>
+          <li>Blisters, red marks or numbness.</li>
+          <li>New pain in a place that didn't hurt before, lasting after you take them out.</li>
+          <li>Discomfort that hasn't eased after about three to four weeks.</li>
+        </ul>
+        <p>People with diabetes or reduced feeling in their feet should check their skin daily and talk to their doctor before using firm orthotics.</p>`
+      },
+      {
+        id: "fit", h2: "Fitting them in your shoes",
+        html: `        <ul>
+          <li><strong>Remove the shoe's original insole</strong> unless the orthotic is a thin, three-quarter length one designed to sit on top.</li>
+          <li><strong>Trim full-length insoles</strong> using the shoe's original insole as a template. Cut a little at a time from the toe end.</li>
+          <li><strong>Check the heel sits deep in the cup</strong> and the arch lines up with your arch, not ahead of or behind it.</li>
+          <li><strong>If the shoe feels shallow</strong>, try a heel lock and window lacing. See <a href="/guides/how-to-lace-shoes-for-flat-feet/">how to lace shoes for flat feet</a>.</li>
+          <li><strong>Move them between shoes</strong> only once you're fully broken in, and choose shoes with removable insoles.</li>
+        </ul>`
+      }
+    ],
+    shop: {
+      h2: "Arch supports worth breaking in",
+      ids: [["superfeetGreen", "Firm, structured support"], ["powerstepPinnacle", "Semi-rigid, more cushion"], ["sofSole", "Softer starter insole"]],
+      all: ["/best-insoles-for-flat-feet/", "See every pick in Best Insoles for Flat Feet &rarr;"]
+    },
+    faq: [
+      { q: "How long does it take to break in orthotics?", a: "Usually one to two weeks with a gradual schedule, sometimes three or four weeks for rigid orthotics." },
+      { q: "Is it normal for orthotics to hurt at first?", a: "Mild pressure and muscle tiredness are normal. Sharp pain, blisters, numbness or pain that gets worse are not, and mean the orthotic should be checked." },
+      { q: "Should I wear orthotics all day right away?", a: "No. Start with one or two hours and add about an hour a day. Jumping straight to all-day wear is the most common reason people give up on them." },
+      { q: "Do I take the original insole out?", a: "Usually yes. Most full-length orthotics replace the shoe's insole. Thin three-quarter length supports can sometimes sit on top." },
+      { q: "Can I run in new orthotics?", a: "Wait until you can wear them comfortably most of the day, then start with short, easy runs." }
+    ]
   }
 ];
+
+// Translations: one file per language in scripts/reference-pages-i18n/,
+// each exporting { PAGES } in the same shape as the pages above.
+const I18N = require("path").join(__dirname, "reference-pages-i18n");
+if (require("fs").existsSync(I18N)) {
+  for (const f of require("fs").readdirSync(I18N).filter((n) => n.endsWith(".js")).sort()) PAGES.push(...require(require("path").join(I18N, f)).PAGES);
+}
 
 module.exports = { PAGES };
