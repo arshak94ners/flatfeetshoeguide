@@ -42,7 +42,11 @@ const SRC = {
   aaosKids: ["https://www.orthoinfo.org/en/diseases--conditions/flexible-flatfoot-in-children/", "AAOS OrthoInfo: Flexible Flatfoot in Children"],
   aaosPcfd: ["https://www.orthoinfo.org/bodypart/foot-ankle/posterior-tibial-tendon-dysfunction/", "AAOS OrthoInfo: Progressive Collapsing Foot Deformity (Flatfoot)"],
   hssPttd: ["https://www.hss.edu/health-library/conditions-and-treatments/list/posterior-tibial-tendon-dysfunction", "Hospital for Special Surgery: Posterior Tibial Tendon Dysfunction"],
-  aaosShin: ["https://www.orthoinfo.org/bodypart/kneelower-leg/shin-splints/", "AAOS OrthoInfo: Shin Splints"]
+  aaosShin: ["https://www.orthoinfo.org/bodypart/kneelower-leg/shin-splints/", "AAOS OrthoInfo: Shin Splints"],
+  menzBack: ["https://pmc.ncbi.nlm.nih.gov/articles/PMC3828513/", "Menz et al. (2013), Rheumatology: Foot posture, foot function and low back pain (Framingham Foot Study)"],
+  nielsenRun: ["https://pubmed.ncbi.nlm.nih.gov/23766439/", "Nielsen et al. (2014), British Journal of Sports Medicine: foot pronation and injury risk in novice runners"],
+  ccohsStand: ["https://ccohs.gc.ca/oshanswers/ergonomics/standing/standing_basic.html", "CCOHS: Working in a Standing Position"],
+  ccohsMats: ["https://ccohs.gc.ca/oshanswers/ergonomics/mats.html", "CCOHS: Anti-fatigue Mats"]
 };
 
 const WIDTH_CALC = (t) => `      </div>

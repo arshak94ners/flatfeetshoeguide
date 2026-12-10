@@ -503,7 +503,7 @@ const PAGES = [
       {
         id: "why-standing-is-hard", h2: "Why standing all day is harder than walking",
         html: `        <p>Walking at least changes which muscles are working with each step. Standing still keeps the same tissues loaded for hours, and with flat feet that load sits on the plantar fascia and the tendons trying to hold up the arch. By the end of a shift, many nurses with flat feet describe a deep ache in the arch, heel pain, or tired knees and lower back.</p>
-        <p>The fix is a combination: a shoe with a stable base and support under the arch, cushioning that suits hard floors, and a fit that allows for swelling. Rotating two pairs between shifts also helps, because foam recovers its cushioning between wears. See our <a href="/guides/shoe-lifespan-and-rotation/">shoe lifespan guide</a>.</p>`
+        <p>The fix is a combination: a shoe with a stable base and support under the arch, cushioning that suits hard floors, and a fit that allows for swelling. More tips beyond shoes in <a href="/guides/standing-all-day-with-flat-feet/">standing all day with flat feet</a>. Rotating two pairs between shifts also helps, because foam recovers its cushioning between wears. See our <a href="/guides/shoe-lifespan-and-rotation/">shoe lifespan guide</a>.</p>`
       },
       {
         id: "clog-or-sneaker", h2: "Clog or sneaker?",

@@ -280,6 +280,11 @@ ${kidsTable("big", "en", KIDS_HEAD)}
         </ul>`
       }
     ],
+    shop: {
+      h2: "Shoes that come in several widths",
+      ids: [["newBalance990", "Narrow to extra wide"], ["brooksAdrenaline", "Stability, wide options"], ["superfeetGreen", "Arch support for any shoe"]],
+      all: ["/best-shoes-for-wide-flat-feet/", "See every pick in Best Shoes for Wide Flat Feet &rarr;"]
+    },
     faq: [
       { q: "Should I measure my feet sitting or standing?", a: "Standing, with your weight on the foot. A flat arch spreads under load, so a seated measurement can be several millimeters too small." },
       { q: "What time of day should I measure my feet?", a: "In the late afternoon or evening, when feet are at their largest after a day of walking and standing." },
@@ -334,7 +339,7 @@ ${kidsTable("big", "en", KIDS_HEAD)}
       {
         id: "check", h2: "How to check yourself",
         html: `        <ol>
-          <li><strong>Look at an old pair.</strong> Put your most-worn shoes on a table at eye level and look from behind. An inward lean and inner-edge wear point to overpronation. An outward lean and outer-edge wear point to supination. Most people wear the outer heel a little on landing, so look at the forefoot too.</li>
+          <li><strong>Look at an old pair.</strong> Put your most-worn shoes on a table at eye level and look from behind. An inward lean and inner-edge wear point to overpronation. An outward lean and outer-edge wear point to supination. Most people wear the outer heel a little on landing, so look at the forefoot too. See <a href="/guides/how-to-read-shoe-wear-patterns/">how to read shoe wear patterns</a>.</li>
           <li><strong>Do the wet test.</strong> A full, wide footprint suggests a low arch and overpronation. A footprint with only a thin outer strip between heel and forefoot suggests a high arch and supination.</li>
           <li><strong>Film yourself.</strong> Record your feet from behind on a phone while you walk or jog on a treadmill, then play it back in slow motion. Watch which way the ankle bends after the heel lands.</li>
         </ol>`
@@ -1123,6 +1128,368 @@ ${footLengthTable("ru", ["Длина стопы", "EU", "RU (≈ EU − 1)", "US
       { q: "Should I wear orthotics all day right away?", a: "No. Start with one or two hours and add about an hour a day. Jumping straight to all-day wear is the most common reason people give up on them." },
       { q: "Do I take the original insole out?", a: "Usually yes. Most full-length orthotics replace the shoe's insole. Thin three-quarter length supports can sometimes sit on top." },
       { q: "Can I run in new orthotics?", a: "Wait until you can wear them comfortably most of the day, then start with short, easy runs." }
+    ]
+  },
+
+  // =================== Batch 3 (2026-12-10) ===================
+  {
+    lang: "en",
+    path: "guides/flat-feet-and-back-pain",
+    crumbs: [{ name: "Guides", path: "guides/" }],
+    crumbName: "Flat Feet and Back Pain",
+    date: DATE,
+    title: "Can Flat Feet Cause Back Pain? What the Research Says",
+    description: "How flat feet and overpronation can contribute to lower back pain, what a large study found, the signs your back pain may start at your feet, and what helps.",
+    eyebrow: "Flat Feet Academy",
+    h1: "Can Flat Feet Cause Back Pain? What the Research Actually Says",
+    lede: "Flat feet can play a part in lower back pain, but they're rarely the whole story. The strongest evidence links how the foot moves, not just how flat it looks, to back pain, especially in women. Here's what that means and what's worth trying.",
+    sections: [
+      {
+        id: "research", h2: "What the research found",
+        html: `        <p>The largest study on this is from the Framingham Foot Study, which measured the feet of almost 2,000 adults on a pressure mat and asked about back pain. Published in <em>Rheumatology</em> in 2013, it found:</p>
+        <ul>
+          <li><strong>Foot shape on its own wasn't linked to back pain.</strong> Having a low arch when standing didn't predict it.</li>
+          <li><strong>Foot function was, in women.</strong> Women whose feet rolled inward more while walking (pronated foot function) were about 1.5 times more likely to report lower back pain, even after allowing for age, weight, smoking and mood.</li>
+          <li><strong>No clear link was found in men.</strong></li>
+        </ul>
+        <p>This kind of study shows a link, not that one causes the other. But it fits a sensible mechanism, and the authors suggested that changing foot function, for example with orthotics, may help some people.</p>`
+      },
+      {
+        id: "mechanism", h2: "How flat feet could affect your back",
+        html: `        <p>When a flat foot rolls inward, the shin rotates inward with it. That rotation carries up to the knee and hip and can tilt the pelvis forward slightly. A tilted pelvis increases the curve of the lower back, and the muscles around it work harder to keep you upright. Over a day of standing and walking, that extra work can show up as a dull ache in the lower back.</p>
+        <p>The same chain is why flat feet are linked to <a href="/guides/flat-feet-and-knee-pain/">knee pain</a> and <a href="/guides/shin-splints-and-flat-feet/">shin splints</a>.</p>`
+      },
+      {
+        id: "signs", h2: "Signs your back pain may start at your feet",
+        html: `        <ul>
+          <li>Back pain that builds through a day on your feet and eases when you sit or lie down.</li>
+          <li>It's worse in flat, unsupportive shoes and better in supportive ones.</li>
+          <li>Your shoes wear heavily on the inner edge. See <a href="/guides/how-to-read-shoe-wear-patterns/">how to read your shoe wear</a>.</li>
+          <li>You also have arch, shin or inner-knee aches.</li>
+        </ul>
+        <div class="callout">
+          <strong>See a doctor first if...</strong>
+          your back pain followed an injury, wakes you at night, comes with numbness, tingling or weakness in the legs, problems with bladder or bowel control, fever or unexplained weight loss. Those are not foot problems.
+        </div>`
+      },
+      {
+        id: "what-helps", h2: "What's worth trying",
+        html: `        <ol>
+          <li><strong>Supportive shoes for long days.</strong> A stable shoe with a firm heel counter limits inward roll. The <a href="/shoe-reviews/brooks-adrenaline-gts-review/">Brooks Adrenaline GTS</a> and <a href="/shoe-reviews/new-balance-990-review/">New Balance 990</a> are common starting points.</li>
+          <li><strong>Arch-support insoles</strong> in the shoes you already own, like the <a href="/shoe-reviews/powerstep-pinnacle-review/">Powerstep Pinnacle</a>. Break them in gradually: see <a href="/guides/how-to-break-in-orthotics/">how to break in orthotics</a>.</li>
+          <li><strong>Strengthen the core and hips.</strong> Glute and core work helps control the rotation that starts at the foot.</li>
+          <li><strong>Foot exercises</strong> such as short-foot holds and heel raises. See our <a href="/guides/flat-feet-exercises-and-stretches/">exercise routine</a>.</li>
+          <li><strong>Give it four to six weeks.</strong> If your back isn't clearly better, see a physical therapist or doctor.</li>
+        </ol>`
+      }
+    ],
+    shop: {
+      h2: "Shoes and insoles to try for foot-related back pain",
+      ids: [["brooksAdrenaline", "Supportive daily shoe"], ["powerstepPinnacle", "Arch support for any shoe"], ["newBalance990", "Stable all-day casual"]],
+      all: ["/best-shoes-for-flat-feet/", "See every pick in Best Shoes for Flat Feet &rarr;"]
+    },
+    faq: [
+      { q: "Can flat feet cause lower back pain?", a: "They can contribute. A large study found that women whose feet roll inward more while walking were about 1.5 times more likely to have lower back pain. Flat feet are rarely the only cause." },
+      { q: "Do orthotics help back pain?", a: "They may help when foot mechanics are part of the problem. They're a low-risk thing to try alongside core and hip strengthening, but they don't fix back pain from other causes." },
+      { q: "What shoes are best for flat feet and back pain?", a: "Stable shoes with a firm heel counter, a broad base, good cushioning and room for an insole. Stability running shoes and supportive walking shoes are common choices." },
+      { q: "How do I know if my back pain is from my feet?", a: "Clues include pain that builds through a day of standing, eases when you sit, and improves in supportive shoes, plus inner-edge shoe wear. A physical therapist can check your posture and gait." }
+    ],
+    sources: [SRC.menzBack]
+  },
+
+  {
+    lang: "en",
+    path: "guides/arch-support-vs-cushioning",
+    crumbs: [{ name: "Guides", path: "guides/" }],
+    crumbName: "Arch Support vs. Cushioning",
+    date: DATE,
+    title: "Arch Support vs. Cushioning: Which Do Flat Feet Need?",
+    description: "Arch support and cushioning do different jobs. What each one does for flat feet, when soft shoes make things worse, and how to get both in one shoe.",
+    eyebrow: "Flat Feet Academy",
+    h1: "Arch Support vs. Cushioning: Which One Do Flat Feet Need?",
+    lede: "A soft shoe feels great in the store, but softness isn't support. For flat feet, structure usually matters more than cushioning, and the best shoes give you both. Here's how to tell them apart.",
+    sections: [
+      {
+        id: "difference", h2: "The difference in one sentence each",
+        html: `        <ul>
+          <li><strong>Arch support</strong> controls how your foot moves: it stops the arch collapsing and the foot rolling inward.</li>
+          <li><strong>Cushioning</strong> absorbs impact: it softens each landing but doesn't control movement.</li>
+        </ul>
+        <p>A thick, soft foam can actually let a flat foot sink and roll inward more, because there's nothing firm to push against.</p>`
+      },
+      {
+        id: "compare", h2: "Side by side",
+        html: `      </div>
+      <div class="container" style="padding:0;">
+        <div class="table-wrap">
+          <table class="compare">
+            <thead>
+              <tr><th scope="col"></th><th scope="col">Arch support</th><th scope="col">Cushioning</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Main job</strong></td><td>Control motion, hold the arch</td><td>Absorb impact</td></tr>
+              <tr><td><strong>Feels like</strong></td><td>Firm under the arch, snug heel</td><td>Soft, springy underfoot</td></tr>
+              <tr><td><strong>Where it comes from</strong></td><td>Firm midsole on the inner side, heel counter, insole shape</td><td>Midsole foam thickness and softness</td></tr>
+              <tr><td><strong>Helps with</strong></td><td>Arch and heel pain, overpronation, tired feet</td><td>Hard floors, long distances, sore forefoot</td></tr>
+              <tr><td><strong>Too much of it</strong></td><td>Feels hard, pressure under the arch</td><td>Unstable, foot sinks and rolls in</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="article-body">`
+      },
+      {
+        id: "flat-feet", h2: "What flat feet usually need",
+        html: `        <p>Most people with flat feet do best with <strong>support first, then enough cushioning</strong> for their activity:</p>
+        <ul>
+          <li><strong>Overpronation or arch pain:</strong> a stability shoe like the <a href="/shoe-reviews/brooks-adrenaline-gts-review/">Brooks Adrenaline GTS</a> or <a href="/shoe-reviews/asics-gel-kayano-review/">ASICS Gel-Kayano</a>, which combine firm support with good cushioning.</li>
+          <li><strong>Long days on hard floors:</strong> more cushioning, but on a stable base. A wide max-cushion shoe like the <a href="/shoe-reviews/hoka-bondi-review/">Hoka Bondi</a> plus a supportive insole works for many people.</li>
+          <li><strong>A shoe you love that's too soft:</strong> add a structured insole such as the <a href="/shoe-reviews/superfeet-green-review/">Superfeet GREEN</a>.</li>
+          <li><strong>Supinators</strong> (outer-edge wear) are the exception: they need cushioning more than support. See <a href="/guides/supination-vs-overpronation/">supination vs. overpronation</a>.</li>
+        </ul>`
+      },
+      {
+        id: "test", h2: "Three in-store tests",
+        html: `        <ol>
+          <li><strong>Twist test:</strong> hold the heel and toe and wring the shoe. A supportive shoe resists.</li>
+          <li><strong>Heel squeeze:</strong> press the back of the heel. It should be firm, not collapse.</li>
+          <li><strong>Bend test:</strong> the shoe should bend at the toes, not in the middle.</li>
+        </ol>
+        <p>A shoe can pass all three and still feel soft underfoot. That's the combination you're looking for.</p>`
+      }
+    ],
+    shop: {
+      h2: "Support, cushioning, or both",
+      ids: [["asicsGelKayano", "Support + cushioning"], ["hokaBondi", "Max cushion, stable base"], ["superfeetGreen", "Adds support to any shoe"]],
+      all: ["/best-shoes-for-flat-feet/", "See every pick in Best Shoes for Flat Feet &rarr;"]
+    },
+    faq: [
+      { q: "Are cushioned shoes good for flat feet?", a: "Cushioning alone isn't enough. Very soft shoes can let a flat foot collapse more. Look for cushioning on a stable base with firm support on the inner side." },
+      { q: "Is arch support or cushioning better for plantar fasciitis?", a: "Usually both: arch support to reduce strain on the plantar fascia, and cushioning under the heel. Many stability shoes and supportive insoles provide both." },
+      { q: "Can I add arch support to a cushioned shoe?", a: "Yes. A structured insole is the easiest way to add support to a soft shoe you like, as long as the shoe has a removable insole and enough room." },
+      { q: "Do flat feet need maximum cushioning?", a: "Not necessarily. Many people with flat feet do well in moderately cushioned stability shoes. Max-cushion shoes suit long days on hard floors, ideally with a wide, stable base." }
+    ]
+  },
+
+  {
+    lang: "en",
+    path: "guides/running-with-flat-feet",
+    crumbs: [{ name: "Guides", path: "guides/" }],
+    crumbName: "Running with Flat Feet",
+    date: DATE,
+    title: "Running with Flat Feet: A Beginner's Guide (2026)",
+    description: "Yes, you can run with flat feet. What research says about injury risk, how to choose your first running shoes, and a gradual 8-week plan to start safely.",
+    eyebrow: "Flat Feet Academy",
+    h1: "Running with Flat Feet: A Beginner's Guide",
+    lede: "Flat feet don't stop you from running. A large study of new runners found that moderately pronated feet were not injured more often than neutral feet. What matters more is how fast you build up and whether your shoes feel comfortable.",
+    sections: [
+      {
+        id: "can-you", h2: "Can you run with flat feet?",
+        html: `        <p>Yes. In a one-year study of 927 beginner runners published in the <em>British Journal of Sports Medicine</em>, runners with moderately pronated feet, which is common with flat feet, did not get injured more often than runners with neutral feet. All of them ran in neutral shoes.</p>
+        <p>Two caveats: the study didn't settle the question for <strong>highly</strong> pronated feet, and it only included people who were uninjured at the start. If you already have foot, shin or knee pain, a more supportive shoe is a sensible choice.</p>`
+      },
+      {
+        id: "shoes", h2: "Choosing your first running shoes",
+        html: `        <ul>
+          <li><strong>Comfort first.</strong> Try several pairs and pick the one that feels best when you jog in the store. Comfort is one of the best predictors of a shoe working for you.</li>
+          <li><strong>Stability if you have pain or heavy inner-edge wear.</strong> The <a href="/shoe-reviews/brooks-adrenaline-gts-review/">Brooks Adrenaline GTS</a> and <a href="/shoe-reviews/saucony-guide-review/">Saucony Guide</a> are mild stability shoes that feel natural.</li>
+          <li><strong>Neutral is fine</strong> if you're pain-free and the neutral shoe feels better.</li>
+          <li><strong>Get the width right.</strong> Flat feet often need more room. See the <a href="/shoe-width-chart/">shoe width chart</a>.</li>
+        </ul>
+        <p>More options in our <a href="/best-running-shoes-flat-feet/">best running shoes for flat feet</a>.</p>`
+      },
+      {
+        id: "plan", h2: "A gradual 8-week start",
+        html: `        <p>Three sessions a week, with a rest day between them. Only move to the next week if the last one felt easy and pain-free.</p>
+      </div>
+      <div class="container" style="padding:0;">
+        <div class="table-wrap">
+          <table class="compare">
+            <thead>
+              <tr><th scope="col">Week</th><th scope="col">Each session</th><th scope="col">Total running</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>1</strong></td><td>8 &times; (1 min run, 2 min walk)</td><td>8 min</td></tr>
+              <tr><td><strong>2</strong></td><td>7 &times; (2 min run, 2 min walk)</td><td>14 min</td></tr>
+              <tr><td><strong>3</strong></td><td>6 &times; (3 min run, 1.5 min walk)</td><td>18 min</td></tr>
+              <tr><td><strong>4</strong></td><td>5 &times; (4 min run, 1.5 min walk)</td><td>20 min</td></tr>
+              <tr><td><strong>5</strong></td><td>4 &times; (6 min run, 1.5 min walk)</td><td>24 min</td></tr>
+              <tr><td><strong>6</strong></td><td>3 &times; (9 min run, 1.5 min walk)</td><td>27 min</td></tr>
+              <tr><td><strong>7</strong></td><td>2 &times; (14 min run, 1 min walk)</td><td>28 min</td></tr>
+              <tr><td><strong>8</strong></td><td>25&ndash;30 min easy, continuous</td><td>25&ndash;30 min</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="article-body">
+        <p>Run at a pace where you can still talk. Warm up with five minutes of brisk walking.</p>`
+      },
+      {
+        id: "tips", h2: "Tips that help flat feet in particular",
+        html: `        <ul>
+          <li><strong>Build up slowly.</strong> Sudden jumps in distance or speed cause more injuries than foot type.</li>
+          <li><strong>Strengthen your feet and calves.</strong> Heel raises and short-foot holds two or three times a week. See our <a href="/guides/flat-feet-exercises-and-stretches/">exercise routine</a>.</li>
+          <li><strong>Lace for a secure heel.</strong> A heel lock stops the foot sliding. See <a href="/guides/how-to-lace-shoes-for-flat-feet/">lacing for flat feet</a>.</li>
+          <li><strong>Prefer softer surfaces</strong> such as tracks, trails or treadmills for the first weeks.</li>
+          <li><strong>Watch for shin pain.</strong> It's the most common warning sign. See <a href="/guides/shin-splints-and-flat-feet/">shin splints and flat feet</a>.</li>
+          <li><strong>Replace shoes on time.</strong> Use our <a href="/guides/shoe-lifespan-and-rotation/">shoe lifespan calculator</a>.</li>
+        </ul>`
+      }
+    ],
+    shop: {
+      h2: "Beginner-friendly running shoes for flat feet",
+      ids: [["brooksAdrenaline", "Mild stability, most popular"], ["sauconyGuide", "Lighter stability"], ["asicsGelKayano", "More support and cushion"]],
+      all: ["/best-running-shoes-flat-feet/", "See every pick in Best Running Shoes for Flat Feet &rarr;"]
+    },
+    faq: [
+      { q: "Is it bad to run with flat feet?", a: "No. Research on beginner runners found moderately pronated feet were not injured more often than neutral feet. Building up gradually matters more than foot type." },
+      { q: "Do I need stability shoes for flat feet?", a: "Not always. If you're pain-free, choose the most comfortable shoe. If you have arch, shin or knee pain or heavy inner-edge wear, a stability shoe is a sensible choice." },
+      { q: "How should a beginner with flat feet start running?", a: "With a run-walk plan three times a week, increasing slowly over about eight weeks, in comfortable shoes that fit well, plus simple foot and calf strengthening." },
+      { q: "Can running make flat feet worse?", a: "There's no good evidence that running flattens the arch. Pain usually comes from doing too much too soon or from worn-out shoes." },
+      { q: "Should I run in orthotics?", a: "If you already use them and they're comfortable, yes. Build up wear time first, then start with short, easy runs." }
+    ],
+    sources: [SRC.nielsenRun]
+  },
+
+  {
+    lang: "en",
+    path: "guides/standing-all-day-with-flat-feet",
+    crumbs: [{ name: "Guides", path: "guides/" }],
+    crumbName: "Standing All Day with Flat Feet",
+    date: DATE,
+    title: "Standing All Day with Flat Feet: 10 Ways to Hurt Less",
+    description: "Practical ways to make long shifts on your feet easier with flat feet: shoes, insoles, mats, socks, breaks and stretches, based on workplace safety guidance.",
+    eyebrow: "Flat Feet Academy",
+    h1: "Standing All Day with Flat Feet: 10 Ways to Make It Hurt Less",
+    lede: "Nurses, retail and warehouse workers, cooks, teachers: long hours of standing are hard on any feet, and harder on flat ones. These ten changes, from shoes to mats to micro-breaks, make the biggest difference.",
+    sections: [
+      {
+        id: "why", h2: "Why standing is so hard on flat feet",
+        html: `        <p>Standing still keeps the same muscles working without a break, and blood pools in the lower legs. Canada's workplace safety agency, CCOHS, lists sore feet, swollen legs, muscle fatigue and back pain as common effects of standing work. With flat feet, the arch also sinks further over the day, so the tendons and plantar fascia carry more load the longer you stand.</p>`
+      },
+      {
+        id: "tips", h2: "10 ways to make long shifts easier",
+        html: `        <ol>
+          <li><strong>Wear shoes built for standing.</strong> A firm heel counter, wide stable base, cushioning and a removable insole. See <a href="/best-shoes-for-nurses-with-flat-feet/">shoes for nurses and standing all day</a> and <a href="/best-work-shoes-flat-feet/">work shoes</a>.</li>
+          <li><strong>Add arch support.</strong> A semi-rigid insole like the <a href="/shoe-reviews/powerstep-pinnacle-review/">Powerstep Pinnacle</a> keeps the arch from sinking through the shift.</li>
+          <li><strong>Rotate two pairs.</strong> Foam recovers between wears. See <a href="/guides/shoe-lifespan-and-rotation/">shoe rotation</a>.</li>
+          <li><strong>Stand on an anti-fatigue mat</strong> where you can. CCOHS notes mats reduce fatigue on hard floors, but work best with good footwear, not instead of it.</li>
+          <li><strong>Shift your weight and move.</strong> Change position every few minutes, use a footrest or rail to raise one foot, and walk when you can.</li>
+          <li><strong>Sit when the work allows.</strong> CCOHS recommends a seat for standing workers whenever possible.</li>
+          <li><strong>Wear compression socks.</strong> They can reduce leg swelling and tiredness. See <a href="/best-compression-socks-for-flat-feet/">compression socks for flat feet</a>.</li>
+          <li><strong>Stretch on breaks.</strong> Calf stretches against a wall and rolling the arch on a ball take two minutes.</li>
+          <li><strong>Recover after work.</strong> Raise your legs for 10 to 15 minutes and wear supportive recovery sandals at home instead of going barefoot.</li>
+          <li><strong>Replace worn shoes.</strong> Work shoes on hard floors lose support within months.</li>
+        </ol>`
+      },
+      {
+        id: "shoes", h2: "What to look for in standing shoes",
+        html: `      </div>
+      <div class="container" style="padding:0;">
+        <div class="table-wrap">
+          <table class="compare">
+            <thead>
+              <tr><th scope="col">Feature</th><th scope="col">Why it matters for flat feet</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Firm heel counter</strong></td><td>Stops the heel rolling inward as the arch tires</td></tr>
+              <tr><td><strong>Wide, stable base</strong></td><td>Spreads load and feels steady when standing still</td></tr>
+              <tr><td><strong>Cushioning</strong></td><td>Takes the edge off hard floors</td></tr>
+              <tr><td><strong>Rocker sole</strong></td><td>Eases the push-off when you do walk</td></tr>
+              <tr><td><strong>Removable insole</strong></td><td>Room for your orthotic</td></tr>
+              <tr><td><strong>Slip resistance</strong></td><td>Needed in kitchens, hospitals and wet areas</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="article-body">
+        <p>If your job needs safety footwear, choose a model rated for your workplace hazards, then add your own arch support.</p>`
+      }
+    ],
+    shop: {
+      h2: "Popular picks for long shifts",
+      ids: [["danskoProfessional", "Classic clog for nurses"], ["brooksGhostMax", "Max cushion, rocker"], ["skechersWork", "Slip-resistant work shoe"]],
+      all: ["/best-shoes-for-nurses-with-flat-feet/", "See every pick in Best Shoes for Nurses &rarr;"]
+    },
+    faq: [
+      { q: "What shoes are best for standing all day with flat feet?", a: "Shoes with a firm heel counter, wide stable base, good cushioning and a removable insole for arch support. Clogs, max-cushion shoes and stability walking shoes are common choices." },
+      { q: "Do anti-fatigue mats help flat feet?", a: "They help reduce fatigue on hard floors, but they work best together with supportive shoes, not instead of them." },
+      { q: "Are compression socks good for standing all day?", a: "Many people find they reduce leg swelling and tiredness during long shifts. Choose a comfortable compression level and the right size." },
+      { q: "How can I relieve foot pain after standing all day?", a: "Raise your legs, stretch your calves, roll your arch on a ball, and wear supportive sandals at home instead of going barefoot. If pain persists for weeks, see a podiatrist." }
+    ],
+    sources: [SRC.ccohsStand, SRC.ccohsMats]
+  },
+
+  {
+    lang: "en",
+    path: "guides/how-to-read-shoe-wear-patterns",
+    crumbs: [{ name: "Guides", path: "guides/" }],
+    crumbName: "Reading Shoe Wear Patterns",
+    date: DATE,
+    title: "How to Read Shoe Wear Patterns (and What They Mean)",
+    description: "What the wear on your old shoes says about your feet: inner-edge wear, outer-edge wear, heel wear and forefoot wear explained, with the shoe type each one suggests.",
+    eyebrow: "Flat Feet Academy",
+    h1: "How to Read Your Shoe Wear Pattern, and What It Means for Your Next Pair",
+    lede: "Your old shoes are a free gait analysis. Where the sole is worn, and which way the heel leans, tells you a lot about how your feet move, and whether you need more support, more cushioning, or just a new pair.",
+    sections: [
+      {
+        id: "how", h2: "How to check your shoes",
+        html: `        <ol>
+          <li>Pick a pair you've worn for at least a few months, ideally your walking or running shoes.</li>
+          <li>Turn them over in good light and look at where the tread is smoothest.</li>
+          <li>Put them on a table at eye level and look from behind. Does the heel counter stand straight, lean inward, or lean outward?</li>
+          <li>Look inside at the insole: where are the deepest dents?</li>
+        </ol>`
+      },
+      {
+        id: "patterns", h2: "Common wear patterns",
+        html: `      </div>
+      <div class="container" style="padding:0;">
+        <div class="table-wrap">
+          <table class="compare">
+            <thead>
+              <tr><th scope="col">What you see</th><th scope="col">What it usually means</th><th scope="col">What to look for next</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Inner edge worn, heel leans in</strong></td><td>Overpronation, common with flat feet</td><td>Stability shoe or arch support</td></tr>
+              <tr><td><strong>Outer edge worn along the length, heel leans out</strong></td><td>Supination (underpronation)</td><td>Neutral, cushioned shoe</td></tr>
+              <tr><td><strong>Outer heel worn, even wear after that</strong></td><td>Normal: most people land on the outer heel</td><td>Keep a similar shoe</td></tr>
+              <tr><td><strong>Ball of the foot and big toe worn most</strong></td><td>Pushing off the inner forefoot, often with overpronation</td><td>Stability shoe, check width</td></tr>
+              <tr><td><strong>Very worn heel only</strong></td><td>Strong heel strike, sometimes overstriding</td><td>More heel cushioning, shorter strides</td></tr>
+              <tr><td><strong>One shoe wears differently</strong></td><td>A side-to-side difference in how you move</td><td>Worth a gait check if you have pain</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="article-body">
+        <p>Wear on the outer edge of the heel alone is normal and isn't a sign of supination. Look at the whole sole.</p>`
+      },
+      {
+        id: "flat-feet", h2: "What flat feet usually show",
+        html: `        <p>A flat, overpronating foot usually wears the inner heel and the area under the big toe, and the heel counter leans inward when you look from behind. The insole may show a flattened, wide imprint with no arch gap. If you see this and have arch, shin or knee aches, a stability shoe like the <a href="/shoe-reviews/brooks-adrenaline-gts-review/">Brooks Adrenaline GTS</a> or an insole like the <a href="/shoe-reviews/superfeet-green-review/">Superfeet GREEN</a> is the logical next step. See <a href="/best-shoes-for-overpronation/">best shoes for overpronation</a>.</p>
+        <p>If your shoes wear on the outside instead, read <a href="/guides/supination-vs-overpronation/">supination vs. overpronation</a> before buying a stability shoe.</p>`
+      },
+      {
+        id: "replace", h2: "When wear means it's time for new shoes",
+        html: `        <ul>
+          <li>The tread is smooth in the main contact areas, or the midsole foam shows deep creases.</li>
+          <li>The heel counter leans noticeably or feels soft when pressed.</li>
+          <li>The shoe twists easily when it used to resist.</li>
+          <li>Aches you didn't have before start after walks or runs.</li>
+        </ul>
+        <p>Our <a href="/guides/shoe-lifespan-and-rotation/">shoe lifespan calculator</a> estimates how many miles you have left.</p>`
+      }
+    ],
+    shop: {
+      h2: "The next pair, by wear pattern",
+      ids: [["brooksAdrenaline", "Inner-edge wear"], ["hokaBondi", "Outer-edge wear"], ["superfeetGreen", "Add support to any shoe"]],
+      all: ["/best-shoes-for-overpronation/", "See every pick in Best Shoes for Overpronation &rarr;"]
+    },
+    faq: [
+      { q: "What does wear on the inside of my shoes mean?", a: "Wear on the inner edge, especially at the heel and under the big toe, usually means overpronation, which is common with flat feet." },
+      { q: "What does wear on the outside of my shoes mean?", a: "Wear only on the outer heel is normal. Wear along the whole outer edge, with the heel leaning outward, suggests supination." },
+      { q: "Can shoe wear tell me if I have flat feet?", a: "It gives strong clues. Inner-edge wear and an inward-leaning heel counter are typical. Combine it with the wet footprint test for a better picture." },
+      { q: "Should I replace shoes with uneven wear?", a: "If the heel counter leans or the sole is worn smooth in places, yes. Uneven wear also pushes your foot further into the same pattern." }
     ]
   }
 ];

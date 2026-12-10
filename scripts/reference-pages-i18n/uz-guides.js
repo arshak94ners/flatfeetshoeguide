@@ -68,6 +68,11 @@ const PAGES = [
         </ul>`
       }
     ],
+    shop: {
+      h2: "Turli kenglikda chiqariladigan poyabzallar",
+      ids: [["newBalance990", "Tordan juda kenggacha"], ["brooksAdrenaline", "Stabillik, keng variantlar"], ["superfeetGreen", "Har qanday poyabzal uchun gumbaz tayanchi"]],
+      all: ["/best-shoes-for-wide-flat-feet/", "Barcha tanlovlarimiz &rarr;"]
+    },
     faq: [
       { q: "Oyoqni o'tirib o'lchash kerakmi yoki tik turibmi?", a: "Tik turib, vazningizni oyoqqa berib. Yassi gumbaz yuk ostida yoyiladi, shuning uchun o'tirib o'lchaganda natija bir necha millimetr kichik chiqishi mumkin." },
       { q: "Oyoqni kunning qaysi vaqtida o'lchash kerak?", a: "Kunning ikkinchi yarmida yoki kechqurun, kun bo'yi yurish va tik turishdan keyin oyoqlar eng katta bo'lganda." },
