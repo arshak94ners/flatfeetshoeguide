@@ -77,7 +77,7 @@ module.exports = {
     { href: "guides/", label: "guides", match: ["guides/"] },
     {
       label: "tools",
-      match: ["shoe-finder/", "foot-pain/", "compare/", "shoe-database/", "shoe-size-conversion-chart/"],
+      match: ["shoe-finder/", "foot-pain/", "compare/", "shoe-database/", "shoe-size-conversion-chart/", "shoe-width-chart/", "kids-shoe-size-chart/", "womens-to-mens-shoe-size-conversion/"],
       groups: [
         {
           title: null,
@@ -86,7 +86,9 @@ module.exports = {
             ["foot-pain/", "footPain"],
             ["compare/", "compareTool"],
             ["shoe-database/", "shoeDatabase"],
-            ["shoe-size-conversion-chart/", "sizeChart"]
+            ["shoe-size-conversion-chart/", "sizeChart"],
+            ["shoe-width-chart/", "widthChart"],
+            ["kids-shoe-size-chart/", "kidsSizeChart"]
           ]
         }
       ]
@@ -140,6 +142,8 @@ module.exports = {
         ["compare/", "compareTool"],
         ["shoe-database/", "shoeDatabase"],
         ["shoe-size-conversion-chart/", "sizeChart"],
+        ["shoe-width-chart/", "widthChart"],
+        ["kids-shoe-size-chart/", "kidsSizeChart"],
         ["shoe-reviews/", "reviews"],
         ["comparisons/", "comparisons"],
         ["guides/", "guides"]
@@ -205,6 +209,8 @@ module.exports = {
       compareTool: "Compare tool",
       shoeDatabase: "Shoe database",
       sizeChart: "Shoe size chart",
+      widthChart: "Shoe width chart",
+      kidsSizeChart: "Kids' shoe size chart",
       footerBlurb: "Independent reviews and buying guides for people with flat feet and low arches, written by someone who has them. Research-based, with the drawbacks left in.",
       footerNotMedical: "Written by a flat-footed author, not a medical professional. For persistent pain, see a podiatrist.",
       footerShoes: "Best shoes",
@@ -266,6 +272,8 @@ module.exports = {
       compareTool: "Инструмент сравнения",
       shoeDatabase: "База обуви",
       sizeChart: "Таблица размеров обуви",
+      widthChart: "Таблица полноты обуви",
+      kidsSizeChart: "Размеры детской обуви",
       footerBlurb: "Независимые обзоры и руководства по покупке для людей с плоскостопием и низким сводом стопы от автора, у которого оно тоже есть. На основе исследований, с честными недостатками.",
       footerNotMedical: "Автор сам живёт с плоскостопием, но не является врачом. При постоянной боли обратитесь к подологу.",
       footerShoes: "Лучшая обувь",
@@ -327,6 +335,8 @@ module.exports = {
       compareTool: "Інструмент порівняння",
       shoeDatabase: "База взуття",
       sizeChart: "Таблиця розмірів взуття",
+      widthChart: "Таблиця повноти взуття",
+      kidsSizeChart: "Розміри дитячого взуття",
       footerBlurb: "Незалежні огляди та гіди для людей із плоскостопістю й низьким склепінням від автора, у якого вона теж є. На основі досліджень, з чесними недоліками.",
       footerNotMedical: "Автор сам живе з плоскостопістю, але не є лікарем. При постійному болю зверніться до подолога.",
       footerShoes: "Краще взуття",
@@ -388,6 +398,8 @@ module.exports = {
       compareTool: "Համեմատման գործիք",
       shoeDatabase: "Կոշիկների բազա",
       sizeChart: "Կոշիկների չափսերի աղյուսակ",
+      widthChart: "Կոշիկի լայնության աղյուսակ",
+      kidsSizeChart: "Մանկական կոշիկի չափսեր",
       footerBlurb: "Անկախ ակնարկներ և գնման ուղեցույցներ տափակ ոտքերով և ցածր կամարով մարդկանց համար՝ հեղինակից, ով ինքն էլ ունի տափակ ոտքեր։ Հիմնված հետազոտության վրա՝ անկեղծ թերություններով։",
       footerNotMedical: "Հեղինակն ինքն ունի տափակ ոտքեր, բայց բժիշկ չէ։ Մշտական ցավի դեպքում դիմեք պոդոլոգի։",
       footerShoes: "Լավագույն կոշիկներ",
@@ -449,6 +461,8 @@ module.exports = {
       compareTool: "Салыстыру құралы",
       shoeDatabase: "Аяқ киім дерекқоры",
       sizeChart: "Аяқ киім өлшем кестесі",
+      widthChart: "Аяқ киім енінің кестесі",
+      kidsSizeChart: "Балалар аяқ киімінің өлшемдері",
       footerBlurb: "Жалпақ табан мен төмен күмбезі бар адамдар үшін тәуелсіз шолулар мен сатып алу нұсқаулықтары, авторда да жалпақ табан бар. Зерттеуге негізделген, кемшіліктері де айтылған.",
       footerNotMedical: "Автордың өзі жалпақ табанды, бірақ дәрігер емес. Ауырсыну тұрақты болса, подологқа қаралыңыз.",
       footerShoes: "Үздік аяқ киім",
@@ -510,6 +524,8 @@ module.exports = {
       compareTool: "Taqqoslash vositasi",
       shoeDatabase: "Poyabzallar bazasi",
       sizeChart: "Poyabzal o'lchamlari jadvali",
+      widthChart: "Poyabzal kengligi jadvali",
+      kidsSizeChart: "Bolalar poyabzali o'lchamlari",
       footerBlurb: "Yassi tovon va past gumbazli odamlar uchun mustaqil sharhlar va xarid qo'llanmalari, muallifning o'zida ham yassi tovon bor. Tadqiqotga asoslangan, kamchiliklari ham aytilgan.",
       footerNotMedical: "Muallifning o'zi yassi tovonli, lekin shifokor emas. Doimiy og'riq bo'lsa, podologga murojaat qiling.",
       footerShoes: "Eng yaxshi poyabzallar",
