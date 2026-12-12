@@ -117,6 +117,26 @@ function product(id, lang) {
   throw new Error(`Unknown product id "${id}"`);
 }
 
+
+// ---- "newer model is out" notes (verified Dec 2026: Saucony Hurricane 26 on saucony.com; HOKA Gaviota 6, ASICS GT-2000 15 and
+// New Balance 860v15 listed by the brands/retailers). Only add a model here once a newer version is confirmed.
+const NEWER = {
+  sauconyHurricane25Men: ["Saucony Hurricane 25", "Saucony Hurricane 26"], sauconyHurricane25Women: ["Saucony Hurricane 25", "Saucony Hurricane 26"],
+  hokaGaviota5Men: ["HOKA Gaviota 5", "HOKA Gaviota 6"], hokaGaviota5Women: ["HOKA Gaviota 5", "HOKA Gaviota 6"],
+  asicsGt2000Men: ["ASICS GT-2000 14", "ASICS GT-2000 15"], asicsGt2000Women: ["ASICS GT-2000 14", "ASICS GT-2000 15"],
+  nb860v14: ["New Balance 860v14", "New Balance 860v15"]
+};
+const NEWER_PATH = [["saucony-hurricane-25", "sauconyHurricane25Men"], ["gaviota-5", "hokaGaviota5Men"], ["asics-gt-2000-14", "asicsGt2000Men"], ["new-balance-860-v14", "nb860v14"]];
+const NEWER_TXT = {
+  en: (o, n) => `<strong>Newer version out:</strong> ${n} has been released. The link here is for the ${o}, the previous version, which can be cheaper. Check the listing to see which version you are buying; the advice here is based on the ${o}.`,
+  ru: (o, n) => `<strong>Вышла новая версия:</strong> ${n}. Ссылка здесь ведёт на ${o} — предыдущую версию, она может стоить дешевле. Проверьте в карточке, какую версию вы покупаете; советы на этой странице основаны на ${o}.`,
+  uk: (o, n) => `<strong>Вийшла нова версія:</strong> ${n}. Посилання тут веде на ${o} — попередню версію, вона може коштувати дешевше. Перевірте в картці, яку версію ви купуєте; поради на цій сторінці ґрунтуються на ${o}.`,
+  hy: (o, n) => `<strong>Թողարկվել է նոր տարբերակ՝</strong> ${n}։ Այստեղի հղումը տանում է ${o}՝ նախորդ տարբերակին, որը կարող է ավելի էժան լինել։ Ստուգեք հայտարարության մեջ՝ որ տարբերակն եք գնում. այս էջի խորհուրդները հիմնված են ${o}-ի վրա։`,
+  kk: (o, n) => `<strong>Жаңа нұсқасы шықты:</strong> ${n}. Мұндағы сілтеме алдыңғы нұсқаға — ${o} — апарады, ол арзанырақ болуы мүмкін. Қай нұсқаны сатып алатыныңызды тізімнен тексеріңіз; бұл беттегі кеңестер ${o} негізінде жазылған.`,
+  uz: (o, n) => `<strong>Yangi versiyasi chiqdi:</strong> ${n}. Bu yerdagi havola oldingi versiya — ${o} — ga olib boradi, u arzonroq bo'lishi mumkin. Qaysi versiyani sotib olayotganingizni e'londan tekshiring; bu sahifadagi maslahatlar ${o} asosida yozilgan.`
+};
+function newerNote(lang, o, n) { return `<p class="notice-newer">${(NEWER_TXT[lang] || NEWER_TXT.en)(o, n)}</p>`; }
+
 function shopBox(page) {
   const s = page.shop;
   const ui = UI[page.lang];
@@ -125,6 +145,7 @@ function shopBox(page) {
           <h2 id="shop-heading">${s.h2}</h2>
           <p class="shop-note">${ui.note}</p>
           ${pickList(s.ids.map(([id, label]) => ({ ...product(id, page.lang), label })))}
+${[...new Map(s.ids.filter(([id]) => NEWER[id]).map(([id]) => [NEWER[id][0], NEWER[id]])).values()].map(([o, n]) => "          " + newerNote(page.lang, o, n)).join("\n")}
           <p class="shop-more"><a href="${s.all[0]}">${s.all[1]}</a></p>
         </aside>
 `;
@@ -213,6 +234,7 @@ ${crumbs.map((b, i) => (i === crumbs.length - 1 ? `      <li>${b.name}</li>` : `
         <h1>${page.h1}</h1>
         <p class="muted">${ui.updated} <time datetime="${page.date}">${new Date(page.date + "T00:00:00Z").toLocaleDateString(page.lang, { month: "long", year: "numeric", timeZone: "UTC" })}</time> &middot; <a href="/${home}about/">Arshak Nersisyan</a></p>
         <p class="lede">${page.lede}</p>
+${(() => { const m = NEWER_PATH.find(([k]) => page.path.includes(k)); return m ? "        " + newerNote(page.lang, ...NEWER[m[1]]) : ""; })()}
 
         <div class="toc">
           <h2>${ui.onThisPage}</h2>

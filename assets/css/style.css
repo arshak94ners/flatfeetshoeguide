@@ -1007,6 +1007,7 @@ table.compare img { border-radius: var(--radius-sm); margin-bottom: 0.5rem; }
 .shop-box h2 { margin-top: 0; }
 .shop-box .top-picks { margin-bottom: var(--space-2); }
 @media (min-width: 640px) { .shop-box .top-picks { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); } .shop-box .top-picks:has(> li:nth-child(4):last-child) { grid-template-columns: repeat(2, 1fr); } }
+.notice-newer { margin: var(--space-3) 0; padding: 0.6rem 0.9rem; border-left: 3px solid #b8860b; background: #fbf6e8; border-radius: var(--radius-sm); font-size: 0.95rem; }
 .shop-jump { margin: var(--space-3) 0; padding: 0.6rem 0.9rem; border-left: 3px solid var(--color-accent, #a8550f); background: var(--color-surface, #f4f8f8); border-radius: var(--radius-sm); font-weight: 600; }
 .shop-note { font-size: 0.85rem; color: var(--color-text-muted); }
 .shop-more { margin: 0; font-weight: 600; }
