@@ -32,6 +32,7 @@ const mk = (o) => ({
     { id: "verdict", h2: "Quick verdict", html: `${o.verdict}\n${NOTE(o.name)}` },
     { id: "glance", h2: `${o.name} at a glance`, html: table(["Question", "Short answer"], o.glance) },
     ...o.body,
+    ...(o.more || []),
     { id: "alternatives", h2: "Alternatives to consider", html: o.alts },
     { id: "try", h2: "How to try it without wasting money", html: `${o.tryIntro}\n${TRY}\n${o.tryOutro}` }
   ],
@@ -94,6 +95,33 @@ const PAGES = [
         html: `        <p>Compared with a classic guided-stability trainer such as the <a href="/shoe-reviews/brooks-adrenaline-gts-review/">Brooks Adrenaline GTS</a>, the Arahi aims for a lighter, more cushioned feel with comparable mild support. Compared with the <a href="/shoe-reviews/saucony-guide-review/">Saucony Guide</a>, it leans more cushioned. Compared with the ASICS line, it is less structured underfoot. For a head-to-head, see <a href="/comparisons/hoka-arahi-9-vs-brooks-adrenaline-gts/">Hoka Arahi 9 vs. Brooks Adrenaline GTS</a>, <a href="/comparisons/hoka-arahi-9-vs-hoka-gaviota-5/">Arahi 9 vs. Gaviota 5</a> and <a href="/comparisons/hoka-arahi-9-vs-saucony-hurricane-25/">Arahi 9 vs. Saucony Hurricane 25</a>.</p>`
       }
     ],
+    more: [
+      {
+        id: "degree", h2: "Mild, moderate or severe: where the Arahi fits",
+        html: `        <p>Flat feet are a range, not a single condition. With a mild case, the arch drops when you stand but you have no pain and little inward roll; most stability shoes work, and the Arahi's gentle J-Frame is plenty. With a moderate case you notice tired arches, some inner-edge wear on old shoes, and perhaps shin or knee grumbles after distance. That is the Arahi's sweet spot, because it adds guidance without a harsh feel.</p>
+        <p>With a severe case, where the ankle visibly tilts inward or you are on your feet all day, a firmer and wider base is usually the safer bet. If you aren't sure which group you are in, <a href="/guides/how-to-tell-if-you-have-flat-feet/">how to tell if you have flat feet</a> and the wear-pattern guide linked later on this page will help you decide.</p>`
+      },
+      {
+        id: "activities", h2: "Running, walking or standing all day",
+        html: `        <p>For running, the Arahi suits easy and steady paces; it is built as a daily trainer, not a racing shoe, and <a href="/guides/running-with-flat-feet/">running with flat feet</a> explains how to build mileage gradually in any new stability shoe. For walking, the cushioned midsole and guided base are comfortable on pavement, and our <a href="/best-walking-shoes-flat-feet/">best walking shoes for flat feet</a> list shows how it sits against dedicated walking models.</p>
+        <p>For long shifts on hard floors, the rocker-style shape can feel a little different from a flat, traditional sole. Some people love it and some feel slightly unsteady when standing still. If that is your main use, test it on the kind of floor you work on before keeping it.</p>`
+      },
+      {
+        id: "weeks", h2: "What to expect over the first few weeks",
+        html: `        <p>A well-chosen stability shoe should feel comfortable almost immediately. Expect a short adjustment period of a few outings as the midsole softens slightly and your feet get used to being guided; that is normal. What is not normal is sharp arch pain, a pinched inner ankle, or numb toes. Treat those as fit problems, not break-in.</p>
+        <p>A sensible approach is to wear the shoes for short walks first, then add distance over the following weeks. If your arches feel less tired at the end of the day than they did in your old shoes, that is the best sign the support is doing its job.</p>`
+      },
+      {
+        id: "insole-check", h2: "Checking orthotic and insole compatibility",
+        html: `        <p>Before relying on this shoe with an orthotic, read the listing for a removable insole and look at the photos or description for any mention of it. Do not assume; confirm. When it arrives, take out the stock footbed, set your orthotic in its place and stand on it. Your heel should sit down in the cup rather than perched on top, and your toes should still have room.</p>
+        <p>If the shoe feels tight over the top of the foot once the orthotic is in, a thinner insole or a different model may be better. Our guide to <a href="/guides/how-long-do-insoles-last/">how long insoles last</a> also helps you judge when an old insole is dragging down an otherwise good shoe.</p>`
+      },
+      {
+        id: "replace", h2: "Signs it isn't working, and when to replace it",
+        html: `        <p>Warning signs include arch or heel pain that gets worse across the first weeks, the ankle still collapsing inward when you look at your feet from behind, or new aches in the knee or hip. If you see any of these, stop wearing the shoe for long stretches and try a firmer option.</p>
+        <p>Over time all midsoles flatten. Look at the soles for uneven wear and creasing in the foam; <a href="/guides/how-to-read-shoe-wear-patterns/">how to read shoe wear patterns</a> shows what to look for, and <a href="/guides/shoe-lifespan-and-rotation/">shoe lifespan and rotation</a> explains when and why to swap in a second pair. If pain persists regardless of footwear, see a podiatrist; our <a href="/medical-disclaimer/">medical disclaimer</a> explains the limits of what a site like this can tell you.</p>`
+      }
+    ],
     alts: `        <ul>
           <li><a href="/comparisons/hoka-arahi-9-vs-hoka-gaviota-5/">Hoka Gaviota 5</a> if you want more support and structure from the same brand.</li>
           <li><a href="/comparisons/hoka-arahi-9-vs-brooks-adrenaline-gts/">Brooks Adrenaline GTS</a> for a proven guided-stability daily trainer. See <a href="/shoe-reviews/brooks-adrenaline-gts-review/">the full review</a>.</li>
@@ -112,7 +140,10 @@ const PAGES = [
       { q: "Is the Hoka Arahi 9 a stability shoe?", a: "Yes. It is Hoka's stability model, using the J-Frame instead of a hard plastic post. It guides the foot more softly than older-style stability trainers." },
       { q: "Do I need an insole with the Hoka Arahi 9?", a: "Not always. If you already use an orthotic, replace the stock insole and re-check the fit. Otherwise try it as is for a couple of weeks and add arch support if your arches still ache." },
       { q: "Is the Arahi 9 good for walking and standing?", a: "It can be. The cushioning and guided base suit walking, though some people prefer a wider, flatter shoe for all-day standing. Try it on a hard floor before committing." },
-      { q: "Does the Arahi 9 come in wide sizes?", a: "Width options vary by version and retailer. Check the current options on the listing and measure your feet first." }
+      { q: "Does the Arahi 9 come in wide sizes?", a: "Width options vary by version and retailer. Check the current options on the listing and measure your feet first." },
+      { q: "How long should a stability shoe like the Arahi 9 last?", a: "It varies with your weight, surface and weekly use. Rather than counting miles, watch for flattened foam, uneven wear and returning aches, and rotate two pairs if you wear them daily." },
+      { q: "Should I buy the Arahi 9 or the Gaviota 5 if I am unsure?", a: "If your symptoms are mild to moderate, the Arahi is the lighter-feeling choice. If you suspect you need more structure, the Gaviota is the firmer step up. Try both if the return policy allows." },
+      { q: "Can I wear the Arahi 9 for work on my feet all day?", a: "Many people do, but test it on your real floor first. The cushioning helps with impact, though some prefer a flatter, more traditional sole for standing." }
     ]
   }),
 
@@ -169,6 +200,33 @@ const PAGES = [
         html: `        <p>The Adrenaline GTS is Brooks' mild-to-moderate stability shoe; the Beast and Ariel are the firmer step up. If you've read the <a href="/guides/stability-vs-neutral-vs-motion-control/">stability vs. neutral vs. motion control</a> guide and you are unsure which side of the line you sit on, start with the Adrenaline. Move to the Beast or Ariel if the Adrenaline still lets your arch or knee ache, or your wear pattern shows heavy inner-edge wear. For a direct pairing with a Hoka alternative, see <a href="/comparisons/hoka-gaviota-5-vs-brooks-beast-gts-24/">Hoka Gaviota 5 vs. Brooks Beast GTS 24</a>.</p>`
       }
     ],
+    more: [
+      {
+        id: "severity", h2: "Matching the Beast to the severity of your flat feet",
+        html: `        <p>It helps to be honest about where you sit on the range. Mild flat feet with no symptoms rarely need a maximum-support shoe, and wearing one anyway can feel bulky. Moderate flat feet, with tired arches and some inward roll, often do well in the <a href="/shoe-reviews/brooks-adrenaline-gts-review/">Adrenaline GTS</a>.</p>
+        <p>Severe flat feet, where the arch is fully collapsed and the ankle tilts inward, or where body weight adds a lot of load, are where the Beast and Ariel make sense. The wide base and firm structure are aimed at exactly that group. If you have had pain for months despite trying lighter shoes, this is a reasonable next step.</p>`
+      },
+      {
+        id: "fit-test", h2: "A step-by-step fit test for a firm shoe",
+        html: `        <p>Firm, structured shoes can hide problems for the first few minutes, so test them methodically. Start by standing with your full weight on both feet and looking down: the shoe should not bulge outward at the sides, which would mean it is too narrow, nor should your foot slide around inside.</p>
+        <p>Next, walk a few lengths on a hard surface and notice whether the inside edge of the arch is pressing on you. Some firmness is expected; a hard ridge is not. Then try to bend the shoe at the forefoot. A stable shoe should flex where your toes bend, not in the middle. Finally, wear it for a longer stretch at home, indoors only, so you can still return it if it doesn't suit.</p>`
+      },
+      {
+        id: "break-in", h2: "Break-in and what the first weeks feel like",
+        html: `        <p>Max-support shoes often feel stiffer at first than softer neutral trainers. Expect the midsole to loosen slightly over the first several outings. It should never hurt. If you are moving from a flat, flexible shoe, introduce the Beast or Ariel gradually, perhaps a few hours a day at first, so that your feet and calves can adapt to the extra structure.</p>
+        <p>Many people notice that the sensation of the arch being held up fades into the background after a week or two. If it doesn't, and you still feel pressure, go back to the fit test above.</p>`
+      },
+      {
+        id: "too-much", h2: "Signs you have too much support",
+        html: `        <p>More correction is not always better. Watch for pain along the outer edge of the foot or ankle, a feeling that the shoe is pushing your foot outward, new knee aches on the outside, or toes that feel cramped. These can mean the shoe is steering you further than your foot needs.</p>
+        <p>In that case, step down to a milder stability shoe or a neutral one with a good insole. Our guide to <a href="/guides/arch-support-vs-cushioning/">arch support vs. cushioning</a> can help you decide what your feet are really asking for.</p>`
+      },
+      {
+        id: "replace", h2: "When to replace it and when to see a professional",
+        html: `        <p>Heavier wearers compress midsoles faster, so check the shoes regularly. Press a thumb into the inside of the midsole, look for creases in the foam, and compare the shoes side by side on a flat surface to see whether one leans inward. <a href="/guides/how-to-read-shoe-wear-patterns/">How to read shoe wear patterns</a> walks through this, and <a href="/guides/shoe-lifespan-and-rotation/">shoe lifespan and rotation</a> covers pairing two shoes.</p>
+        <p>If pain continues despite supportive shoes, or if one foot is much worse than the other, see a podiatrist. See our <a href="/medical-disclaimer/">medical disclaimer</a> for what this site can and cannot do.</p>`
+      }
+    ],
     alts: `        <ul>
           <li><a href="/comparisons/hoka-gaviota-5-vs-brooks-beast-gts-24/">Hoka Gaviota 5</a>, a cushioned, structured Hoka alternative.</li>
           <li><a href="/shoe-reviews/brooks-adrenaline-gts-review/">Brooks Adrenaline GTS</a> if the Beast or Ariel feels like too much.</li>
@@ -188,7 +246,10 @@ const PAGES = [
       { q: "What is the women's version of the Brooks Beast?", a: "The Ariel GTS 24. It is Brooks' women's maximum-support stability shoe and follows the same approach as the Beast." },
       { q: "Is the Beast or Ariel better than the Adrenaline GTS?", a: "It is more supportive, not automatically better. If the Adrenaline controls your symptoms, you don't need to move up. Choose the Beast or Ariel when you need more structure." },
       { q: "Can I use an orthotic in the Beast GTS 24?", a: "Generally yes; the insole is removable in most Brooks stability shoes. Swap it for your orthotic and check the fit, and see our guide to insoles for flat feet." },
-      { q: "Does the Beast GTS 24 come in wide sizes?", a: "Brooks commonly offers multiple widths in its stability range. Check the options listed for this version before you order." }
+      { q: "Does the Beast GTS 24 come in wide sizes?", a: "Brooks commonly offers multiple widths in its stability range. Check the options listed for this version before you order." },
+      { q: "Is the Beast GTS 24 too heavy or bulky for walking?", a: "It is built for stability rather than lightness, so it will feel more substantial than a performance trainer. Many walkers and people who stand all day value that, but try it first if weight matters to you." },
+      { q: "Can I run in the Beast GTS 24 or Ariel GTS 24?", a: "Yes, at easy and steady paces, particularly for heavier runners who need support. It is not designed for fast, light running, so look elsewhere for speed work." },
+      { q: "How do I know if I need to move up from the Adrenaline GTS?", a: "If your arches, knees or shins still ache in the Adrenaline, or your old shoes show heavy inner-edge wear, a firmer step is reasonable. If the Adrenaline controls your symptoms, stay with it." }
     ]
   }),
 
@@ -244,6 +305,33 @@ const PAGES = [
         html: `        <p>Against the <a href="/comparisons/brooks-adrenaline-gts-vs-asics-gt-2000-14/">Brooks Adrenaline GTS</a>, the GT-2000 is the other classic mild-stability daily trainer; the choice often comes down to fit and personal feel. Against the <a href="/comparisons/asics-gt-2000-14-vs-saucony-hurricane-25/">Saucony Hurricane 25</a>, the GT-2000 is more everyday and balanced, while the Hurricane leans plusher. And against the <a href="/comparisons/mizuno-wave-inspire-22-vs-asics-gt-2000-14/">Mizuno Wave Inspire 22</a>, the Mizuno uses a Wave plate for a different, firmer-feeling kind of stability.</p>`
       }
     ],
+    more: [
+      {
+        id: "orthotic", h2: "Using an orthotic or insole with the GT-2000 14",
+        html: `        <p>Plenty of people with flat feet add an insole to a stability shoe, and the question is whether the shoe allows it. Check the listing to see whether the insole is removable and look for any description of the footbed. Don't assume. Once the shoe arrives, take out the stock insole and compare it with your own, then trace the old one over the new to be sure the shapes match.</p>
+        <p>Stand on the combination. The heel should seat down into the cup, and you shouldn't feel pressure across the top of the foot. If you do, try a thinner insole. For choices, see <a href="/best-insoles-for-flat-feet/">best insoles for flat feet</a>.</p>`
+      },
+      {
+        id: "severity", h2: "Mild, moderate and severe: where this shoe sits",
+        html: `        <p>For a mild case, the GT-2000's guidance is usually more than enough, and a neutral shoe with a good insole is another path. For a moderate case, with tired arches and some inner-edge wear, it is a strong fit. For a severe case, you may find that a wider, firmer shoe does more for your symptoms.</p>
+        <p>A useful rule: choose the least support that keeps you comfortable. That is the logic behind <a href="/guides/stability-vs-neutral-vs-motion-control/">stability vs. neutral vs. motion control</a>, and it applies to this model as much as any other.</p>`
+      },
+      {
+        id: "weeks", h2: "What to expect after a few weeks",
+        html: `        <p>In the first week, notice whether your feet feel supported or simply restricted. By weeks two to four, a good match shows up as less end-of-day arch fatigue, steadier knees and no new hot spots. Keep a short note of how your feet feel at the end of each day; it makes the comparison with your old shoes honest rather than based on memory.</p>
+        <p>If the shoe still feels awkward after a few weeks, don't force it. Return it if you still can, or try a different brand. Fit and feel matter as much as the support design.</p>`
+      },
+      {
+        id: "use", h2: "Daily running, walking or a day on your feet",
+        html: `        <p>The GT-2000 is a daily trainer, so it fits easy runs, brisk walks and general errands. It does not try to do everything: it isn't a fast racing shoe and it isn't a plush recovery shoe. For standing work, make sure the rear of the shoe holds your heel firmly, since a heel that slips undermines the support.</p>
+        <p>If you do mostly walking, compare it with the options in <a href="/best-walking-shoes-flat-feet/">best walking shoes for flat feet</a> before deciding.</p>`
+      },
+      {
+        id: "replace", h2: "Signs it isn't working, and when to replace it",
+        html: `        <p>If your arches ache more than they did before, or your ankle still tips inward, the support level is wrong for you. Replace the shoe when the midsole looks compressed, the outsole is wearing unevenly, or the aches return. Our guide to <a href="/guides/how-to-read-shoe-wear-patterns/">reading shoe wear patterns</a> and <a href="/guides/shoe-lifespan-and-rotation/">shoe lifespan and rotation</a> explain the details.</p>
+        <p>Persistent pain deserves a professional opinion. See a podiatrist, and read our <a href="/medical-disclaimer/">medical disclaimer</a> for the limits of general advice.</p>`
+      }
+    ],
     alts: `        <ul>
           <li><a href="/comparisons/brooks-adrenaline-gts-vs-asics-gt-2000-14/">Brooks Adrenaline GTS</a>, the benchmark mild-stability shoe.</li>
           <li><a href="/comparisons/asics-gt-2000-14-vs-saucony-hurricane-25/">Saucony Hurricane 25</a> for more cushion.</li>
@@ -263,7 +351,10 @@ const PAGES = [
       { q: "Is the GT-2000 a stability shoe?", a: "Yes. The GT-2000 is ASICS' everyday stability line, designed to limit excess inward roll." },
       { q: "Is the GT-2000 14 good for walking?", a: "It works well for walking and light standing thanks to its stable base and secure heel. Try it on hard floors to confirm the cushioning suits you." },
       { q: "Can I put an orthotic in the GT-2000 14?", a: "Usually yes. Remove the stock insole, drop in your orthotic and check the heel and toe room before wearing it for long." },
-      { q: "Does the GT-2000 14 run narrow?", a: "Fit varies by version and width. Check the listed width options and measure your feet standing before ordering." }
+      { q: "Does the GT-2000 14 run narrow?", a: "Fit varies by version and width. Check the listed width options and measure your feet standing before ordering." },
+      { q: "Is the GT-2000 14 good for wide feet?", a: "It depends on the width options listed for this version. Measure your feet standing, check the shoe width chart and look at what is offered before ordering; a wide-fit brand may serve you better." },
+      { q: "Should I choose the GT-2000 14 over the Adrenaline GTS?", a: "They are close rivals. Choose whichever fits your foot shape more comfortably, since both give mild to moderate stability. Trying both is the best test." },
+      { q: "How soon will I know if the GT-2000 14 suits me?", a: "Usually within a couple of weeks of regular wear. Look for less end-of-day arch fatigue and no new aches. Pain in the first week is a reason to return it." }
     ]
   }),
 
@@ -319,6 +410,33 @@ const PAGES = [
         html: `        <p>Against the <a href="/comparisons/asics-gt-2000-14-vs-saucony-hurricane-25/">ASICS GT-2000 14</a>, the Hurricane is plusher and the ASICS is more balanced. Against the <a href="/comparisons/hoka-arahi-9-vs-saucony-hurricane-25/">Hoka Arahi 9</a>, both are cushioned stability shoes, and the choice tends to come down to how each one feels on your foot. Against the <a href="/shoe-reviews/brooks-adrenaline-gts-review/">Brooks Adrenaline GTS</a>, the Hurricane is softer and less guided.</p>`
       }
     ],
+    more: [
+      {
+        id: "softness", h2: "Why a soft shoe can still be a stability shoe",
+        html: `        <p>People often assume that support means firmness. The Hurricane shows a different approach: a soft midsole with a firmer medial section that does the guiding. The foam cushions landings, while the shaped inner side limits how far the foot rolls inward. For a flat foot that is sore from impact, this can feel better than a hard, rigid shoe.</p>
+        <p>The trade-off is that softer foam can feel less stable on uneven ground and may compress faster under heavy loads. If you like to feel the ground, a firmer shoe may suit you.</p>`
+      },
+      {
+        id: "standing", h2: "A day on your feet",
+        html: `        <p>For standing and walking all day, the Hurricane's cushion is a draw. Hard floors transmit impact up through the foot, and a soft midsole takes some of it. Still, test it for balance: stand still, shift your weight side to side, and see if the shoe feels wobbly. If it does, it may not give you the steadiness you need at work.</p>
+        <p>Compare it against the list at <a href="/best-walking-shoes-flat-feet/">best walking shoes for flat feet</a> if walking is your main activity.</p>`
+      },
+      {
+        id: "break-in", h2: "Break-in and the first few weeks",
+        html: `        <p>Plush shoes usually feel comfortable at once, which can hide fit problems. Pay attention to heel hold and toe room as the foam settles over the first few outings. Add distance gradually rather than doing a long run the first day.</p>
+        <p>Over the first month, a good match shows up as less ache after long days. If you feel your foot sinking inward more as you tire, the shoe may be too soft for your needs and a firmer structure might serve you better.</p>`
+      },
+      {
+        id: "orthotic", h2: "Insole and orthotic checks",
+        html: `        <p>Read the listing for a removable insole before you buy, and don't assume. Soft midsoles sometimes feel different with an orthotic on top, because the combination of two cushioned layers can make the shoe feel high and slightly unstable. Test by standing on both feet and rocking side to side.</p>
+        <p>If it feels tippy, a thinner insole may work better. See <a href="/best-insoles-for-flat-feet/">best insoles for flat feet</a> for ideas, and <a href="/guides/arch-support-vs-cushioning/">arch support vs. cushioning</a> to understand what each layer adds.</p>`
+      },
+      {
+        id: "replace", h2: "When to replace it, and when to get help",
+        html: `        <p>Soft foams tend to show wear as visible creasing and a lopsided look from behind. Check your shoes regularly, and swap them when the midsole looks tired or your aches return. <a href="/guides/how-to-read-shoe-wear-patterns/">How to read shoe wear patterns</a> and <a href="/guides/shoe-lifespan-and-rotation/">shoe lifespan and rotation</a> are the guides to read.</p>
+        <p>If your pain doesn't improve with supportive shoes, see a podiatrist; the <a href="/medical-disclaimer/">medical disclaimer</a> sets out what this site can and cannot advise.</p>`
+      }
+    ],
     alts: `        <ul>
           <li><a href="/comparisons/asics-gt-2000-14-vs-saucony-hurricane-25/">ASICS GT-2000 14</a>, a balanced everyday stability shoe.</li>
           <li><a href="/comparisons/hoka-arahi-9-vs-saucony-hurricane-25/">Hoka Arahi 9</a>, another cushioned stability option.</li>
@@ -338,7 +456,11 @@ const PAGES = [
       { q: "Is the Hurricane 25 a stability shoe?", a: "Yes. It is Saucony's cushioned stability shoe, giving support through a firmer medial section and heel rather than a rigid post." },
       { q: "Hurricane or Guide for flat feet?", a: "The Hurricane is plusher; the Guide is lighter and gives milder support. Choose the Hurricane for impact sensitivity, the Guide for a lighter, lower-cost option." },
       { q: "Can I use my own insole in the Hurricane 25?", a: "Usually. Remove the stock insole, test the orthotic and check the heel and toe room. A very thick orthotic may make the fit snug." },
-      { q: "Does the Hurricane 25 suit walking?", a: "Yes, many walkers like the cushioning and stable base. Try it on hard floors to make sure the softness suits you." }
+      { q: "Does the Hurricane 25 suit walking?", a: "Yes, many walkers like the cushioning and stable base. Try it on hard floors to make sure the softness suits you." },
+      { q: "Is the Hurricane 25 too soft for flat feet?", a: "For some people, yes. If your foot sinks inward as you tire, a firmer stability shoe may be better. Test on a hard floor and watch how stable it feels." },
+      { q: "Hurricane 25 or Hoka Arahi 9 for flat feet?", a: "Both are cushioned stability shoes. The best choice usually comes down to fit and feel, so try both if you can." },
+      { q: "Does the Hurricane 25 suit long runs?", a: "Its cushioned design is aimed at easy and longer runs. Build distance gradually and check how your arches feel afterward." },
+      { q: "How do I tell whether the Hurricane 25 gives enough support for my arches?", a: "Stand on a hard floor, shift your weight from side to side and look at your ankles from behind in a mirror. If the ankle stays upright and your arches feel relaxed after a day of wear, the support is likely adequate. If the foot sinks inward or the shoe feels wobbly, try a firmer stability model and compare the two over a couple of weeks." }
     ]
   }),
 
@@ -395,6 +517,33 @@ const PAGES = [
         html: `        <p>The <a href="/comparisons/new-balance-860-v14-vs-brooks-adrenaline-gts/">860 v14 vs. Brooks Adrenaline GTS</a> comparison covers the closest rival: the Adrenaline's GuideRails guide the foot more actively, while the 860's medial post is more traditional. For a different brand's take, the <a href="/comparisons/asics-gt-2000-14-vs-saucony-hurricane-25/">ASICS GT-2000 14 and Saucony Hurricane 25</a> are worth considering. For an everyday sneaker rather than a running-style shoe, the <a href="/shoe-reviews/new-balance-990-review/">New Balance 990</a> is a firmer, premium alternative.</p>`
       }
     ],
+    more: [
+      {
+        id: "width-test", h2: "A step-by-step width and fit test",
+        html: `        <p>Since width is a main reason to look at New Balance, test it properly. Measure both feet standing, in the afternoon, and use the <a href="/shoe-width-chart/">shoe width chart</a> to see where you fall. Then check which widths are listed for this version.</p>
+        <p>When the shoes arrive, put them on with your usual socks, stand and look at the sides of the forefoot: there should be no bulging of the upper. Wiggle your toes and check there is about a thumb's width in front. Walk around for several minutes and notice any rubbing at the bunion joint or little toe. If your toes feel squeezed, try a wider width instead of a bigger size.</p>`
+      },
+      {
+        id: "severity", h2: "Mild, moderate and severe flat feet",
+        html: `        <p>A mild case rarely needs more than a light stability shoe. A moderate case, with tired arches and inward roll, is where the 860's medial post helps. For a severe case, with a collapsed arch or significant body weight, a broader, firmer shoe is worth a look.</p>
+        <p>If you aren't sure which group you fall into, take the <a href="/shoe-finder/">shoe finder quiz</a> and read <a href="/guides/how-to-tell-if-you-have-flat-feet/">how to tell if you have flat feet</a>.</p>`
+      },
+      {
+        id: "orthotic", h2: "Orthotic compatibility",
+        html: `        <p>Check the listing for a removable insole, and don't assume. If you use an orthotic, remove the stock one, put yours in and stand on it. The heel should seat well and the shoe shouldn't feel tight across the top. New Balance's width choices can help here: a wider width gives extra volume for an orthotic.</p>
+        <p>See <a href="/best-insoles-for-flat-feet/">best insoles for flat feet</a> for options.</p>`
+      },
+      {
+        id: "weeks", h2: "What to expect after a few weeks",
+        html: `        <p>A medial post feels firm at first. After a few wears the shoe should settle, and by week two or three you should notice steadier footing and less end-of-day soreness. Add distance gradually if you are running, and see <a href="/guides/running-with-flat-feet/">running with flat feet</a> for pacing tips.</p>
+        <p>If you notice pressure on the inside of the arch that doesn't fade, or your toes feel pushed together, go back to the fit test and consider another width.</p>`
+      },
+      {
+        id: "replace", h2: "Signs it isn't working, and replacement",
+        html: `        <p>If your arches still ache, your ankle still collapses inward, or you get new pain on the outside of the knee, the shoe may not be the right level of support. A medial post can also wear and compress; check it by looking at the inside of the shoe from behind. Our guides to <a href="/guides/how-to-read-shoe-wear-patterns/">reading shoe wear patterns</a> and <a href="/guides/shoe-lifespan-and-rotation/">shoe lifespan and rotation</a> cover the details.</p>
+        <p>If symptoms persist, see a podiatrist. The <a href="/medical-disclaimer/">medical disclaimer</a> explains the limits of this guide.</p>`
+      }
+    ],
     alts: `        <ul>
           <li><a href="/comparisons/new-balance-860-v14-vs-brooks-adrenaline-gts/">Brooks Adrenaline GTS</a>, the main stability rival.</li>
           <li><a href="/shoe-reviews/new-balance-928-review/">New Balance 928</a> for a dedicated walking shoe.</li>
@@ -414,7 +563,11 @@ const PAGES = [
       { q: "Is the 860 v14 a stability shoe?", a: "Yes. It is New Balance's stability line, using a medial post to limit inward roll." },
       { q: "Does the 860 v14 come in wide sizes?", a: "New Balance commonly offers several widths. Check the options listed for this version and measure your feet standing first." },
       { q: "860 or 928 for flat feet?", a: "The 860 is a running-style stability shoe; the 928 is a dedicated walking shoe. Choose the 860 if you run or want a lighter feel, the 928 for walking and standing." },
-      { q: "Can I use an orthotic in the 860 v14?", a: "Usually yes. Remove the stock insole, test the orthotic and check the fit before long wear." }
+      { q: "Can I use an orthotic in the 860 v14?", a: "Usually yes. Remove the stock insole, test the orthotic and check the fit before long wear." },
+      { q: "Is the 860 v14 better than the Brooks Adrenaline GTS for wide feet?", a: "It can be, because New Balance commonly offers more width options. Check what is listed for each current version before choosing." },
+      { q: "Is the 860 v14 suitable for walking all day?", a: "Many people use it that way. Test it on your usual floor, and compare with the NB 928 if walking is your only use." },
+      { q: "Will the 860 v14 feel firm?", a: "Its medial post gives a firmer, more traditional feel than a plush neutral shoe. If you want a softer ride, consider a cushioned stability model such as the Saucony Hurricane 25." },
+      { q: "What should I check on the listing before buying the 860 v14 for flat feet?", a: "Look for the width options offered, whether the insole is removable, the size range and the return policy. Compare the width letter with your measurements from the shoe width chart rather than guessing, and keep the box in case you need to exchange for a different size or width." }
     ]
   })
 ];
