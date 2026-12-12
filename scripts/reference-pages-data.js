@@ -1509,4 +1509,7 @@ if (require("fs").existsSync(I18N)) {
   for (const f of require("fs").readdirSync(I18N).filter((n) => n.endsWith(".js")).sort()) PAGES.push(...require(require("path").join(I18N, f)).PAGES);
 }
 
+// Full-length translations written by scripts/expand-translations.js (if any) replace the short ones.
+require("./apply-translation-cache")(PAGES);
+
 module.exports = { PAGES };
