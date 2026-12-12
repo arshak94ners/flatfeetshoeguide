@@ -111,7 +111,7 @@ function product(id, lang) {
     return { ...ui, href: r.href, img: r.img, name: r.name, brand: r.brand, more: hasReview ? review : null };
   }
   const n = NEW_PRODUCTS[id];
-  if (n) return { ...ui, href: n.href, img: null, name: n.name, brand: n.brand };
+  if (n) return { ...ui, href: n.href, img: n.img || null, name: n.name, brand: n.brand };
   const p = PRODUCTS[id];
   if (p) return { ...ui, href: `https://www.amazon.com/dp/${p.asin}?tag=${TAG}&linkCode=ll1&language=en_US`, img: p.img, name: p.name, brand: p.brand };
   throw new Error(`Unknown product id "${id}"`);
