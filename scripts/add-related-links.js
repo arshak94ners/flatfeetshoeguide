@@ -19,6 +19,16 @@ const TOKENS = {
   "hoka-bondi": ["/best-walking-shoes-flat-feet/", "/guides/best-max-support-shoes-for-flat-feet/"],
   "saucony-guide": ["/best-running-shoes-flat-feet/", "/guides/best-stability-running-shoes-for-flat-feet-2026/"],
   "new-balance-928": ["/best-walking-shoes-flat-feet/", "/best-work-shoes-flat-feet/"],
+  "new-balance-1540v4": ["/guides/best-motion-control-and-stability-shoes-for-flat-feet-2026/", "/best-running-shoes-flat-feet/"],
+  "mizuno-wave-horizon-7": ["/guides/best-motion-control-and-stability-shoes-for-flat-feet-2026/", "/best-running-shoes-flat-feet/"],
+  "saucony-tempus-2": ["/guides/best-motion-control-and-stability-shoes-for-flat-feet-2026/", "/best-running-shoes-flat-feet/"],
+  "altra-paradigm-7": ["/guides/best-motion-control-and-stability-shoes-for-flat-feet-2026/", "/best-running-shoes-flat-feet/"],
+  "brooks-launch-gts-10": ["/guides/best-motion-control-and-stability-shoes-for-flat-feet-2026/", "/best-running-shoes-flat-feet/"],
+  "nike-structure-25": ["/guides/best-motion-control-and-stability-shoes-for-flat-feet-2026/", "/best-running-shoes-flat-feet/"],
+  "on-cloudrunner-2": ["/guides/best-motion-control-and-stability-shoes-for-flat-feet-2026/", "/best-running-shoes-flat-feet/"],
+  "saucony-echelon-9": ["/guides/best-walking-shoes-with-arch-support-for-flat-feet/", "/best-walking-shoes-flat-feet/"],
+  "skechers-go-walk-arch-fit-2": ["/guides/best-walking-shoes-with-arch-support-for-flat-feet/", "/best-walking-shoes-flat-feet/"],
+  "brooks-dyad-11": ["/guides/best-walking-shoes-with-arch-support-for-flat-feet/", "/best-walking-shoes-flat-feet/"],
   "vionic-uptown": ["/best-dress-shoes-for-flat-feet/", "/best-work-shoes-flat-feet/"],
   "new-balance-990": ["/best-walking-shoes-flat-feet/", "/best-shoes-for-flat-feet/"],
   "nike-metcon": ["/best-gym-shoes-flat-feet/"],
@@ -40,6 +50,26 @@ const TOKENS = {
   "superfeet-all-purpose-blue": ["/best-insoles-for-flat-feet/", "/guides/how-long-do-insoles-last/"],
   "hoka-ora-recovery-slide-3": ["/guides/best-recovery-sandals-and-slides-for-flat-feet/", "/best-sandals-for-flat-feet/"],
   "vionic-tide-ii": ["/guides/best-recovery-sandals-and-slides-for-flat-feet/", "/best-sandals-for-flat-feet/"]
+};
+const MORE = {
+  "best-running-shoes-flat-feet": ["/guides/best-motion-control-and-stability-shoes-for-flat-feet-2026/"],
+  "best-shoes-for-overpronation": ["/guides/best-motion-control-and-stability-shoes-for-flat-feet-2026/"],
+  "best-shoes-for-flat-feet": ["/guides/best-motion-control-and-stability-shoes-for-flat-feet-2026/", "/guides/best-walking-shoes-with-arch-support-for-flat-feet/"],
+  "best-shoes-for-flat-feet-men": ["/guides/best-motion-control-and-stability-shoes-for-flat-feet-2026/", "/guides/best-walking-shoes-with-arch-support-for-flat-feet/"],
+  "best-shoes-for-flat-feet-women": ["/guides/best-motion-control-and-stability-shoes-for-flat-feet-2026/", "/guides/best-walking-shoes-with-arch-support-for-flat-feet/"],
+  "best-shoes-for-wide-flat-feet": ["/guides/best-walking-shoes-with-arch-support-for-flat-feet/", "/guides/is-saucony-echelon-9-good-for-flat-feet/"],
+  "best-shoes-for-seniors-with-flat-feet": ["/guides/best-walking-shoes-with-arch-support-for-flat-feet/"],
+  "best-walking-shoes-flat-feet": ["/guides/best-walking-shoes-with-arch-support-for-flat-feet/"],
+  "best-work-shoes-flat-feet": ["/guides/best-slip-resistant-work-shoes-for-flat-feet/"],
+  "best-shoes-for-nurses-with-flat-feet": ["/guides/best-slip-resistant-work-shoes-for-flat-feet/"],
+  "best-hiking-shoes-for-flat-feet": ["/guides/best-gym-and-hiking-shoes-for-flat-feet-2026/"],
+  "best-gym-shoes-flat-feet": ["/guides/best-gym-and-hiking-shoes-for-flat-feet-2026/"],
+  "best-sandals-for-flat-feet": ["/guides/best-sandals-clogs-and-dress-shoes-for-flat-feet-2026/"],
+  "best-dress-shoes-for-flat-feet": ["/guides/best-sandals-clogs-and-dress-shoes-for-flat-feet-2026/", "/guides/vionic-uptown-loafer-for-flat-feet/"],
+  "best-insoles-for-flat-feet": ["/guides/best-insoles-foot-care-and-socks-for-flat-feet-2026/"],
+  "best-foot-care-tools-for-flat-feet": ["/guides/best-insoles-foot-care-and-socks-for-flat-feet-2026/"],
+  "best-compression-socks-for-flat-feet": ["/guides/best-insoles-foot-care-and-socks-for-flat-feet-2026/"],
+  "best-shoes-for-plantar-fasciitis-and-flat-feet": ["/guides/best-insoles-foot-care-and-socks-for-flat-feet-2026/"]
 };
 // Longest tokens first so "new-balance-860-v14" never matches a shorter one.
 const ORDER = Object.keys(TOKENS).sort((a, b) => b.length - a.length);
@@ -117,6 +147,6 @@ for (const dir of fs.readdirSync(ROOT).filter((d) => d.startsWith("best-") && fs
   const linked = new Set([...html.matchAll(/href="(\/[^"]+)"/g)].map((m) => m[1]));
   const cand = pool.filter((q) => q.kind > 0 && q.tokens.some((t) => mentioned.includes(t)) && !linked.has(q.href));
   const links = cand.slice(0, 6);
-  if (inject(dir, links, [])) n++;
+  if (inject(dir, links, existing(MORE[dir] || []).filter((h) => !linked.has(h)))) n++;
 }
 console.log(`related-links block written on ${n} pages`);

@@ -14,19 +14,19 @@ const PAGES = [
   mk({
     path: "guides/best-motion-control-and-stability-shoes-for-flat-feet-2026", crumbName: "Motion control and stability shoes 2026",
     title: "Best Motion Control and Stability Shoes for Flat Feet (2026)",
-    description: "Ten supportive stability and motion control shoes for flat feet: New Balance 1540v4, Mizuno Wave Horizon 7, Saucony Tempus 2, Altra Paradigm 7, Brooks Launch GTS 10 and more.",
+    description: "Ten stability and motion control shoes for flat feet: New Balance 1540v4, Mizuno Wave Horizon 7, Saucony Tempus 2, Altra Paradigm 7, Brooks Launch GTS 10 and more.",
     eyebrow: "Stability shoes", h1: "Best Motion Control and Stability Shoes for Flat Feet (2026)",
     lede: "If your arch collapses and your ankle rolls inward, a stability or motion control shoe is the usual starting point. These ten models cover the range, from very firm control to lighter stability, in men's and women's versions.",
     sections: [
       { id: "picks", h2: "The picks at a glance", html: `${UL([
-        "<strong>New Balance 1540v4 (men's and women's):</strong> New Balance's motion control shoe, for people who want the most control against overpronation. Widths are usually offered, so check them.",
-        "<strong>Mizuno Wave Horizon 7 (men's and women's):</strong> a cushioned stability shoe built around Mizuno's Wave plate.",
-        "<strong>Saucony Tempus 2 (men's and women's):</strong> a stability shoe with soft cushioning that guides the foot without feeling stiff.",
-        "<strong>Altra Paradigm 7 (men's and women's):</strong> a cushioned stability shoe with a roomy, foot-shaped toe box and a zero-drop platform. Zero-drop feels different if you are used to a raised heel, so ease into it.",
-        "<strong>Saucony Echelon 9, wide fit (men's and women's):</strong> a stable shoe with a wide, secure fit, good for broad flat feet.",
-        "<strong>Brooks Launch GTS 10 (women's):</strong> a lighter stability shoe with Brooks' GuideRails support.",
-        "<strong>Nike Structure 25 (men's):</strong> Nike's stability trainer for everyday runs and walks.",
-        "<strong>On Cloudrunner 2 (men's):</strong> a supportive cushioned shoe from On, with a firmer, more stable feel than the brand's neutral models."
+        "<strong><a href=\"/guides/is-new-balance-1540v4-good-for-flat-feet/\">New Balance 1540v4 (men's and women's)</a>:</strong> New Balance's motion control shoe, for people who want the most control against overpronation. Widths are usually offered, so check them.",
+        "<strong><a href=\"/guides/is-mizuno-wave-horizon-7-good-for-flat-feet/\">Mizuno Wave Horizon 7 (men's and women's)</a>:</strong> a cushioned stability shoe built around Mizuno's Wave plate.",
+        "<strong><a href=\"/guides/is-saucony-tempus-2-good-for-flat-feet/\">Saucony Tempus 2 (men's and women's)</a>:</strong> a stability shoe with soft cushioning that guides the foot without feeling stiff.",
+        "<strong><a href=\"/guides/is-altra-paradigm-7-good-for-flat-feet/\">Altra Paradigm 7 (men's and women's)</a>:</strong> a cushioned stability shoe with a roomy, foot-shaped toe box and a zero-drop platform. Zero-drop feels different if you are used to a raised heel, so ease into it.",
+        "<strong><a href=\"/guides/is-saucony-echelon-9-good-for-flat-feet/\">Saucony Echelon 9, wide fit (men's and women's)</a>:</strong> a stable shoe with a wide, secure fit, good for broad flat feet.",
+        "<strong><a href=\"/guides/is-brooks-launch-gts-10-good-for-flat-feet/\">Brooks Launch GTS 10 (women's)</a>:</strong> a lighter stability shoe with Brooks' GuideRails support.",
+        "<strong><a href=\"/guides/is-nike-structure-25-good-for-flat-feet/\">Nike Structure 25 (men's)</a>:</strong> Nike's stability trainer for everyday runs and walks.",
+        "<strong><a href=\"/guides/is-on-cloudrunner-2-good-for-flat-feet/\">On Cloudrunner 2 (men's)</a>:</strong> a supportive cushioned shoe from On, with a firmer, more stable feel than the brand's neutral models."
       ])}` },
       { id: "how", h2: "How to choose between them", html: `${UL([
         "<strong>Heavy overpronation or a very low arch:</strong> start with the New Balance 1540v4 or the Brooks Beast and Ariel on our <a href=\"/guides/best-max-support-shoes-for-flat-feet/\">max-support list</a>.",
@@ -47,14 +47,14 @@ ${NOTE}` }
   mk({
     path: "guides/best-walking-shoes-with-arch-support-for-flat-feet", crumbName: "Walking shoes with arch support",
     title: "Best Walking Shoes With Arch Support for Flat Feet (2026)",
-    description: "Walking shoes for flat feet with built-in arch support: Skechers GO WALK Arch Fit 2.0, Brooks Dyad 11, Saucony Echelon 9, New Balance 847v4, Saucony Omni Walker 3, Vionic Walker and more.",
+    description: "Walking shoes for flat feet with built-in arch support: Skechers Arch Fit 2.0, Brooks Dyad 11, Saucony Echelon 9, New Balance 847v4, Omni Walker 3 and more.",
     eyebrow: "Walking", h1: "Best Walking Shoes With Arch Support for Flat Feet (2026)",
     lede: "Walking is gentler than running but a long day on a collapsed arch still tires your feet. These shoes are built for walking and come with arch support, a stable heel or a wide platform.",
     sections: [
       { id: "picks", h2: "Our walking picks", html: `${UL([
-        "<strong>Skechers GO WALK Arch Fit 2.0 (men's and women's):</strong> light and cushioned, with Skechers' Arch Fit insole shaped for the arch.",
-        "<strong>Brooks Dyad 11 (women's):</strong> a wide-based walking shoe, known for stability and available in wider widths.",
-        "<strong>Saucony Echelon 9, wide fit (men's and women's):</strong> a steady, supportive shoe with a wide fit.",
+        "<strong><a href=\"/guides/is-skechers-go-walk-arch-fit-2-good-for-flat-feet/\">Skechers GO WALK Arch Fit 2.0 (men's and women's)</a>:</strong> light and cushioned, with Skechers' Arch Fit insole shaped for the arch.",
+        "<strong><a href=\"/guides/is-brooks-dyad-11-good-for-flat-feet/\">Brooks Dyad 11 (women's)</a>:</strong> a wide-based walking shoe, known for stability and available in wider widths.",
+        "<strong><a href=\"/guides/is-saucony-echelon-9-good-for-flat-feet/\">Saucony Echelon 9, wide fit (men's and women's)</a>:</strong> a steady, supportive shoe with a wide fit.",
         "<strong>New Balance 847v4:</strong> a classic walking shoe with a firm heel and cushioned midsole.",
         "<strong>Saucony Omni Walker 3:</strong> a stability walking shoe aimed at overpronation.",
         "<strong>Ryka Devotion X:</strong> a women's walking shoe built for a woman's foot shape.",
@@ -131,7 +131,7 @@ ${NOTE}` }
   mk({
     path: "guides/best-sandals-clogs-and-dress-shoes-for-flat-feet-2026", crumbName: "Sandals, clogs and dress shoes",
     title: "Best Sandals, Clogs and Dress Shoes for Flat Feet (2026)",
-    description: "Supportive sandals, clogs and dress shoes for flat feet: Chaco Z/1, Teva Hurricane XLT2, Archies flip flops, Birkenstock Boston, ECCO Helsinki 2 and Rockport Total Motion.",
+    description: "Supportive sandals, clogs and dress shoes for flat feet: Chaco Z/1, Teva Hurricane XLT2, Archies, Birkenstock Boston, ECCO Helsinki 2 and Rockport Total Motion.",
     eyebrow: "Sandals and dress", h1: "Best Sandals, Clogs and Dress Shoes for Flat Feet (2026)",
     lede: "Flat sandals and thin dress shoes are the worst offenders for tired arches. These six give your foot more shape and support while still looking right for the occasion.",
     sections: [
