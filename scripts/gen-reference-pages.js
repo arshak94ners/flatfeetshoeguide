@@ -145,7 +145,7 @@ function shopBox(page) {
           <h2 id="shop-heading">${s.h2}</h2>
           <p class="shop-note">${ui.note}</p>
           ${pickList(s.ids.map(([id, label]) => ({ ...product(id, page.lang), label })))}
-${[...new Map(s.ids.filter(([id]) => NEWER[id]).map(([id]) => [NEWER[id][0], NEWER[id]])).values()].map(([o, n]) => "          " + newerNote(page.lang, o, n)).join("\n")}
+${(NEWER_PATH.some(([k]) => page.path.includes(k)) ? [] : [...new Map(s.ids.filter(([id]) => NEWER[id]).map(([id]) => [NEWER[id][0], NEWER[id]])).values()]).map(([o, n]) => "          " + newerNote(page.lang, o, n)).join("\n")}
           <p class="shop-more"><a href="${s.all[0]}">${s.all[1]}</a></p>
         </aside>
 `;
