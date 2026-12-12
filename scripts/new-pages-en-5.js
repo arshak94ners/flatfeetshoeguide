@@ -337,7 +337,7 @@ ${P("If you are unsure which one to buy, our <a href=\"/shoe-finder/\">Shoe Find
     ],
     shop: {
       h2: "Check current men's prices",
-      ids: [["brooksBeastGts24", "Brooks Beast GTS 24"], ["hokaGaviota5Men", "HOKA Gaviota 5"], ["asicsGt2000Men", "ASICS GT-2000 14"], ["hokaArahi9", "HOKA Arahi 9"], ["sauconyHurricane25Men", "Saucony Hurricane 25"], ["nb860v14", "New Balance 860v14"], ["superfeetBlue", "Superfeet Blue insoles"]],
+      ids: [["brooksBeastGts24", "Brooks Beast GTS 24"], ["hokaGaviota5Men", "HOKA Gaviota 5"], ["asicsGt2000Men", "ASICS GT-2000 14"], ["hokaArahi9", "HOKA Arahi 9"], ["sauconyHurricane25Men", "Saucony Hurricane 25"], ["nb860v14", "New Balance 860v14"], ["nb1540Men", "New Balance 1540v4"], ["sauconyTempus2Men", "Saucony Tempus 2"], ["superfeetBlue", "Superfeet Blue insoles"]],
       all: ["/best-shoes-for-flat-feet/", "See every pick in Best Shoes for Flat Feet &rarr;"]
     },
     faq: [
@@ -437,7 +437,7 @@ ${P("Still unsure? Try the <a href=\"/shoe-finder/\">Shoe Finder</a> or the <a h
     ],
     shop: {
       h2: "Check current women's prices",
-      ids: [["brooksArielGts24", "Brooks Ariel GTS 24"], ["hokaGaviota5Women", "HOKA Gaviota 5 (women's)"], ["asicsGt2000Women", "ASICS GT-2000 14 (women's)"], ["sauconyHurricane25Women", "Saucony Hurricane 25 (women's)"], ["mizunoInspire22Women", "Mizuno Wave Inspire 22 (women's)"], ["vionicTide2", "Vionic Tide II"], ["vionicUptownLoafer", "Vionic Uptown Loafer"], ["hokaOraSlide3", "HOKA Ora Recovery Slide 3"], ["superfeetBlue", "Superfeet Blue insoles"]],
+      ids: [["brooksArielGts24", "Brooks Ariel GTS 24"], ["hokaGaviota5Women", "HOKA Gaviota 5 (women's)"], ["asicsGt2000Women", "ASICS GT-2000 14 (women's)"], ["sauconyHurricane25Women", "Saucony Hurricane 25 (women's)"], ["mizunoInspire22Women", "Mizuno Wave Inspire 22 (women's)"], ["mizunoHorizon7Women", "Mizuno Wave Horizon 7 (women's)"], ["brooksLaunchGts10", "Brooks Launch GTS 10"], ["vionicTide2", "Vionic Tide II"], ["vionicUptownLoafer", "Vionic Uptown Loafer"], ["hokaOraSlide3", "HOKA Ora Recovery Slide 3"], ["superfeetBlue", "Superfeet Blue insoles"]],
       all: ["/best-shoes-for-flat-feet/", "See every pick in Best Shoes for Flat Feet &rarr;"]
     },
     faq: [
