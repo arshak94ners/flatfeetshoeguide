@@ -19,6 +19,7 @@ const vm = require("vm");
 const { PAGES } = require("./reference-pages-data");
 const { PRODUCTS, TAG } = require("./buying-guides-data");
 const { pickList } = require("./shop-components");
+const { NEW_PRODUCTS } = require("./new-products");
 
 const ROOT = path.resolve(__dirname, "..");
 const SITE = "https://flatfeetshoeguide.com";
@@ -109,6 +110,8 @@ function product(id, lang) {
     const hasReview = fs.existsSync(path.join(ROOT, review, "index.html"));
     return { ...ui, href: r.href, img: r.img, name: r.name, brand: r.brand, more: hasReview ? review : null };
   }
+  const n = NEW_PRODUCTS[id];
+  if (n) return { ...ui, href: n.href, img: null, name: n.name, brand: n.brand };
   const p = PRODUCTS[id];
   if (p) return { ...ui, href: `https://www.amazon.com/dp/${p.asin}?tag=${TAG}&linkCode=ll1&language=en_US`, img: p.img, name: p.name, brand: p.brand };
   throw new Error(`Unknown product id "${id}"`);
