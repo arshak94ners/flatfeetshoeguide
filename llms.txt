@@ -4,7 +4,7 @@
 
 - Product links go to Amazon and are affiliate links (Amazon Associates); see https://flatfeetshoeguide.com/affiliate-disclosure/.
 - Health content is general information, not medical advice; see https://flatfeetshoeguide.com/medical-disclaimer/.
-- The site is also available in Հայերեն (https://flatfeetshoeguide.com/hy/), Қазақша (https://flatfeetshoeguide.com/kk/), Русский (https://flatfeetshoeguide.com/ru/), Українська (https://flatfeetshoeguide.com/uk/), Oʻzbekcha (https://flatfeetshoeguide.com/uz/).
+- The site is also available in Հայերեն (https://flatfeetshoeguide.com/hy/), Қазақша (https://flatfeetshoeguide.com/kk/), Русский (https://flatfeetshoeguide.com/ru/), Українська (https://flatfeetshoeguide.com/uk/), Oʻzbekcha (https://flatfeetshoeguide.com/uz/), 简体中文 (https://flatfeetshoeguide.com/zh/).
 - Generated from the site's pages by scripts/build.js; the full URL list is https://flatfeetshoeguide.com/sitemap.xml.
 
 ## Best shoes for flat feet (roundups)

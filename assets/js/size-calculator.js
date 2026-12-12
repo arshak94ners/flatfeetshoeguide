@@ -55,6 +55,15 @@
       note: "Estimated by interpolating our EU 35–50 reference table. Fit varies by brand and last — always confirm against the manufacturer’s official size chart before buying, especially for EU 42–45 and half sizes.",
       ph: { eu: "e.g. 42", usM: "e.g. 9.5", usW: "e.g. 11", uk: "e.g. 8.5", cm: "e.g. 27" }
     },
+    zh: {
+      labels: { eu: "EU", usM: "US 男码", usW: "US 女码", uk: "UK", cm: "厘米" },
+      invalid: "请输入有效的尺码，例如 42 或 27.5。",
+      unknown: "未知的尺码体系。",
+      range: function (label, lo, hi) { return "成人的 " + label + " 尺码通常在 " + lo + " 到 " + hi + " 之间。请检查输入的数值和所选体系。"; },
+      beyond: "该尺码超出了我们 EU 35–50 的参考表范围，因此显示的是最接近的边界估算值，而非精确换算。请以厂家的尺码表为准。",
+      note: "根据我们的 EU 35–50 参考表插值估算。具体合脚程度取决于品牌和鞋楦，购买前请务必对照厂家官方尺码表，尤其是 EU 42–45 以及半码。",
+      ph: { eu: "例如 42", usM: "例如 9.5", usW: "例如 11", uk: "例如 8.5", cm: "例如 27" }
+    },
     ru: {
       labels: { eu: "EU", usM: "US муж.", usW: "US жен.", uk: "UK", cm: "см" },
       invalid: "Введите корректный размер, например 42 или 27,5.",
