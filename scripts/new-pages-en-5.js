@@ -48,7 +48,7 @@ ${table(["EU", "US men's", "US women's", "UK", "Foot length"], [
           ["46", "12", "13.5", "11", "29.5 cm"],
           ["47", "13", "14.5", "12", "30.5 cm"]
         ])}
-${P("A jump of one EU size is roughly 0.5 to 1 cm of foot length at this end of the range, so measuring beats guessing. Size 45 is common in men's ranges and is at the top end of most women's ranges, so women who wear it often need to look at men's models; see our <a href=\"/womens-to-mens-shoe-size-conversion/\">women's to men's size conversion</a>.")}`
+${P("A jump of one EU size is roughly 0.5 to 1 cm of foot length at this end of the range, so measuring beats guessing. Size 45 is common in men's ranges and is at the top end of most women's ranges, so women who wear it often need to look at men's models; see our <a href=\"/womens-to-mens-shoe-size-conversion/\">women's to men's size conversion</a>. Each neighbor has its own page: <a href=\"/guides/eu-43-shoe-size-in-cm/\">EU 43</a>, <a href=\"/guides/eu-44-shoe-size-in-cm/\">EU 44</a>, <a href=\"/guides/eu-46-shoe-size-in-cm/\">EU 46</a> and <a href=\"/guides/eu-47-shoe-size-in-cm/\">EU 47</a>.")}`
       },
       {
         id: "measure", h2: "How to check that your foot really is EU 45",
