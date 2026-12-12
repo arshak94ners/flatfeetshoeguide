@@ -19,6 +19,7 @@ const TOKENS = {
   "hoka-bondi": ["/best-walking-shoes-flat-feet/", "/guides/best-max-support-shoes-for-flat-feet/"],
   "saucony-guide": ["/best-running-shoes-flat-feet/", "/guides/best-stability-running-shoes-for-flat-feet-2026/"],
   "new-balance-928": ["/best-walking-shoes-flat-feet/", "/best-work-shoes-flat-feet/"],
+  "vionic-uptown": ["/best-dress-shoes-for-flat-feet/", "/best-work-shoes-flat-feet/"],
   "new-balance-990": ["/best-walking-shoes-flat-feet/", "/best-shoes-for-flat-feet/"],
   "nike-metcon": ["/best-gym-shoes-flat-feet/"],
   "asics-gel-quantum": ["/best-gym-shoes-flat-feet/", "/best-tennis-and-pickleball-shoes-for-flat-feet/"],

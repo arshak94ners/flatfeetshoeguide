@@ -437,7 +437,7 @@ ${P("Still unsure? Try the <a href=\"/shoe-finder/\">Shoe Finder</a> or the <a h
     ],
     shop: {
       h2: "Check current women's prices",
-      ids: [["brooksArielGts24", "Brooks Ariel GTS 24"], ["hokaGaviota5Women", "HOKA Gaviota 5 (women's)"], ["asicsGt2000Women", "ASICS GT-2000 14 (women's)"], ["sauconyHurricane25Women", "Saucony Hurricane 25 (women's)"], ["mizunoInspire22Women", "Mizuno Wave Inspire 22 (women's)"], ["vionicTide2", "Vionic Tide II"], ["hokaOraSlide3", "HOKA Ora Recovery Slide 3"], ["superfeetBlue", "Superfeet Blue insoles"]],
+      ids: [["brooksArielGts24", "Brooks Ariel GTS 24"], ["hokaGaviota5Women", "HOKA Gaviota 5 (women's)"], ["asicsGt2000Women", "ASICS GT-2000 14 (women's)"], ["sauconyHurricane25Women", "Saucony Hurricane 25 (women's)"], ["mizunoInspire22Women", "Mizuno Wave Inspire 22 (women's)"], ["vionicTide2", "Vionic Tide II"], ["vionicUptownLoafer", "Vionic Uptown Loafer"], ["hokaOraSlide3", "HOKA Ora Recovery Slide 3"], ["superfeetBlue", "Superfeet Blue insoles"]],
       all: ["/best-shoes-for-flat-feet/", "See every pick in Best Shoes for Flat Feet &rarr;"]
     },
     faq: [

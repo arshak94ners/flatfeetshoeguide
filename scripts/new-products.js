@@ -21,6 +21,7 @@ const NEW_PRODUCTS = {
   sauconyHurricane25Women: { href: u("B0FFPR3XDY"), img: "/assets/images/products/saucony-hurricane-25-women.webp", brand: "Saucony", name: "Saucony Hurricane 25 (Women's)" },
   vionicTide2: { href: u("B07J2ZP2K2"), img: "/assets/images/products/vionic-tide-ii.webp", brand: "Vionic", name: "Vionic Tide II Toe Post Sandal (Women's)" },
   hokaOraSlide3: { href: u("B0BLHFG13H"), img: "/assets/images/products/hoka-ora-slide-3.webp", brand: "Hoka", name: "Hoka Ora Recovery Slide 3" },
+  nb990Marblehead: { href: u("B0CJB2RT5L"), img: null, brand: "New Balance", name: "New Balance 990 Sneaker, Reflection/Marblehead" },
   superfeetBlue: { href: u("B0011YC2J6"), img: "/assets/images/products/superfeet-all-purpose-blue.webp", brand: "Superfeet", name: "Superfeet All-Purpose Support Medium Arch (Blue)" }
 };
 module.exports = { NEW_PRODUCTS };

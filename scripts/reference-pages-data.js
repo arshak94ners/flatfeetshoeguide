@@ -83,7 +83,7 @@ ${womensWidthTable("en", WOMEN_HEAD)}
     ],
     shop: {
       h2: "Supportive shoes that come in wide widths",
-      ids: [["newBalance990", "Widths from narrow to extra wide"], ["brooksAdrenaline", "Stability shoe in 2E and 4E"], ["newBalance928", "Motion control, wide options"]],
+      ids: [["newBalance990", "Widths from narrow to extra wide"], ["nb990Marblehead", "New Balance 990, Reflection/Marblehead"], ["brooksAdrenaline", "Stability shoe in 2E and 4E"], ["newBalance928", "Motion control, wide options"]],
       all: ["/best-shoes-for-wide-flat-feet/", "See every pick in Best Shoes for Wide Flat Feet &rarr;"]
     },
     faq: [
@@ -282,7 +282,7 @@ ${kidsTable("big", "en", KIDS_HEAD)}
     ],
     shop: {
       h2: "Shoes that come in several widths",
-      ids: [["newBalance990", "Narrow to extra wide"], ["brooksAdrenaline", "Stability, wide options"], ["superfeetGreen", "Arch support for any shoe"]],
+      ids: [["newBalance990", "Narrow to extra wide"], ["nb990Marblehead", "New Balance 990, Reflection/Marblehead"], ["brooksAdrenaline", "Stability, wide options"], ["superfeetGreen", "Arch support for any shoe"]],
       all: ["/best-shoes-for-wide-flat-feet/", "See every pick in Best Shoes for Wide Flat Feet &rarr;"]
     },
     faq: [
@@ -830,7 +830,7 @@ ${footLengthTable("en", ["Foot length", "EU", "US men's", "US women's", "UK"])}
     ],
     shop: {
       h2: "Supportive shoes with wide size ranges",
-      ids: [["brooksAdrenaline", "Stability, many widths"], ["newBalance990", "Narrow to extra wide"], ["hokaBondi", "Max cushion, wide option"]],
+      ids: [["brooksAdrenaline", "Stability, many widths"], ["newBalance990", "Narrow to extra wide"], ["nb990Marblehead", "New Balance 990, Reflection/Marblehead"], ["hokaBondi", "Max cushion, wide option"]],
       all: ["/best-shoes-for-flat-feet/", "See every pick in Best Shoes for Flat Feet &rarr;"]
     },
     faq: [
@@ -1185,7 +1185,7 @@ ${footLengthTable("ru", ["Длина стопы", "EU", "RU (≈ EU − 1)", "US
     ],
     shop: {
       h2: "Shoes and insoles to try for foot-related back pain",
-      ids: [["brooksAdrenaline", "Supportive daily shoe"], ["powerstepPinnacle", "Arch support for any shoe"], ["newBalance990", "Stable all-day casual"]],
+      ids: [["brooksAdrenaline", "Supportive daily shoe"], ["powerstepPinnacle", "Arch support for any shoe"], ["newBalance990", "Stable all-day casual"], ["nb990Marblehead", "New Balance 990, Reflection/Marblehead"]],
       all: ["/best-shoes-for-flat-feet/", "See every pick in Best Shoes for Flat Feet &rarr;"]
     },
     faq: [
@@ -1497,7 +1497,7 @@ ${footLengthTable("ru", ["Длина стопы", "EU", "RU (≈ EU − 1)", "US
 // More English guides and the head-to-head comparisons live in their own files.
 PAGES.push(...require("./reference-pages-guides2").PAGES);
 PAGES.push(...require("./reference-pages-compare").PAGES);
-for (const n of [1, 2, 3, 4, 5, 6]) {
+for (const n of [1, 2, 3, 4, 5, 6, 7]) {
   const f = require("path").join(__dirname, `new-pages-en-${n}.js`);
   if (require("fs").existsSync(f)) PAGES.push(...require(f).PAGES);
 }

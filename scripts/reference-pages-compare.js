@@ -296,7 +296,7 @@ ${SCORES_NOTE}`
     ],
     shop: {
       h2: "Check current prices",
-      ids: [["hokaBondi", "Maximum cushioning"], ["newBalance990", "Widest size range"], ["powerstepPinnacle", "Adds arch support to either"]],
+      ids: [["hokaBondi", "Maximum cushioning"], ["newBalance990", "Widest size range"], ["nb990Marblehead", "New Balance 990, Reflection/Marblehead"], ["powerstepPinnacle", "Adds arch support to either"]],
       all: ["/best-shoes-for-wide-flat-feet/", "See every pick in Best Shoes for Wide Flat Feet &rarr;"]
     },
     faq: [

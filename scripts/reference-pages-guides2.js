@@ -78,7 +78,7 @@ const PAGES = [
     ],
     shop: {
       h2: "Shoes that tick most of the boxes",
-      ids: [["brooksAdrenaline", "Running &amp; everyday"], ["newBalance928", "Walking, widest fit"], ["newBalance990", "Stable everyday sneaker"]],
+      ids: [["brooksAdrenaline", "Running &amp; everyday"], ["newBalance928", "Walking, widest fit"], ["newBalance990", "Stable everyday sneaker"], ["nb990Marblehead", "New Balance 990, Reflection/Marblehead"]],
       all: ["/best-shoes-for-flat-feet/", "See every pick in Best Shoes for Flat Feet &rarr;"]
     },
     faq: [
