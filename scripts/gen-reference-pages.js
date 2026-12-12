@@ -221,7 +221,7 @@ ${toc.map((t) => `            <li><a href="#${t.id}">${t.label}</a></li>`).join(
           </ol>
         </div>
 
-${page.sections.map((s) => `        <h2 id="${s.id}">${s.h2}</h2>\n${s.html}`).join("\n\n")}
+${page.sections.map((s, i) => `        <h2 id="${s.id}">${s.h2}</h2>\n${s.html}${i === 0 && page.jump ? `\n        <p class="shop-jump"><a href="#shop-heading">${page.jump}</a></p>` : ""}`).join("\n\n")}
 ${page.shop ? shopBox(page) : ""}
         <h2 id="faq">${ui.faq}</h2>
 ${page.faq.map((f) => `        <details class="faq-item">
