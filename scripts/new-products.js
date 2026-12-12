@@ -1,7 +1,7 @@
 /*
  * Products supplied by the site owner on 2026-12-12 (amazon.com/dp links with the
  * flatfeetshoeg-20 tag, used exactly as given). Photos are the manufacturers' official product
- * images (2026-12-12), resized to 480x320 webp; Vionic Tide II has none yet, so it shows the brand tile. Used by gen-reference-pages.js product().
+ * images (2026-12-12), resized to 480x320 webp; all 15 products now have a photo. Used by gen-reference-pages.js product().
  */
 "use strict";
 const TAG = "flatfeetshoeg-20";
@@ -19,7 +19,7 @@ const NEW_PRODUCTS = {
   asicsGt2000Women: { href: u("B0FPG2692Q"), img: "/assets/images/products/asics-gt-2000-14-women.webp", brand: "ASICS", name: "ASICS GT-2000 14 (Women's)" },
   sauconyHurricane25Men: { href: u("B0FFKK2Y4S"), img: "/assets/images/products/saucony-hurricane-25-men.webp", brand: "Saucony", name: "Saucony Hurricane 25 (Men's)" },
   sauconyHurricane25Women: { href: u("B0FFPR3XDY"), img: "/assets/images/products/saucony-hurricane-25-women.webp", brand: "Saucony", name: "Saucony Hurricane 25 (Women's)" },
-  vionicTide2: { href: u("B07J2ZP2K2"), brand: "Vionic", name: "Vionic Tide II Toe Post Sandal (Women's)" },
+  vionicTide2: { href: u("B07J2ZP2K2"), img: "/assets/images/products/vionic-tide-ii.webp", brand: "Vionic", name: "Vionic Tide II Toe Post Sandal (Women's)" },
   hokaOraSlide3: { href: u("B0BLHFG13H"), img: "/assets/images/products/hoka-ora-slide-3.webp", brand: "Hoka", name: "Hoka Ora Recovery Slide 3" },
   superfeetBlue: { href: u("B0011YC2J6"), img: "/assets/images/products/superfeet-all-purpose-blue.webp", brand: "Superfeet", name: "Superfeet All-Purpose Support Medium Arch (Blue)" }
 };
