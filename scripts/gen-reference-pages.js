@@ -311,7 +311,8 @@ function updateSitemap(lang) {
   const pages = PAGES.filter((p) => p.lang === lang);
   if (!pages.length) return;
   const hrefs = new Set(pages.map((p) => `/${p.path}/`));
-  html = html.replace(/\n?<!-- ref-pages -->[\s\S]*?<!-- \/ref-pages -->/, "");
+  // Also drop the whitespace inserted before the block, so reruns do not add blank lines.
+  html = html.replace(/\s*<!-- ref-pages -->[\s\S]*?<!-- \/ref-pages -->/, "");
   // Drop older hand-added links to these pages so each is listed once.
   html = html.replace(/\n *<li><a href="([^"]+)">[^<]*<\/a><\/li>/g, (whole, href) => (hrefs.has(href) ? "" : whole));
   const block = `<!-- ref-pages -->

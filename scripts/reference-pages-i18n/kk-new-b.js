@@ -603,7 +603,7 @@ ${NOTE4("Adrenaline GTS-тен басқа бұл аяқ киімдерді ме�
     crumbName: "Жалпақ табанға арналған үздік максималды тіректі аяқ киім",
     date: DATE,
     title: "Ауыр жалпақ табанға арналған үздік максималды тірек",
-    description: "Ауыр жалпақ табан мен салмағы ауыр жүгірушілерге максималды тіректі аяқ киім: Brooks Beast және Ariel GTS 24, Hoka Gaviota 5, Saucony Hurricane 25, Kayano және Bondi.",
+    description: "Ауыр жалпақ табан мен салмағы ауыр жүгірушілерге максималды тіректі аяқ киім: Brooks Beast, Ariel және Addiction GTS, Hoka Gaviota 5, Hurricane 25, Kayano және Bondi.",
     eyebrow: EYEBROW,
     h1: "Ауыр жалпақ табан мен салмағы ауыр жүгірушілерге арналған үздік максималды тіректі аяқ киім",
     lede: "Күмбезіңіз қатты құласа немесе салмағыңыз ауыр жүгіруші болсаңыз, сізге кең негіз, құрылымды өкше және қатты ішкі жақ керек. Brooks Beast GTS 24 (ерлер) мен Ariel GTS 24 (әйелдер) дәл осыған арналған. Hoka Gaviota 5, Saucony Hurricane 25 және ASICS Gel-Kayano – жақсы баламалар, ал Hoka Bondi жаяу жүру мен тұруға жарайды.",

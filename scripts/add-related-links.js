@@ -130,6 +130,8 @@ function inject(rel, links, roundups) {
   if (!links.length && !roundups.length) return false;
   const m = html.match(/^([ \t]*)<h2( id="faq")?>Frequently asked questions<\/h2>/m);
   if (!m) return false;
+  // Keep exactly one blank line before the block, so reruns don't add blank lines.
+  html = html.replace(/\n(?:[ \t]*\n)+(?=[ \t]*<h2( id="faq")?>Frequently asked questions<\/h2>)/, "\n\n");
   html = html.replace(m[0], block(links, roundups) + "\n" + m[0]);
   fs.writeFileSync(file, crlf ? html.replace(/\n/g, "\r\n") : html);
   return true;

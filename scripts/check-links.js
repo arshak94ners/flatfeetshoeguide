@@ -1,6 +1,6 @@
 const fs = require('fs');
 const path = require('path');
-const ROOT = String.raw`C:\Users\Lenovo\Desktop\flatfeetshoeguide-live`;
+const ROOT = process.argv[2] || require("path").join(__dirname, "..");
 
 function walk(dir, files = []) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
