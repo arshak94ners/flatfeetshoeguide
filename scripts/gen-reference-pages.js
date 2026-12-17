@@ -125,12 +125,14 @@ function product(id, lang) {
 // ---- "newer model is out" notes (verified Dec 2026: Saucony Hurricane 26 on saucony.com; HOKA Gaviota 6, ASICS GT-2000 15 and
 // New Balance 860v15 listed by the brands/retailers). Only add a model here once a newer version is confirmed.
 const NEWER = {
+  // Brooks Ariel GTS 26 on brooksrunning.com (en_gb); Nike Structure 26 announced on nike.com (checked 2026-12-17).
+  brooksArielGts24: ["Brooks Ariel GTS 24", "Brooks Ariel GTS 26"], nikeStructure25: ["Nike Structure 25", "Nike Structure 26"],
   sauconyHurricane25Men: ["Saucony Hurricane 25", "Saucony Hurricane 26"], sauconyHurricane25Women: ["Saucony Hurricane 25", "Saucony Hurricane 26"],
   hokaGaviota5Men: ["HOKA Gaviota 5", "HOKA Gaviota 6"], hokaGaviota5Women: ["HOKA Gaviota 5", "HOKA Gaviota 6"],
   asicsGt2000Men: ["ASICS GT-2000 14", "ASICS GT-2000 15"], asicsGt2000Women: ["ASICS GT-2000 14", "ASICS GT-2000 15"],
   nb860v14: ["New Balance 860v14", "New Balance 860v15"]
 };
-const NEWER_PATH = [["saucony-hurricane-25", "sauconyHurricane25Men"], ["gaviota-5", "hokaGaviota5Men"], ["asics-gt-2000-14", "asicsGt2000Men"], ["new-balance-860-v14", "nb860v14"]];
+const NEWER_PATH = [["brooks-ariel-gts-24", "brooksArielGts24"], ["nike-structure-25", "nikeStructure25"], ["saucony-hurricane-25", "sauconyHurricane25Men"], ["gaviota-5", "hokaGaviota5Men"], ["asics-gt-2000-14", "asicsGt2000Men"], ["new-balance-860-v14", "nb860v14"]];
 const NEWER_TXT = {
   en: (o, n) => `<strong>Newer version out:</strong> ${n} has been released. The link here is for the ${o}, the previous version, which can be cheaper. Check the listing to see which version you are buying; the advice here is based on the ${o}.`,
   ru: (o, n) => `<strong>Вышла новая версия:</strong> ${n}. Ссылка здесь ведёт на ${o} — предыдущую версию, она может стоить дешевле. Проверьте в карточке, какую версию вы покупаете; советы на этой странице основаны на ${o}.`,
@@ -160,7 +162,7 @@ function renderPage(page) {
   // A product photo at the start of the first section is shown above the table of contents instead,
   // so the photo and its buy button are in view without scrolling.
   let hero = "";
-  const heroMatch = page.sections[0] && page.sections[0].html.match(/^\s*<figure class="product-hero">[\s\S]*?<\/figure>\n?/);
+  const heroMatch = page.sections[0] && page.sections[0].html.match(/^\s*<figure class="product-hero[^"]*">[\s\S]*?<\/figure>\n?/);
   if (heroMatch) {
     hero = heroMatch[0].replace(/\n?$/, "\n");
     page = { ...page, sections: [{ ...page.sections[0], html: page.sections[0].html.slice(heroMatch[0].length) }, ...page.sections.slice(1)] };

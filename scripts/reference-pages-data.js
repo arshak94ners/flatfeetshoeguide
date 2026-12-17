@@ -963,7 +963,8 @@ ${footLengthTable("ru", ["Длина стопы", "EU", "RU (≈ EU − 1)", "US
         </div>
       </div>
       <div class="article-body">
-        <p>Lacing improves fit, but it can't add support a shoe doesn't have. If the shoe still feels unstable, look at a stability model from our <a href="/best-shoes-for-overpronation/">overpronation picks</a>.</p>`
+        <p>Lacing improves fit, but it can't add support a shoe doesn't have. If the shoe still feels unstable, look at a stability model from our <a href="/best-shoes-for-overpronation/">overpronation picks</a>.</p>
+${require("./new-pages-en-11").LOCK_LACES_EN}`
       }
     ],
     shop: {
@@ -1497,7 +1498,7 @@ ${footLengthTable("ru", ["Длина стопы", "EU", "RU (≈ EU − 1)", "US
 // More English guides and the head-to-head comparisons live in their own files.
 PAGES.push(...require("./reference-pages-guides2").PAGES);
 PAGES.push(...require("./reference-pages-compare").PAGES);
-for (const n of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) {
+for (const n of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]) {
   const f = require("path").join(__dirname, `new-pages-en-${n}.js`);
   if (require("fs").existsSync(f)) PAGES.push(...require(f).PAGES);
 }

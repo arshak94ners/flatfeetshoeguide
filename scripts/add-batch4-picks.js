@@ -4,7 +4,9 @@
  * a short, page-specific "more picks" strip (photo, label, buy button, and a link to the product's
  * guide) before the related-links block / FAQ. Strings per language live in scripts/batch4-picks-i18n/
  * (en.js plus one file per translation); a translated page gets its block only if it exists.
- * Re-runnable: each block sits between <!-- picks:batch4 --> markers and is rewritten in place.
+ * Re-runnable: each block sits between <!-- picks:batchN --> markers and is rewritten in place.
+ * Batch 5 (added later on 2026-12-17) works the same way from scripts/batch5-picks-i18n/; its block
+ * goes right after the batch-4 one when a page has both.
  *
  *   node scripts/add-batch4-picks.js        then run add-related-links.js and build.js
  */
@@ -15,7 +17,6 @@ const { pickList } = require("./shop-components");
 const { NEW_PRODUCTS } = require("./new-products");
 
 const ROOT = path.resolve(__dirname, "..");
-const DIR = path.join(__dirname, "batch4-picks-i18n");
 const GUIDE = {
   eccoHelsinki2PlainToe: "/guides/is-ecco-helsinki-2-good-for-flat-feet/", eccoHelsinki2BikeToe: "/guides/is-ecco-helsinki-2-good-for-flat-feet/", eccoHelsinki2ApronToe: "/guides/is-ecco-helsinki-2-good-for-flat-feet/",
   brooksCascadia20: "/guides/is-brooks-cascadia-20-good-for-flat-feet/", brooksCascadia19: "/guides/is-brooks-cascadia-20-good-for-flat-feet/",
@@ -33,8 +34,12 @@ const localize = (lang, href) => {
 };
 const localizeHtml = (lang, html) => html.replace(/href="(\/[^"]*)"/g, (m, h) => `href="${localize(lang, h)}"`);
 
-const MARK = /\n?[ \t]*<!-- picks:batch4 -->[\s\S]*?<!-- \/picks:batch4 -->\n?/;
 let n = 0;
+for (const batch of ["batch4", "batch5"]) {
+const DIR = path.join(__dirname, `${batch}-picks-i18n`);
+if (!fs.existsSync(DIR)) continue;
+const MARK = new RegExp(`\\n?[ \\t]*<!-- picks:${batch} -->[\\s\\S]*?<!-- \\/picks:${batch} -->\\n?`);
+const HEADING_ID = batch === "batch4" ? "more-picks" : "more-picks-2";
 for (const file of fs.readdirSync(DIR).filter((f) => f.endsWith(".js")).sort()) {
   const lang = file.slice(0, -3);
   const { PAGES, UI } = require(path.join(DIR, file));
@@ -46,17 +51,19 @@ for (const file of fs.readdirSync(DIR).filter((f) => f.endsWith(".js")).sort()) 
     const crlf = html.includes("\r\n");
     if (crlf) html = html.replace(/\r\n/g, "\n");
     html = html.replace(MARK, "\n\n");
+    // Keep one blank line before each block, so reruns don't pile up blank lines.
+    html = html.replace(/\n(?:[ \t]*\n)+(?=[ \t]*<!-- (?:picks:batch\d+|related-links) -->)/g, "\n\n");
     const picks = ids.map(([id, label]) => {
       const p = NEW_PRODUCTS[id];
       if (!p) throw new Error(`${file}: unknown product ${id}`);
-      return { href: p.href, img: p.img, name: p.name, brand: p.brand, label, more: localize(lang, GUIDE[id]), cta: UI.cta, newTab: `<span class="visually-hidden">${UI.newTab}</span>` };
+      return { href: p.href, img: p.img, name: p.name, brand: p.brand, label, more: localize(lang, GUIDE[id] || p.guide), cta: UI.cta, newTab: `<span class="visually-hidden">${UI.newTab}</span>` };
     });
-    const block = `        <!-- picks:batch4 -->
-        <h2 id="more-picks">${h2}</h2>
+    const block = `        <!-- picks:${batch} -->
+        <h2 id="${HEADING_ID}">${h2}</h2>
         <p>${localizeHtml(lang, intro)}</p>
         <p class="shop-note">${UI.note}</p>
         ${pickList(picks)}
-        <!-- /picks:batch4 -->
+        <!-- /picks:${batch} -->
 `;
     // Before the related-links block if there is one, else before the heading of the FAQ.
     let at = html.search(/^[ \t]*<!-- related-links -->/m);
@@ -71,4 +78,5 @@ for (const file of fs.readdirSync(DIR).filter((f) => f.endsWith(".js")).sort()) 
     n++;
   }
 }
-console.log(`batch-4 picks written on ${n} pages`);
+}
+console.log(`batch picks written on ${n} page blocks`);

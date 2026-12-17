@@ -16,7 +16,7 @@ const NEW_PRODUCTS = {
   hokaGaviota5Men: { href: u("B0FWT71W84"), img: "/assets/images/products/hoka-gaviota-5-men.webp", brand: "Hoka", name: "Hoka Gaviota 5 (Men's)" },
   hokaGaviota5Women: { href: u("B0HS8ZSM7G"), img: "/assets/images/products/hoka-gaviota-5-women.webp", brand: "Hoka", name: "Hoka Gaviota 5 (Women's)" },
   brooksBeastGts24: { href: u("B0CNWSPR6M"), img: "/assets/images/products/brooks-beast-gts-24.webp", brand: "Brooks", name: "Brooks Beast GTS 24 (Men's)", guide: "/guides/is-brooks-beast-gts-24-good-for-flat-feet/" },
-  brooksArielGts24: { href: u("B0CNWRRL92"), img: "/assets/images/products/brooks-ariel-gts-24.webp", brand: "Brooks", name: "Brooks Ariel GTS 24 (Women's)", guide: "/guides/is-brooks-beast-gts-24-good-for-flat-feet/" },
+  brooksArielGts24: { href: "https://link.amazon/B04ZYf9tt", img: "/assets/images/products/brooks-ariel-gts-24.webp", brand: "Brooks", name: "Brooks Ariel GTS 24 (Women's)", guide: "/guides/is-brooks-ariel-gts-24-good-for-flat-feet/" },
   mizunoInspire22Men: { href: u("B0F9Z3GPNN"), img: "/assets/images/products/mizuno-wave-inspire-22-men.webp", brand: "Mizuno", name: "Mizuno Wave Inspire 22 (Men's)" },
   mizunoInspire22Women: { href: u("B0G124Y2GR"), img: "/assets/images/products/mizuno-wave-inspire-22-women.webp", brand: "Mizuno", name: "Mizuno Wave Inspire 22 (Women's)" },
   nb860v14: { href: u("B0DJV4KJRB"), img: "/assets/images/products/new-balance-860v14.webp", brand: "New Balance", name: "New Balance Fresh Foam X 860 v14 (Men's)", guide: "/guides/is-new-balance-860-v14-good-for-flat-feet/" },
@@ -88,6 +88,12 @@ const NEW_PRODUCTS = {
   reebokNanoX5: { href: "https://link.amazon/B0im68Cgl", img: IMG("reebok-nano-x5"), brand: "Reebok", name: "Reebok Nano X5 (Men's)", guide: "/guides/is-reebok-nano-x5-good-for-flat-feet/" },
   reebokNanoGym: { href: "https://link.amazon/B0bdm3czD", img: IMG("reebok-nano-gym"), brand: "Reebok", name: "Reebok Nano Gym 1.0 (Men's)", guide: "/guides/is-reebok-nano-x5-good-for-flat-feet/" },
   brooksAddictionGts15: { href: "https://link.amazon/B02alObQm", img: IMG("brooks-addiction-gts-15"), brand: "Brooks", name: "Brooks Addiction GTS 15 (Men's)", guide: "/guides/is-brooks-addiction-gts-15-good-for-flat-feet/" },
-  asicsKayano31Women: { href: "https://link.amazon/B03EAuaSx", img: IMG("asics-gel-kayano-31-women"), brand: "ASICS", name: "ASICS Gel-Kayano 31 (Women's)", guide: "/guides/is-asics-gel-kayano-31-good-for-flat-feet/" }
+  asicsKayano31Women: { href: "https://link.amazon/B03EAuaSx", img: IMG("asics-gel-kayano-31-women"), brand: "ASICS", name: "ASICS Gel-Kayano 31 (Women's)", guide: "/guides/is-asics-gel-kayano-31-good-for-flat-feet/" },
+  // Batch 5 (2026-12-17): link.amazon short links as supplied by the owner.
+  adidasPowerlift5: { href: "https://link.amazon/B01hMnIaj", img: IMG("adidas-powerlift-5"), brand: "adidas", name: "adidas Powerlift 5 Weightlifting Shoe (Unisex)", guide: "/guides/is-adidas-powerlift-5-good-for-flat-feet/" },
+  adidasAdipower3: { href: "https://link.amazon/B0aJKwcej", img: IMG("adidas-adipower-3"), brand: "adidas", name: "adidas Adipower Weightlifting 3 (Unisex)", guide: "/guides/is-adidas-adipower-3-good-for-flat-feet/" },
+  brooksGlycerinGts23: { href: "https://link.amazon/B0fUUxDBl", img: IMG("brooks-glycerin-gts-23"), brand: "Brooks", name: "Brooks Glycerin GTS 23 (Men's)", guide: "/guides/is-brooks-glycerin-gts-23-good-for-flat-feet/" },
+  nikeStructurePlus: { href: "https://link.amazon/B07N5Rg5o", img: IMG("nike-structure-plus"), brand: "Nike", name: "Nike Structure Plus (Men's)", guide: "/guides/is-nike-structure-plus-good-for-flat-feet/" },
 };
-module.exports = { NEW_PRODUCTS };
+const LOCK_LACES = "https://link.amazon/B0bOFplT6";
+module.exports = { NEW_PRODUCTS, LOCK_LACES };

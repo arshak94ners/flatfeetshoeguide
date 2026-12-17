@@ -55,14 +55,22 @@ const TOKENS = {
   "hoka-speedgoat": ["/guides/best-trail-running-shoes-for-flat-feet/", "/best-hiking-shoes-for-flat-feet/"],
   "saucony-peregrine": ["/guides/best-trail-running-shoes-for-flat-feet/", "/best-hiking-shoes-for-flat-feet/"],
   "reebok-nano": ["/best-gym-shoes-flat-feet/", "/guides/best-gym-and-hiking-shoes-for-flat-feet-2026/"],
-  "brooks-addiction-gts": ["/guides/best-max-support-shoes-for-flat-feet/", "/best-shoes-for-overpronation/"]
+  "brooks-addiction-gts": ["/guides/best-max-support-shoes-for-flat-feet/", "/best-shoes-for-overpronation/"],
+  "nike-structure": ["/guides/best-stability-running-shoes-for-flat-feet-2026/", "/best-running-shoes-flat-feet/"],
+  "adidas-powerlift": ["/guides/best-weightlifting-shoes-for-flat-feet/", "/best-gym-shoes-flat-feet/"],
+  "adidas-adipower": ["/guides/best-weightlifting-shoes-for-flat-feet/", "/best-gym-shoes-flat-feet/"],
+  "brooks-glycerin-gts": ["/guides/best-stability-running-shoes-for-flat-feet-2026/", "/best-shoes-for-nurses-with-flat-feet/"],
+  "brooks-ariel-gts": ["/guides/best-max-support-shoes-for-flat-feet/", "/best-shoes-for-flat-feet-women/"]
 };
 // Model guides that are siblings even though their slugs share no product token
 // (the trail trio, Brooks max-support pair, ASICS stability pair).
 const SIBLINGS = [
   ["/guides/is-brooks-cascadia-20-good-for-flat-feet/", "/guides/is-hoka-speedgoat-7-good-for-flat-feet/", "/guides/is-saucony-peregrine-16-good-for-flat-feet/"],
   ["/guides/is-brooks-addiction-gts-15-good-for-flat-feet/", "/guides/is-brooks-beast-gts-24-good-for-flat-feet/", "/shoe-reviews/brooks-adrenaline-gts-review/", "/guides/is-new-balance-1540v4-good-for-flat-feet/"],
-  ["/guides/is-asics-gel-kayano-31-good-for-flat-feet/", "/guides/is-asics-gt-2000-14-good-for-flat-feet/"]
+  ["/guides/is-asics-gel-kayano-31-good-for-flat-feet/", "/guides/is-asics-gt-2000-14-good-for-flat-feet/", "/guides/is-brooks-ariel-gts-24-good-for-flat-feet/"],
+  ["/guides/is-adidas-powerlift-5-good-for-flat-feet/", "/guides/is-adidas-adipower-3-good-for-flat-feet/", "/guides/is-reebok-nano-x5-good-for-flat-feet/", "/shoe-reviews/nike-metcon-review/", "/guides/best-weightlifting-shoes-for-flat-feet/"],
+  ["/guides/is-brooks-glycerin-gts-23-good-for-flat-feet/", "/shoe-reviews/brooks-adrenaline-gts-review/", "/guides/is-nike-structure-plus-good-for-flat-feet/"],
+  ["/guides/is-brooks-ariel-gts-24-good-for-flat-feet/", "/guides/is-brooks-beast-gts-24-good-for-flat-feet/", "/guides/is-brooks-addiction-gts-15-good-for-flat-feet/"]
 ];
 const MORE = {
   "best-running-shoes-flat-feet": ["/guides/best-motion-control-and-stability-shoes-for-flat-feet-2026/", "/guides/best-trail-running-shoes-for-flat-feet/"],
@@ -76,7 +84,7 @@ const MORE = {
   "best-work-shoes-flat-feet": ["/guides/best-slip-resistant-work-shoes-for-flat-feet/"],
   "best-shoes-for-nurses-with-flat-feet": ["/guides/best-slip-resistant-work-shoes-for-flat-feet/"],
   "best-hiking-shoes-for-flat-feet": ["/guides/best-trail-running-shoes-for-flat-feet/", "/guides/best-gym-and-hiking-shoes-for-flat-feet-2026/"],
-  "best-gym-shoes-flat-feet": ["/guides/best-gym-and-hiking-shoes-for-flat-feet-2026/"],
+  "best-gym-shoes-flat-feet": ["/guides/best-gym-and-hiking-shoes-for-flat-feet-2026/", "/guides/best-weightlifting-shoes-for-flat-feet/"],
   "best-sandals-for-flat-feet": ["/guides/best-sandals-clogs-and-dress-shoes-for-flat-feet-2026/"],
   "best-dress-shoes-for-flat-feet": ["/guides/best-sandals-clogs-and-dress-shoes-for-flat-feet-2026/", "/guides/vionic-uptown-loafer-for-flat-feet/"],
   "best-insoles-for-flat-feet": ["/guides/best-insoles-foot-care-and-socks-for-flat-feet-2026/"],
