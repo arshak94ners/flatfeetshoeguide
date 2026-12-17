@@ -558,7 +558,9 @@ ${NOTE2("окрім Adrenaline GTS, я не носив(-ла) це взуття.
         <h3>Saucony Hurricane 25 (чоловічі й жіночі)</h3>
         <p>Амортизовані стабілізувальні кросівки Saucony з медіальною підтримкою та м'якою піною. Добре підходять, якщо потрібна підтримка без твердого ходу. <a href="/shoe-reviews/saucony-guide-review/">Saucony Guide</a> — легший варіант від того ж бренду.</p>
         <h3>ASICS Gel-Kayano</h3>
-        <p>Найструктурованіше взуття в цьому списку, створене для помірної й вираженої гіперпронації. Прочитайте <a href="/shoe-reviews/asics-gel-kayano-review/">огляд Gel-Kayano</a>.</p>`
+        <p>Найструктурованіше взуття в цьому списку, створене для помірної й вираженої гіперпронації. Прочитайте <a href="/shoe-reviews/asics-gel-kayano-review/">огляд Gel-Kayano</a>. Жінкам, які шукають вигідний варіант, варто глянути на <a href="/guides/is-asics-gel-kayano-31-good-for-flat-feet/">Gel-Kayano 31</a>: це вже не найновіший Kayano, тож він часто дешевший, а підтримка 4D Guidance від ASICS у ньому м'якша.</p>
+        <h3>Brooks Addiction GTS 15</h3>
+        <p>Модель Brooks із максимальною підтримкою: GuideRails, широка тверда основа, а також широка й дуже широка повнота. Обирайте її замість Adrenaline, якщо склепіння западає повністю. Дивіться <a href="/guides/is-brooks-addiction-gts-15-good-for-flat-feet/">чи підходить Brooks Addiction GTS 15 при плоскостопості?</a></p>`
       },
       {
         id: "choose", h2: "Як вибрати між ними",
@@ -584,7 +586,7 @@ ${NOTE2("окрім Adrenaline GTS, я не носив(-ла) це взуття.
     ],
     shop: {
       h2: "Перевірити актуальні ціни",
-      ids: [["hokaArahi9", "Hoka Arahi 9 (чоловічі)"], ["hokaGaviota5Men", "Hoka Gaviota 5 (чоловічі)"], ["hokaGaviota5Women", "Hoka Gaviota 5 (жіночі)"], ["brooksAdrenaline", "Brooks Adrenaline GTS"], ["brooksBeastGts24", "Brooks Beast GTS 24 (чоловічі)"], ["brooksArielGts24", "Brooks Ariel GTS 24 (жіночі)"], ["asicsGt2000Men", "ASICS GT-2000 14 (чоловічі)"], ["asicsGt2000Women", "ASICS GT-2000 14 (жіночі)"], ["mizunoInspire22Men", "Mizuno Wave Inspire 22 (чоловічі)"], ["mizunoInspire22Women", "Mizuno Wave Inspire 22 (жіночі)"], ["nb860v14", "New Balance 860 v14 (чоловічі)"], ["sauconyHurricane25Men", "Saucony Hurricane 25 (чоловічі)"], ["sauconyHurricane25Women", "Saucony Hurricane 25 (жіночі)"], ["asicsGelKayano", "ASICS Gel-Kayano"]],
+      ids: [["hokaArahi9", "Hoka Arahi 9 (чоловічі)"], ["hokaGaviota5Men", "Hoka Gaviota 5 (чоловічі)"], ["hokaGaviota5Women", "Hoka Gaviota 5 (жіночі)"], ["brooksAdrenaline", "Brooks Adrenaline GTS"], ["brooksBeastGts24", "Brooks Beast GTS 24 (чоловічі)"], ["brooksArielGts24", "Brooks Ariel GTS 24 (жіночі)"], ["asicsGt2000Men", "ASICS GT-2000 14 (чоловічі)"], ["asicsGt2000Women", "ASICS GT-2000 14 (жіночі)"], ["mizunoInspire22Men", "Mizuno Wave Inspire 22 (чоловічі)"], ["mizunoInspire22Women", "Mizuno Wave Inspire 22 (жіночі)"], ["nb860v14", "New Balance 860 v14 (чоловічі)"], ["sauconyHurricane25Men", "Saucony Hurricane 25 (чоловічі)"], ["sauconyHurricane25Women", "Saucony Hurricane 25 (жіночі)"], ["asicsGelKayano", "ASICS Gel-Kayano"], ["asicsKayano31Women", "ASICS Gel-Kayano 31 (жіночі)"], ["brooksAddictionGts15", "Brooks Addiction GTS 15 (чоловічі)"]],
       all: ["/best-running-shoes-flat-feet/", "Усі моделі в добірці «Найкраще бігове взуття при плоскостопості» &rarr;"]
     },
     faq: [
@@ -613,6 +615,7 @@ ${NOTE2("окрім Adrenaline GTS, я не носив(-ла) це взуття.
         id: "verdict", h2: "Короткий висновок",
         html: `        <ul>
           <li><strong>Найбільше підтримки:</strong> Brooks Beast GTS 24 (чоловічі) або Ariel GTS 24 (жіночі).</li>
+          <li><strong>Максимальна підтримка в широкій і дуже широкій повноті:</strong> <a href="/guides/is-brooks-addiction-gts-15-good-for-flat-feet/">Brooks Addiction GTS 15</a>.</li>
           <li><strong>М'якша максимальна підтримка:</strong> Hoka Gaviota 5 або Saucony Hurricane 25.</li>
           <li><strong>Тверде, структуроване відчуття:</strong> <a href="/shoe-reviews/asics-gel-kayano-review/">ASICS Gel-Kayano</a>.</li>
           <li><strong>Максимальна амортизація для ходьби й стояння:</strong> <a href="/shoe-reviews/hoka-bondi-review/">Hoka Bondi</a>.</li>
@@ -623,6 +626,7 @@ ${NOTE2("це взуття описано за інформацією вироб
         id: "table", h2: "Порівняння варіантів із максимальною підтримкою",
         html: `${table(["Взуття", "Як підтримує", "Відчуття", "Найкраще для"], [
           ["Brooks Beast / Ariel GTS 24", "<strong>Широка основа та GuideRails</strong>", "Тверде, захисне", "Виражена плоскостопість, важчі бігуни"],
+          ["<a href=\"/guides/is-brooks-addiction-gts-15-good-for-flat-feet/\">Brooks Addiction GTS 15</a>", "GuideRails, широка тверда основа", "Тверде, стабільне", "Сильна гіперпронація, ходьба, широкі стопи"],
           ["Hoka Gaviota 5", "H-Frame, широка платформа", "М'яке", "Довгі пробіжки з підтримкою"],
           ["Saucony Hurricane 25", "Медіальна підтримка, широка основа", "М'яке, амортизоване", "Амортизація плюс підтримка"],
           ["ASICS Gel-Kayano", "Структурована напрямна підтримка", "Тверде", "Помірна й виражена гіперпронація"],
@@ -638,12 +642,14 @@ ${NOTE2("це взуття описано за інформацією вироб
         id: "picks", h2: "Добірка",
         html: `        <h3>Brooks Beast GTS 24 та Ariel GTS 24</h3>
         <p>Beast — чоловіча модель Brooks із максимальною підтримкою, а Ariel — жіноча. Обидві використовують GuideRails і широку основу. Вони створені для бігунів, яким потрібно більше контролю, ніж дає стандартна <a href="/shoe-reviews/brooks-adrenaline-gts-review/">Adrenaline GTS</a>, яку я носив(-ла) і яка є м'якшою моделлю. Перевірте в лістингу варіанти широкої повноти.</p>
+        <h3>Brooks Addiction GTS 15</h3>
+        <p>Друга модель Brooks із максимальною підтримкою й давній улюбленець для ходьби та цілого дня на ногах, а також для легких пробіжок. GuideRails і широка тверда основа обмежують завалювання досередини, і зазвичай вона випускається в широкій і дуже широкій повноті. Повна відповідь: <a href="/guides/is-brooks-addiction-gts-15-good-for-flat-feet/">чи підходить Brooks Addiction GTS 15 при плоскостопості?</a></p>
         <h3>Hoka Gaviota 5</h3>
         <p>Високоамортизоване стабілізувальне взуття з H-Frame від Hoka. Зазвичай відчувається м'якше за Beast. Є чоловічі та жіночі версії.</p>
         <h3>Saucony Hurricane 25</h3>
         <p>Амортизовані стабілізувальні кросівки для бігунів, яким потрібна м'яка піна з медіальною підтримкою. Є чоловічі та жіночі версії.</p>
         <h3>ASICS Gel-Kayano</h3>
-        <p>Давнє структуроване стабілізувальне взуття. Прочитайте <a href="/shoe-reviews/asics-gel-kayano-review/">огляд Gel-Kayano</a> і порівняння <a href="/comparisons/asics-gel-kayano-vs-hoka-bondi/">Gel-Kayano проти Hoka Bondi</a>.</p>
+        <p>Давнє структуроване стабілізувальне взуття. Прочитайте <a href="/shoe-reviews/asics-gel-kayano-review/">огляд Gel-Kayano</a>, наш <a href="/guides/is-asics-gel-kayano-31-good-for-flat-feet/">гід про Gel-Kayano 31</a> (посилання на жіночу версію, часто зі знижкою) і порівняння <a href="/comparisons/asics-gel-kayano-vs-hoka-bondi/">Gel-Kayano проти Hoka Bondi</a>.</p>
         <h3>Hoka Bondi</h3>
         <p>Не стабілізувальне взуття у вузькому розумінні, але його дуже широка висока платформа відчувається стабільною й подобається тим, хто довго проводить час на твердій підлозі. Дивіться <a href="/shoe-reviews/hoka-bondi-review/">огляд Hoka Bondi</a>.</p>
         <p>Про легші стабілізувальні варіанти повертайтеся до <a href="/guides/best-stability-running-shoes-for-flat-feet-2026/">найкращих стабілізувальних бігових кросівок при плоскостопості</a>.</p>`
@@ -660,7 +666,7 @@ ${NOTE2("це взуття описано за інформацією вироб
     ],
     shop: {
       h2: "Перевірити актуальні ціни",
-      ids: [["brooksBeastGts24", "Brooks Beast GTS 24 (чоловічі)"], ["brooksArielGts24", "Brooks Ariel GTS 24 (жіночі)"], ["hokaGaviota5Men", "Hoka Gaviota 5 (чоловічі)"], ["hokaGaviota5Women", "Hoka Gaviota 5 (жіночі)"], ["sauconyHurricane25Men", "Saucony Hurricane 25 (чоловічі)"], ["sauconyHurricane25Women", "Saucony Hurricane 25 (жіночі)"], ["asicsGelKayano", "ASICS Gel-Kayano"], ["hokaBondi", "Hoka Bondi"]],
+      ids: [["brooksBeastGts24", "Brooks Beast GTS 24 (чоловічі)"], ["brooksArielGts24", "Brooks Ariel GTS 24 (жіночі)"], ["hokaGaviota5Men", "Hoka Gaviota 5 (чоловічі)"], ["hokaGaviota5Women", "Hoka Gaviota 5 (жіночі)"], ["sauconyHurricane25Men", "Saucony Hurricane 25 (чоловічі)"], ["sauconyHurricane25Women", "Saucony Hurricane 25 (жіночі)"], ["brooksAddictionGts15", "Brooks Addiction GTS 15 (чоловічі)"], ["asicsGelKayano", "ASICS Gel-Kayano"], ["asicsKayano31Women", "ASICS Gel-Kayano 31 (жіночі)"], ["hokaBondi", "Hoka Bondi"]],
       all: ["/best-shoes-for-overpronation/", "Усі моделі в добірці «Найкраще взуття при гіперпронації» &rarr;"]
     },
     faq: [

@@ -26,10 +26,12 @@ const PAGES = [
         "<strong><a href=\"/guides/is-saucony-echelon-9-good-for-flat-feet/\">Saucony Echelon 9, wide fit (men's and women's)</a>:</strong> a stable shoe with a wide, secure fit, good for broad flat feet.",
         "<strong><a href=\"/guides/is-brooks-launch-gts-10-good-for-flat-feet/\">Brooks Launch GTS 10 (women's)</a>:</strong> a lighter stability shoe with Brooks' GuideRails support.",
         "<strong><a href=\"/guides/is-nike-structure-25-good-for-flat-feet/\">Nike Structure 25 (men's)</a>:</strong> Nike's stability trainer for everyday runs and walks.",
+        "<strong><a href=\"/guides/is-brooks-addiction-gts-15-good-for-flat-feet/\">Brooks Addiction GTS 15 (men's)</a>:</strong> Brooks' max-support shoe with GuideRails, in wide and extra-wide sizes; a classic for heavy overpronation and long days on your feet.",
+        "<strong><a href=\"/guides/is-asics-gel-kayano-31-good-for-flat-feet/\">ASICS Gel-Kayano 31 (women's)</a>:</strong> a soft, cushioned stability shoe with ASICS' 4D Guidance System, often discounted now that newer Kayanos are out.",
         "<strong><a href=\"/guides/is-on-cloudrunner-2-good-for-flat-feet/\">On Cloudrunner 2 (men's)</a>:</strong> a supportive cushioned shoe from On, with a firmer, more stable feel than the brand's neutral models."
       ])}` },
       { id: "how", h2: "How to choose between them", html: `${UL([
-        "<strong>Heavy overpronation or a very low arch:</strong> start with the New Balance 1540v4 or the Brooks Beast and Ariel on our <a href=\"/guides/best-max-support-shoes-for-flat-feet/\">max-support list</a>.",
+        "<strong>Heavy overpronation or a very low arch:</strong> start with the New Balance 1540v4, the Brooks Addiction GTS 15 or the Brooks Beast and Ariel on our <a href=\"/guides/best-max-support-shoes-for-flat-feet/\">max-support list</a>.",
         "<strong>Broad foot:</strong> look at the Saucony Echelon 9 wide, the Altra Paradigm 7 and the wide sizes in the New Balance 1540v4.",
         "<strong>Lighter and faster:</strong> the Brooks Launch GTS 10 or the Nike Structure 25.",
         "<strong>Need more arch support?</strong> Add an insole such as the <a href=\"/best-insoles-for-flat-feet/\">Superfeet Blue</a>, and read <a href=\"/guides/stability-vs-neutral-vs-motion-control/\">stability vs. neutral vs. motion control</a>."
@@ -37,7 +39,7 @@ const PAGES = [
       { id: "fit", h2: "Getting the fit right", html: `${P("Measure both feet, use the bigger one, and leave about a thumb's width in front of the longest toe. If you use an insole, take the shoe's own insole out first. Our <a href=\"/shoe-size-conversion-chart/\">size chart</a> and <a href=\"/shoe-width-chart/\">width chart</a> help you choose.")}
 ${NOTE}` }
     ],
-    shop: { h2: "Check current prices", ids: [["nb1540Men", "New Balance 1540v4 (men's)"], ["nb1540Women", "New Balance 1540v4 (women's)"], ["mizunoHorizon7Men", "Mizuno Wave Horizon 7 (men's)"], ["mizunoHorizon7Women", "Mizuno Wave Horizon 7 (women's)"], ["sauconyTempus2Men", "Saucony Tempus 2 (men's)"], ["sauconyTempus2Women", "Saucony Tempus 2 (women's)"], ["altraParadigm7Men", "Altra Paradigm 7 (men's)"], ["altraParadigm7Women", "Altra Paradigm 7 (women's)"]], all: ["/best-running-shoes-flat-feet/", "See more running shoes &rarr;"] },
+    shop: { h2: "Check current prices", ids: [["nb1540Men", "New Balance 1540v4 (men's)"], ["nb1540Women", "New Balance 1540v4 (women's)"], ["mizunoHorizon7Men", "Mizuno Wave Horizon 7 (men's)"], ["mizunoHorizon7Women", "Mizuno Wave Horizon 7 (women's)"], ["sauconyTempus2Men", "Saucony Tempus 2 (men's)"], ["sauconyTempus2Women", "Saucony Tempus 2 (women's)"], ["altraParadigm7Men", "Altra Paradigm 7 (men's)"], ["altraParadigm7Women", "Altra Paradigm 7 (women's)"], ["brooksAddictionGts15", "Brooks Addiction GTS 15 (men's)"], ["asicsKayano31Women", "ASICS Gel-Kayano 31 (women's)"]], all: ["/best-running-shoes-flat-feet/", "See more running shoes &rarr;"] },
     faq: [
       { q: "What is the most supportive shoe for flat feet?", a: "Motion control shoes such as the New Balance 1540v4 give the most control. Many people do well in a lighter stability shoe, so start with the support you need and go up only if required." },
       { q: "Are zero-drop shoes like the Altra Paradigm good for flat feet?", a: "They can be, because the Paradigm is a stability model with a roomy toe box. Zero-drop loads the calf and Achilles differently, so switch gradually." },
@@ -107,23 +109,29 @@ ${NOTE}` }
   mk({
     path: "guides/best-gym-and-hiking-shoes-for-flat-feet-2026", crumbName: "Gym and hiking shoes for flat feet",
     title: "Best Gym and Hiking Shoes for Flat Feet (2026)",
-    description: "Gym and hiking shoes for flat feet: Reebok Nano X4, adidas Dropset 3, Hoka Anacapa 2 Mid GTX and Merrell Moab Speed 2. What to look for in each, with sizing tips.",
+    description: "Gym, trail and hiking shoes for flat feet: Reebok Nano X5 and Nano Gym, Brooks Cascadia 20, Hoka Speedgoat 7, Saucony Peregrine 16, Hoka Anacapa 2 and more.",
     eyebrow: "Gym and hiking", h1: "Best Gym and Hiking Shoes for Flat Feet (2026)",
     lede: "In the gym you need a flat, stable base. On a trail you need grip and a supportive platform. Here are two shoes for each, and what matters for flat feet.",
     sections: [
       { id: "gym", h2: "Gym and lifting", html: `${UL([
-        "<strong>Reebok Nano X4:</strong> a cross-training shoe that handles lifting, short runs and classes.",
+        "<strong><a href=\"/guides/is-reebok-nano-x5-good-for-flat-feet/\">Reebok Nano X5</a>:</strong> a cross-training shoe with a firm, flat, wide base and a roomy toe box; handles lifting, short runs and classes.",
+        "<strong>Reebok Nano Gym 1.0:</strong> a simpler, usually cheaper Nano for lifting and gym sessions. See <a href=\"/guides/is-reebok-nano-x5-good-for-flat-feet/\">Nano X5 vs. Nano Gym</a>.",
         "<strong>adidas Dropset 3:</strong> a training shoe built for a stable, flat base under heavy lifts."
       ])}${P("A firm, flat sole stops the arch from caving under load. See our <a href=\"/best-gym-shoes-flat-feet/\">best gym shoes for flat feet</a> and the <a href=\"/shoe-reviews/nike-metcon-review/\">Nike Metcon review</a>.")}` },
       { id: "hike", h2: "Hiking", html: `${UL([
         "<strong>Hoka Anacapa 2 Mid GTX:</strong> a cushioned, waterproof mid boot for wet or rough trails.",
         "<strong>Merrell Moab Speed 2:</strong> a lighter, faster hiking shoe for dry trails and day hikes."
-      ])}${P("Pair either one with an arch-support insole for longer days. See <a href=\"/best-hiking-shoes-for-flat-feet/\">best hiking shoes for flat feet</a>.")}
+      ])}${P("Pair either one with an arch-support insole for longer days. See <a href=\"/best-hiking-shoes-for-flat-feet/\">best hiking shoes for flat feet</a>.")}` },
+      { id: "trail", h2: "Trail running", html: `${UL([
+        "<strong><a href=\"/guides/is-brooks-cascadia-20-good-for-flat-feet/\">Brooks Cascadia 20</a>:</strong> the most stable, protective trail shoe here; also a great light hiking shoe.",
+        "<strong><a href=\"/guides/is-hoka-speedgoat-7-good-for-flat-feet/\">Hoka Speedgoat 7</a>:</strong> the most cushioned, for long runs when impact hurts.",
+        "<strong><a href=\"/guides/is-saucony-peregrine-16-good-for-flat-feet/\">Saucony Peregrine 16</a>:</strong> low, nimble and grippy for mud and shorter runs."
+      ])}${P("Compare all of them in our <a href=\"/guides/best-trail-running-shoes-for-flat-feet/\">best trail running shoes for flat feet</a>.")}
 ${NOTE}` }
     ],
-    shop: { h2: "Check current prices", ids: [["reebokNanoX4", "Reebok Nano X4"], ["adidasDropset3", "adidas Dropset 3"], ["hokaAnacapa2", "Hoka Anacapa 2 Mid GTX"], ["merrellMoabSpeed2", "Merrell Moab Speed 2"], ["superfeetBlue", "Superfeet Blue insoles"]], all: ["/best-hiking-shoes-for-flat-feet/", "See more hiking shoes &rarr;"] },
+    shop: { h2: "Check current prices", ids: [["reebokNanoX5", "Reebok Nano X5"], ["reebokNanoGym", "Reebok Nano Gym 1.0"], ["adidasDropset3", "adidas Dropset 3"], ["brooksCascadia20", "Brooks Cascadia 20 (trail)"], ["hokaSpeedgoat7", "Hoka Speedgoat 7 (trail)"], ["sauconyPeregrine16", "Saucony Peregrine 16 (trail)"], ["hokaAnacapa2", "Hoka Anacapa 2 Mid GTX"], ["merrellMoabSpeed2", "Merrell Moab Speed 2"], ["superfeetBlue", "Superfeet Blue insoles"]], all: ["/best-hiking-shoes-for-flat-feet/", "See more hiking shoes &rarr;"] },
     faq: [
-      { q: "What shoes are best for lifting with flat feet?", a: "A flat, firm shoe such as the Reebok Nano X4 or adidas Dropset 3. Avoid soft, bouncy running shoes under heavy loads." },
+      { q: "What shoes are best for lifting with flat feet?", a: "A flat, firm shoe such as the Reebok Nano X5 or adidas Dropset 3. Avoid soft, bouncy running shoes under heavy loads." },
       { q: "Do I need waterproof hiking shoes?", a: "Only if you hike wet trails. Waterproof shoes like the Hoka Anacapa Mid GTX are warmer and less breathable." },
       { q: "Should I size up for hiking?", a: "Often a half size, because feet swell on long descents, and you may add an insole." }
     ] }),
@@ -131,7 +139,7 @@ ${NOTE}` }
   mk({
     path: "guides/best-sandals-clogs-and-dress-shoes-for-flat-feet-2026", crumbName: "Sandals, clogs and dress shoes",
     title: "Best Sandals, Clogs and Dress Shoes for Flat Feet (2026)",
-    description: "Supportive sandals, clogs and dress shoes for flat feet: Chaco Z/1, Teva Hurricane XLT2, Archies, Birkenstock Boston, ECCO Helsinki 2 and Rockport Total Motion.",
+    description: "Supportive sandals, clogs and dress shoes for flat feet: Chaco Z/1, Teva Hurricane XLT2, Archies, Birkenstock Boston, ECCO Helsinki 2.0 and Rockport Total Motion.",
     eyebrow: "Sandals and dress", h1: "Best Sandals, Clogs and Dress Shoes for Flat Feet (2026)",
     lede: "Flat sandals and thin dress shoes are the worst offenders for tired arches. These six give your foot more shape and support while still looking right for the occasion.",
     sections: [
@@ -142,12 +150,12 @@ ${NOTE}` }
         "<strong>Birkenstock Boston Clog:</strong> a closed clog with Birkenstock's contoured cork footbed. See our <a href=\"/shoe-reviews/birkenstock-arizona-review/\">Birkenstock Arizona review</a> for how the footbed feels."
       ])}${P("More in <a href=\"/best-sandals-for-flat-feet/\">best sandals for flat feet</a>.")}` },
       { id: "dress", h2: "Dress shoes", html: `${UL([
-        "<strong>ECCO Helsinki 2:</strong> a leather dress shoe known for a comfortable, cushioned sole.",
+        "<strong><a href=\"/guides/is-ecco-helsinki-2-good-for-flat-feet/\">ECCO Helsinki 2.0</a>:</strong> a men's leather dress shoe on a cushioned, flexible sole, in three styles: Plain Toe (most formal), Bike Toe (business casual) and Easy Slip Apron Toe.",
         "<strong>Rockport Total Motion:</strong> dress shoes built with a cushioned, flexible sole."
       ])}${P("For a women's option with a built-in orthotic footbed, see our <a href=\"/guides/vionic-uptown-loafer-for-flat-feet/\">Vionic Uptown Loafer</a> page, or the full <a href=\"/best-dress-shoes-for-flat-feet/\">dress shoes list</a>.")}
 ${NOTE}` }
     ],
-    shop: { h2: "Check current prices", ids: [["chacoZ1", "Chaco Z/1 Classic"], ["tevaHurricaneXlt2", "Teva Hurricane XLT2"], ["archiesFlipFlops", "Archies Arch Support Flip Flops"], ["birkenstockBoston", "Birkenstock Boston Clog"], ["eccoHelsinki2", "ECCO Helsinki 2"], ["rockportTotalMotion", "Rockport Total Motion"]], all: ["/best-sandals-for-flat-feet/", "See more sandals &rarr;"] },
+    shop: { h2: "Check current prices", ids: [["chacoZ1", "Chaco Z/1 Classic"], ["tevaHurricaneXlt2", "Teva Hurricane XLT2"], ["archiesFlipFlops", "Archies Arch Support Flip Flops"], ["birkenstockBoston", "Birkenstock Boston Clog"], ["eccoHelsinki2PlainToe", "ECCO Helsinki 2.0 Plain Toe"], ["eccoHelsinki2BikeToe", "ECCO Helsinki 2.0 Bike Toe"], ["eccoHelsinki2ApronToe", "ECCO Helsinki 2.0 Apron Toe"], ["rockportTotalMotion", "Rockport Total Motion"]], all: ["/best-sandals-for-flat-feet/", "See more sandals &rarr;"] },
     faq: [
       { q: "Are flip flops bad for flat feet?", a: "Flat, thin flip flops are. Pairs with a built-in arch, such as Archies, are better, but for long walks choose a strapped sandal." },
       { q: "Are Birkenstocks good for flat feet?", a: "Many people with flat feet like the contoured cork footbed, but the arch can feel high at first. Wear them for short periods first." },

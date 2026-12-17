@@ -49,10 +49,23 @@ const TOKENS = {
   "mizuno-wave-inspire-22": ["/guides/best-stability-running-shoes-for-flat-feet-2026/", "/guides/best-stability-shoe-brands-for-flat-feet/"],
   "superfeet-all-purpose-blue": ["/best-insoles-for-flat-feet/", "/guides/how-long-do-insoles-last/"],
   "hoka-ora-recovery-slide-3": ["/guides/best-recovery-sandals-and-slides-for-flat-feet/", "/best-sandals-for-flat-feet/"],
-  "vionic-tide-ii": ["/guides/best-recovery-sandals-and-slides-for-flat-feet/", "/best-sandals-for-flat-feet/"]
+  "vionic-tide-ii": ["/guides/best-recovery-sandals-and-slides-for-flat-feet/", "/best-sandals-for-flat-feet/"],
+  "ecco-helsinki-2": ["/best-dress-shoes-for-flat-feet/", "/guides/best-sandals-clogs-and-dress-shoes-for-flat-feet-2026/"],
+  "brooks-cascadia": ["/guides/best-trail-running-shoes-for-flat-feet/", "/best-hiking-shoes-for-flat-feet/"],
+  "hoka-speedgoat": ["/guides/best-trail-running-shoes-for-flat-feet/", "/best-hiking-shoes-for-flat-feet/"],
+  "saucony-peregrine": ["/guides/best-trail-running-shoes-for-flat-feet/", "/best-hiking-shoes-for-flat-feet/"],
+  "reebok-nano": ["/best-gym-shoes-flat-feet/", "/guides/best-gym-and-hiking-shoes-for-flat-feet-2026/"],
+  "brooks-addiction-gts": ["/guides/best-max-support-shoes-for-flat-feet/", "/best-shoes-for-overpronation/"]
 };
+// Model guides that are siblings even though their slugs share no product token
+// (the trail trio, Brooks max-support pair, ASICS stability pair).
+const SIBLINGS = [
+  ["/guides/is-brooks-cascadia-20-good-for-flat-feet/", "/guides/is-hoka-speedgoat-7-good-for-flat-feet/", "/guides/is-saucony-peregrine-16-good-for-flat-feet/"],
+  ["/guides/is-brooks-addiction-gts-15-good-for-flat-feet/", "/guides/is-brooks-beast-gts-24-good-for-flat-feet/", "/shoe-reviews/brooks-adrenaline-gts-review/", "/guides/is-new-balance-1540v4-good-for-flat-feet/"],
+  ["/guides/is-asics-gel-kayano-31-good-for-flat-feet/", "/guides/is-asics-gt-2000-14-good-for-flat-feet/"]
+];
 const MORE = {
-  "best-running-shoes-flat-feet": ["/guides/best-motion-control-and-stability-shoes-for-flat-feet-2026/"],
+  "best-running-shoes-flat-feet": ["/guides/best-motion-control-and-stability-shoes-for-flat-feet-2026/", "/guides/best-trail-running-shoes-for-flat-feet/"],
   "best-shoes-for-overpronation": ["/guides/best-motion-control-and-stability-shoes-for-flat-feet-2026/"],
   "best-shoes-for-flat-feet": ["/guides/best-motion-control-and-stability-shoes-for-flat-feet-2026/", "/guides/best-walking-shoes-with-arch-support-for-flat-feet/"],
   "best-shoes-for-flat-feet-men": ["/guides/best-motion-control-and-stability-shoes-for-flat-feet-2026/", "/guides/best-walking-shoes-with-arch-support-for-flat-feet/"],
@@ -62,7 +75,7 @@ const MORE = {
   "best-walking-shoes-flat-feet": ["/guides/best-walking-shoes-with-arch-support-for-flat-feet/"],
   "best-work-shoes-flat-feet": ["/guides/best-slip-resistant-work-shoes-for-flat-feet/"],
   "best-shoes-for-nurses-with-flat-feet": ["/guides/best-slip-resistant-work-shoes-for-flat-feet/"],
-  "best-hiking-shoes-for-flat-feet": ["/guides/best-gym-and-hiking-shoes-for-flat-feet-2026/"],
+  "best-hiking-shoes-for-flat-feet": ["/guides/best-trail-running-shoes-for-flat-feet/", "/guides/best-gym-and-hiking-shoes-for-flat-feet-2026/"],
   "best-gym-shoes-flat-feet": ["/guides/best-gym-and-hiking-shoes-for-flat-feet-2026/"],
   "best-sandals-for-flat-feet": ["/guides/best-sandals-clogs-and-dress-shoes-for-flat-feet-2026/"],
   "best-dress-shoes-for-flat-feet": ["/guides/best-sandals-clogs-and-dress-shoes-for-flat-feet-2026/", "/guides/vionic-uptown-loafer-for-flat-feet/"],
@@ -127,9 +140,10 @@ let n = 0;
 
 // 1. reviews, comparisons and model guides: siblings sharing a product.
 for (const p of pool.filter((p) => p.kind !== 0 || true)) {
-  if (!p.tokens.length) continue;
+  if (!p.tokens.length && !SIBLINGS.some((g) => g.includes(p.href))) continue;
   const rel = p.href.replace(/^\/|\/$/g, "");
-  const sibs = pool.filter((q) => q.href !== p.href && q.tokens.some((t) => p.tokens.includes(t)));
+  const group = SIBLINGS.find((g) => g.includes(p.href)) || [];
+  const sibs = pool.filter((q) => q.href !== p.href && (q.tokens.some((t) => p.tokens.includes(t)) || group.includes(q.href)));
   sibs.sort((a, b) => {
     const shared = (x) => x.tokens.filter((t) => p.tokens.includes(t)).length;
     return shared(b) - shared(a) || a.kind - b.kind;

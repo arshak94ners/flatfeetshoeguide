@@ -111,7 +111,11 @@ function product(id, lang) {
     return { ...ui, href: r.href, img: r.img, name: r.name, brand: r.brand, more: hasReview ? review : null };
   }
   const n = NEW_PRODUCTS[id];
-  if (n) return { ...ui, href: n.href, img: n.img || null, name: n.name, brand: n.brand };
+  if (n) {
+    // Link the product name to its model guide (in this language when translated).
+    const local = n.guide && lang !== "en" && fs.existsSync(path.join(ROOT, lang, n.guide, "index.html")) ? `/${lang}${n.guide}` : n.guide;
+    return { ...ui, href: n.href, img: n.img || null, name: n.name, brand: n.brand, more: local || null };
+  }
   const p = PRODUCTS[id];
   if (p) return { ...ui, href: `https://www.amazon.com/dp/${p.asin}?tag=${TAG}&linkCode=ll1&language=en_US`, img: p.img, name: p.name, brand: p.brand };
   throw new Error(`Unknown product id "${id}"`);
@@ -144,7 +148,7 @@ function shopBox(page) {
         <aside class="shop-box" aria-labelledby="shop-heading">
           <h2 id="shop-heading">${s.h2}</h2>
           <p class="shop-note">${ui.note}</p>
-          ${pickList(s.ids.map(([id, label]) => ({ ...product(id, page.lang), label })))}
+          ${pickList(s.ids.map(([id, label]) => { const p = { ...product(id, page.lang), label }; if (p.more && `/${page.path}/`.endsWith(p.more.replace(/^\/(hy|kk|ru|uk|uz)\//, "/"))) p.more = null; return p; }))}
 ${(NEWER_PATH.some(([k]) => page.path.includes(k)) ? [] : [...new Map(s.ids.filter(([id]) => NEWER[id]).map(([id]) => [NEWER[id][0], NEWER[id]])).values()]).map(([o, n]) => "          " + newerNote(page.lang, o, n)).join("\n")}
           <p class="shop-more"><a href="${s.all[0]}">${s.all[1]}</a></p>
         </aside>
@@ -153,6 +157,14 @@ ${(NEWER_PATH.some(([k]) => page.path.includes(k)) ? [] : [...new Map(s.ids.filt
 
 function renderPage(page) {
   const ui = UI[page.lang];
+  // A product photo at the start of the first section is shown above the table of contents instead,
+  // so the photo and its buy button are in view without scrolling.
+  let hero = "";
+  const heroMatch = page.sections[0] && page.sections[0].html.match(/^\s*<figure class="product-hero">[\s\S]*?<\/figure>\n?/);
+  if (heroMatch) {
+    hero = heroMatch[0].replace(/\n?$/, "\n");
+    page = { ...page, sections: [{ ...page.sections[0], html: page.sections[0].html.slice(heroMatch[0].length) }, ...page.sections.slice(1)] };
+  }
   const url = `${SITE}/${page.path}/`;
   const home = page.lang === "en" ? "" : `${page.lang}/`;
   const crumbs = [{ name: ui.home, path: home }, ...page.crumbs, { name: page.crumbName, path: `${page.path}/` }];
@@ -172,7 +184,7 @@ function renderPage(page) {
       author: { "@type": "Person", name: "Arshak Nersisyan", url: `${SITE}/${home}about/` },
       publisher: { "@type": "Organization", name: "Flat Feet Shoe Guide", logo: { "@type": "ImageObject", url: `${SITE}/assets/images/apple-touch-icon.png` } },
       mainEntityOfPage: url,
-      image: `${SITE}/assets/images/og-default.png`,
+      image: page.ogImage || `${SITE}/assets/images/og-default.png`,
       datePublished: page.date,
       dateModified: page.date
     },
@@ -207,7 +219,7 @@ ${page.sources.map(([href, text]) => `          <li><a href="${href}" rel="noope
 <meta property="og:title" content="${page.title}">
 <meta property="og:description" content="${page.description}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="${SITE}/assets/images/og-default.png">
+<meta property="og:image" content="${page.ogImage || `${SITE}/assets/images/og-default.png`}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${page.title}">
 <meta name="twitter:description" content="${page.description}">
@@ -235,7 +247,7 @@ ${crumbs.map((b, i) => (i === crumbs.length - 1 ? `      <li>${b.name}</li>` : `
         <p class="muted">${ui.updated} <time datetime="${page.date}">${new Date(page.date + "T00:00:00Z").toLocaleDateString(page.lang, { month: "long", year: "numeric", timeZone: "UTC" })}</time> &middot; <a href="/${home}about/">Arshak Nersisyan</a></p>
         <p class="lede">${page.lede}</p>
 ${(() => { const m = NEWER_PATH.find(([k]) => page.path.includes(k)); return m ? "        " + newerNote(page.lang, ...NEWER[m[1]]) : ""; })()}
-
+${hero}
         <div class="toc">
           <h2>${ui.onThisPage}</h2>
           <ol>

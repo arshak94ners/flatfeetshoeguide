@@ -558,7 +558,9 @@ ${NOTE4("Adrenaline GTS dan tashqari, bu poyabzallarni men kiyib ko'rmaganman.")
         <h3>Saucony Hurricane 25 (erkaklar va ayollar)</h3>
         <p>Medial tayanch va yumshoq ko'pikli Saucony'ning amortizatsiyali stabil poyabzali. Qattiq yurishsiz tayanch xohlasangiz, yaxshi tanlov. Shu brendning yengilroq varianti <a href="/shoe-reviews/saucony-guide-review/">Saucony Guide</a>.</p>
         <h3>ASICS Gel-Kayano</h3>
-        <p>Bu ro'yxatdagi eng tuzilmali poyabzal, o'rtacha va kuchli ortiqcha pronatsiya uchun yaratilgan. <a href="/shoe-reviews/asics-gel-kayano-review/">Gel-Kayano sharhi</a>ni o'qing.</p>`
+        <p>Bu ro'yxatdagi eng tuzilmali poyabzal, o'rtacha va kuchli ortiqcha pronatsiya uchun yaratilgan. <a href="/shoe-reviews/asics-gel-kayano-review/">Gel-Kayano sharhi</a>ni o'qing. Arzonroq variant qidirayotgan ayollar <a href="/guides/is-asics-gel-kayano-31-good-for-flat-feet/">Gel-Kayano 31</a> ga e'tibor bersin: u endi eng yangi Kayano emas, shuning uchun ko'pincha arzonroq, tayanchi esa ASICS'ning yumshoqroq 4D Guidance tizimiga asoslangan.</p>
+        <h3>Brooks Addiction GTS 15</h3>
+        <p>Brooks'ning maksimal tayanchli poyabzali: GuideRails, keng va qattiq asos, keng (wide) va juda keng (extra-wide) o'lchamlar. Gumbazingiz butunlay yassilanib qolsa, uni Adrenaline'dan afzal ko'ring. <a href="/guides/is-brooks-addiction-gts-15-good-for-flat-feet/">Brooks Addiction GTS 15 yassi tovon uchun yaxshimi?</a> sahifasiga qarang.</p>`
       },
       {
         id: "choose", h2: "Ular orasida qanday tanlash kerak",
@@ -584,7 +586,7 @@ ${NOTE4("Adrenaline GTS dan tashqari, bu poyabzallarni men kiyib ko'rmaganman.")
     ],
     shop: {
       h2: SHOP_H2,
-      ids: [["hokaArahi9", "Hoka Arahi 9 (erkaklar)"], ["hokaGaviota5Men", "Hoka Gaviota 5 (erkaklar)"], ["hokaGaviota5Women", "Hoka Gaviota 5 (ayollar)"], ["brooksAdrenaline", "Brooks Adrenaline GTS"], ["brooksBeastGts24", "Brooks Beast GTS 24 (erkaklar)"], ["brooksArielGts24", "Brooks Ariel GTS 24 (ayollar)"], ["asicsGt2000Men", "ASICS GT-2000 14 (erkaklar)"], ["asicsGt2000Women", "ASICS GT-2000 14 (ayollar)"], ["mizunoInspire22Men", "Mizuno Wave Inspire 22 (erkaklar)"], ["mizunoInspire22Women", "Mizuno Wave Inspire 22 (ayollar)"], ["nb860v14", "New Balance 860 v14 (erkaklar)"], ["sauconyHurricane25Men", "Saucony Hurricane 25 (erkaklar)"], ["sauconyHurricane25Women", "Saucony Hurricane 25 (ayollar)"], ["asicsGelKayano", "ASICS Gel-Kayano"]],
+      ids: [["hokaArahi9", "Hoka Arahi 9 (erkaklar)"], ["hokaGaviota5Men", "Hoka Gaviota 5 (erkaklar)"], ["hokaGaviota5Women", "Hoka Gaviota 5 (ayollar)"], ["brooksAdrenaline", "Brooks Adrenaline GTS"], ["brooksBeastGts24", "Brooks Beast GTS 24 (erkaklar)"], ["brooksArielGts24", "Brooks Ariel GTS 24 (ayollar)"], ["asicsGt2000Men", "ASICS GT-2000 14 (erkaklar)"], ["asicsGt2000Women", "ASICS GT-2000 14 (ayollar)"], ["mizunoInspire22Men", "Mizuno Wave Inspire 22 (erkaklar)"], ["mizunoInspire22Women", "Mizuno Wave Inspire 22 (ayollar)"], ["nb860v14", "New Balance 860 v14 (erkaklar)"], ["sauconyHurricane25Men", "Saucony Hurricane 25 (erkaklar)"], ["sauconyHurricane25Women", "Saucony Hurricane 25 (ayollar)"], ["asicsGelKayano", "ASICS Gel-Kayano"], ["asicsKayano31Women", "ASICS Gel-Kayano 31 (ayollar)"], ["brooksAddictionGts15", "Brooks Addiction GTS 15 (erkaklar)"]],
       all: ["/best-running-shoes-flat-feet/", "Yassi tovon uchun eng yaxshi yugurish poyabzallaridagi barcha tanlovlarni ko'ring &rarr;"]
     },
     faq: [
@@ -603,7 +605,7 @@ ${NOTE4("Adrenaline GTS dan tashqari, bu poyabzallarni men kiyib ko'rmaganman.")
     crumbName: "Yassi tovon uchun eng yaxshi maksimal tayanchli poyabzallar",
     date: DATE,
     title: "Kuchli yassi tovon uchun eng yaxshi maksimal tayanchli poyabzal",
-    description: "Kuchli yassi tovon va og'irroq yuguruvchilar uchun maksimal tayanchli poyabzallar: Brooks Beast va Ariel GTS 24, Hoka Gaviota 5, Saucony Hurricane 25, Kayano va Bondi.",
+    description: "Kuchli yassi tovon va og'irroq yuguruvchilar uchun maksimal tayanchli poyabzallar: Brooks Beast, Ariel va Addiction GTS, Hoka Gaviota 5, Hurricane 25, Kayano va Bondi.",
     eyebrow: EY,
     h1: "Kuchli yassi tovon va og'irroq yuguruvchilar uchun eng yaxshi maksimal tayanchli poyabzallar",
     lede: "Agar gumbazlaringiz kuchli yiqilsa yoki siz og'irroq yuguruvchi bo'lsangiz, sizga keng asos, tuzilmali poshna va qattiq ichki tomon kerak. Brooks Beast GTS 24 (erkaklar) va Ariel GTS 24 (ayollar) aynan shu uchun yaratilgan. Hoka Gaviota 5, Saucony Hurricane 25 va ASICS Gel-Kayano yaxshi muqobillar, Hoka Bondi esa yurish va tik turish uchun mos.",
@@ -612,6 +614,7 @@ ${NOTE4("Adrenaline GTS dan tashqari, bu poyabzallarni men kiyib ko'rmaganman.")
         id: "verdict", h2: "Qisqa xulosa",
         html: `        <ul>
           <li><strong>Eng ko'p tayanch:</strong> Brooks Beast GTS 24 (erkaklar) yoki Ariel GTS 24 (ayollar).</li>
+          <li><strong>Keng va juda keng o'lchamlarda maksimal tayanch:</strong> <a href="/guides/is-brooks-addiction-gts-15-good-for-flat-feet/">Brooks Addiction GTS 15</a>.</li>
           <li><strong>Yumshoqroq maksimal tayanch:</strong> Hoka Gaviota 5 yoki Saucony Hurricane 25.</li>
           <li><strong>Qattiq, tuzilmali his:</strong> <a href="/shoe-reviews/asics-gel-kayano-review/">ASICS Gel-Kayano</a>.</li>
           <li><strong>Yurish va tik turish uchun maksimal amortizatsiya:</strong> <a href="/shoe-reviews/hoka-bondi-review/">Hoka Bondi</a>.</li>
@@ -622,6 +625,7 @@ ${NOTE4("bu poyabzallar ishlab chiqaruvchilar ma'lumotlariga ko'ra tavsiflangan,
         id: "table", h2: "Maksimal tayanchli tanlovlar solishtirilgan",
         html: `${table(["Poyabzal", "Qanday qo'llab-quvvatlaydi", "His", "Kimga mos"], [
           ["Brooks Beast / Ariel GTS 24", "<strong>Keng asos va GuideRails</strong>", "Qattiq, himoyalovchi", "Kuchli yassi tovon, og'irroq yuguruvchilar"],
+          ["<a href=\"/guides/is-brooks-addiction-gts-15-good-for-flat-feet/\">Brooks Addiction GTS 15</a>", "GuideRails, keng qattiq asos", "Qattiq, barqaror", "Kuchli ortiqcha pronatsiya, yurish, keng oyoq"],
           ["Hoka Gaviota 5", "H-Frame, keng platforma", "Yumshoq", "Tayanchli uzoq yugurish"],
           ["Saucony Hurricane 25", "Medial tayanch, keng asos", "Yumshoq, amortizatsiyali", "Amortizatsiya va tayanch birga"],
           ["ASICS Gel-Kayano", "Tuzilmali yo'naltirish", "Qattiq", "O'rtacha va kuchli ortiqcha pronatsiya"],
@@ -637,12 +641,14 @@ ${NOTE4("bu poyabzallar ishlab chiqaruvchilar ma'lumotlariga ko'ra tavsiflangan,
         id: "picks", h2: "Tanlovlar",
         html: `        <h3>Brooks Beast GTS 24 va Ariel GTS 24</h3>
         <p>Beast Brooks'ning erkaklar uchun maksimal tayanchli modeli, Ariel esa ayollar uchun. Ikkalasi ham GuideRails va keng asosdan foydalanadi. Ular standart <a href="/shoe-reviews/brooks-adrenaline-gts-review/">Adrenaline GTS</a> dan ko'proq nazorat kerak bo'lgan yuguruvchilar uchun yaratilgan, men kiygan Adrenaline esa yumshoqroq poyabzal. Keng variantlar uchun e'lonni tekshiring.</p>
+        <h3>Brooks Addiction GTS 15</h3>
+        <p>Brooks'ning yana bir maksimal tayanchli poyabzali; uzoq yillardan beri kun bo'yi yurish va tik turish, shuningdek yengil yugurish uchun sevimli tanlov. GuideRails va keng, qattiq asos oyoqning ichkariga aylanishini cheklaydi, odatda keng va juda keng o'lchamlarda chiqadi. To'liq javob: <a href="/guides/is-brooks-addiction-gts-15-good-for-flat-feet/">Brooks Addiction GTS 15 yassi tovon uchun yaxshimi?</a></p>
         <h3>Hoka Gaviota 5</h3>
         <p>Hoka'ning H-Frame tuzilmali yuqori amortizatsiyali stabil poyabzali. U Beast'dan yumshoqroq seziladi. Erkaklar va ayollar versiyalarida mavjud.</p>
         <h3>Saucony Hurricane 25</h3>
         <p>Medial tayanchli plush ko'pik istagan yuguruvchilar uchun amortizatsiyali stabil poyabzal. Erkaklar va ayollar versiyalari mavjud.</p>
         <h3>ASICS Gel-Kayano</h3>
-        <p>Uzoq yillik tuzilmali stabil poyabzal. <a href="/shoe-reviews/asics-gel-kayano-review/">Gel-Kayano sharhi</a> va <a href="/comparisons/asics-gel-kayano-vs-hoka-bondi/">Gel-Kayano va Hoka Bondi</a> taqqoslashini o'qing.</p>
+        <p>Uzoq yillik tuzilmali stabil poyabzal. <a href="/shoe-reviews/asics-gel-kayano-review/">Gel-Kayano sharhi</a>, <a href="/guides/is-asics-gel-kayano-31-good-for-flat-feet/">Gel-Kayano 31 qo'llanmamiz</a> (ayollar modeli, ko'pincha chegirmada) va <a href="/comparisons/asics-gel-kayano-vs-hoka-bondi/">Gel-Kayano va Hoka Bondi</a> taqqoslashini o'qing.</p>
         <h3>Hoka Bondi</h3>
         <p>Qat'iy ma'noda stabil poyabzal emas, lekin uning juda keng, baland platformasi barqaror seziladi va qattiq polda uzoq soatlar o'tkazadigan odamlarning sevimlisi. <a href="/shoe-reviews/hoka-bondi-review/">Hoka Bondi sharhi</a>ga qarang.</p>
         <p>Yengilroq stabil variantlar uchun <a href="/guides/best-stability-running-shoes-for-flat-feet-2026/">yassi tovon uchun eng yaxshi stabil yugurish poyabzallari</a> sahifasiga qayting.</p>`
@@ -659,7 +665,7 @@ ${NOTE4("bu poyabzallar ishlab chiqaruvchilar ma'lumotlariga ko'ra tavsiflangan,
     ],
     shop: {
       h2: SHOP_H2,
-      ids: [["brooksBeastGts24", "Brooks Beast GTS 24 (erkaklar)"], ["brooksArielGts24", "Brooks Ariel GTS 24 (ayollar)"], ["hokaGaviota5Men", "Hoka Gaviota 5 (erkaklar)"], ["hokaGaviota5Women", "Hoka Gaviota 5 (ayollar)"], ["sauconyHurricane25Men", "Saucony Hurricane 25 (erkaklar)"], ["sauconyHurricane25Women", "Saucony Hurricane 25 (ayollar)"], ["asicsGelKayano", "ASICS Gel-Kayano"], ["hokaBondi", "Hoka Bondi"]],
+      ids: [["brooksBeastGts24", "Brooks Beast GTS 24 (erkaklar)"], ["brooksArielGts24", "Brooks Ariel GTS 24 (ayollar)"], ["hokaGaviota5Men", "Hoka Gaviota 5 (erkaklar)"], ["hokaGaviota5Women", "Hoka Gaviota 5 (ayollar)"], ["sauconyHurricane25Men", "Saucony Hurricane 25 (erkaklar)"], ["sauconyHurricane25Women", "Saucony Hurricane 25 (ayollar)"], ["brooksAddictionGts15", "Brooks Addiction GTS 15 (erkaklar)"], ["asicsGelKayano", "ASICS Gel-Kayano"], ["asicsKayano31Women", "ASICS Gel-Kayano 31 (ayollar)"], ["hokaBondi", "Hoka Bondi"]],
       all: ["/best-shoes-for-overpronation/", "Ortiqcha pronatsiya uchun eng yaxshi poyabzallardagi barcha tanlovlarni ko'ring &rarr;"]
     },
     faq: [

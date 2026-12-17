@@ -1020,3 +1020,9 @@ table.compare img { border-radius: var(--radius-sm); margin-bottom: 0.5rem; }
 .has-sticky-cta .back-to-top { bottom: 5rem; }
 @media (min-width: 700px) { .sticky-cta { display: none; } .has-sticky-cta .back-to-top { bottom: 1.25rem; } }
 @media (prefers-reduced-motion: reduce) { .sticky-cta { transition: none; } }
+
+/* Product photo with a buy button under a model guide's quick verdict */
+.product-hero { margin: var(--space-3) 0; padding: var(--space-2); border: 1px solid var(--color-border); border-radius: var(--radius); background: #ffffff; text-align: center; }
+.product-hero img { display: block; width: 100%; max-width: 480px; height: auto; aspect-ratio: 3 / 2; object-fit: contain; margin: 0 auto; }
+.product-hero figcaption { margin-top: 0.5rem; font-size: 0.85rem; color: var(--color-text-muted); }
+.product-hero .btn { margin-top: 0.6rem; }

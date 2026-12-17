@@ -6,39 +6,44 @@
 "use strict";
 const TAG = "flatfeetshoeg-20";
 const u = (asin) => `https://www.amazon.com/dp/${asin}?tag=${TAG}`;
+// A photo path only when the file is really there, so a missing photo falls back to the brand tile.
+const IMG = (name) => {
+  const rel = `/assets/images/products/${name}.webp`;
+  return require("fs").existsSync(require("path").join(__dirname, "..", rel)) ? rel : null;
+};
 const NEW_PRODUCTS = {
-  hokaArahi9: { href: u("B0FXFJYJBH"), img: "/assets/images/products/hoka-arahi-9.webp", brand: "Hoka", name: "Hoka Arahi 9 (Men's)" },
+  hokaArahi9: { href: u("B0FXFJYJBH"), img: "/assets/images/products/hoka-arahi-9.webp", brand: "Hoka", name: "Hoka Arahi 9 (Men's)", guide: "/guides/is-hoka-arahi-9-good-for-flat-feet/" },
   hokaGaviota5Men: { href: u("B0FWT71W84"), img: "/assets/images/products/hoka-gaviota-5-men.webp", brand: "Hoka", name: "Hoka Gaviota 5 (Men's)" },
   hokaGaviota5Women: { href: u("B0HS8ZSM7G"), img: "/assets/images/products/hoka-gaviota-5-women.webp", brand: "Hoka", name: "Hoka Gaviota 5 (Women's)" },
-  brooksBeastGts24: { href: u("B0CNWSPR6M"), img: "/assets/images/products/brooks-beast-gts-24.webp", brand: "Brooks", name: "Brooks Beast GTS 24 (Men's)" },
-  brooksArielGts24: { href: u("B0CNWRRL92"), img: "/assets/images/products/brooks-ariel-gts-24.webp", brand: "Brooks", name: "Brooks Ariel GTS 24 (Women's)" },
+  brooksBeastGts24: { href: u("B0CNWSPR6M"), img: "/assets/images/products/brooks-beast-gts-24.webp", brand: "Brooks", name: "Brooks Beast GTS 24 (Men's)", guide: "/guides/is-brooks-beast-gts-24-good-for-flat-feet/" },
+  brooksArielGts24: { href: u("B0CNWRRL92"), img: "/assets/images/products/brooks-ariel-gts-24.webp", brand: "Brooks", name: "Brooks Ariel GTS 24 (Women's)", guide: "/guides/is-brooks-beast-gts-24-good-for-flat-feet/" },
   mizunoInspire22Men: { href: u("B0F9Z3GPNN"), img: "/assets/images/products/mizuno-wave-inspire-22-men.webp", brand: "Mizuno", name: "Mizuno Wave Inspire 22 (Men's)" },
   mizunoInspire22Women: { href: u("B0G124Y2GR"), img: "/assets/images/products/mizuno-wave-inspire-22-women.webp", brand: "Mizuno", name: "Mizuno Wave Inspire 22 (Women's)" },
-  nb860v14: { href: u("B0DJV4KJRB"), img: "/assets/images/products/new-balance-860v14.webp", brand: "New Balance", name: "New Balance Fresh Foam X 860 v14 (Men's)" },
-  asicsGt2000Men: { href: u("B0F8HC444D"), img: "/assets/images/products/asics-gt-2000-14-men.webp", brand: "ASICS", name: "ASICS GT-2000 14 (Men's)" },
-  asicsGt2000Women: { href: u("B0FPG2692Q"), img: "/assets/images/products/asics-gt-2000-14-women.webp", brand: "ASICS", name: "ASICS GT-2000 14 (Women's)" },
-  sauconyHurricane25Men: { href: u("B0FFKK2Y4S"), img: "/assets/images/products/saucony-hurricane-25-men.webp", brand: "Saucony", name: "Saucony Hurricane 25 (Men's)" },
-  sauconyHurricane25Women: { href: u("B0FFPR3XDY"), img: "/assets/images/products/saucony-hurricane-25-women.webp", brand: "Saucony", name: "Saucony Hurricane 25 (Women's)" },
+  nb860v14: { href: u("B0DJV4KJRB"), img: "/assets/images/products/new-balance-860v14.webp", brand: "New Balance", name: "New Balance Fresh Foam X 860 v14 (Men's)", guide: "/guides/is-new-balance-860-v14-good-for-flat-feet/" },
+  asicsGt2000Men: { href: u("B0F8HC444D"), img: "/assets/images/products/asics-gt-2000-14-men.webp", brand: "ASICS", name: "ASICS GT-2000 14 (Men's)", guide: "/guides/is-asics-gt-2000-14-good-for-flat-feet/" },
+  asicsGt2000Women: { href: u("B0FPG2692Q"), img: "/assets/images/products/asics-gt-2000-14-women.webp", brand: "ASICS", name: "ASICS GT-2000 14 (Women's)", guide: "/guides/is-asics-gt-2000-14-good-for-flat-feet/" },
+  sauconyHurricane25Men: { href: u("B0FFKK2Y4S"), img: "/assets/images/products/saucony-hurricane-25-men.webp", brand: "Saucony", name: "Saucony Hurricane 25 (Men's)", guide: "/guides/is-saucony-hurricane-25-good-for-flat-feet/" },
+  sauconyHurricane25Women: { href: u("B0FFPR3XDY"), img: "/assets/images/products/saucony-hurricane-25-women.webp", brand: "Saucony", name: "Saucony Hurricane 25 (Women's)", guide: "/guides/is-saucony-hurricane-25-good-for-flat-feet/" },
   vionicTide2: { href: u("B07J2ZP2K2"), img: "/assets/images/products/vionic-tide-ii.webp", brand: "Vionic", name: "Vionic Tide II Toe Post Sandal (Women's)" },
   hokaOraSlide3: { href: u("B0BLHFG13H"), img: "/assets/images/products/hoka-ora-slide-3.webp", brand: "Hoka", name: "Hoka Ora Recovery Slide 3" },
   nb990Marblehead: { href: u("B0CJB2RT5L"), img: null, brand: "New Balance", name: "New Balance 990 Sneaker, Reflection/Marblehead" },
   // --- Added 2026-12-12 (batch 3). 16 dp links (photos: none yet) and 29 Amazon search links, tag flatfeetshoeg-20, used as supplied by the owner.
-  nb1540Men: { href: u("B0CLB9FYZ5"), img: null, brand: "New Balance", name: "New Balance 1540v4 (Men's)" },
-  nb1540Women: { href: u("B0CLBDXRJG"), img: null, brand: "New Balance", name: "New Balance 1540v4 (Women's)" },
-  mizunoHorizon7Men: { href: u("B0D1598WB5"), img: null, brand: "Mizuno", name: "Mizuno Wave Horizon 7 (Men's)" },
-  mizunoHorizon7Women: { href: u("B0DHW5WQM5"), img: null, brand: "Mizuno", name: "Mizuno Wave Horizon 7 (Women's)" },
-  sauconyTempus2Men: { href: u("B0CM9XT8L5"), img: null, brand: "Saucony", name: "Saucony Tempus 2 (Men's)" },
-  sauconyTempus2Women: { href: u("B0D3N63NJ3"), img: null, brand: "Saucony", name: "Saucony Tempus 2 (Women's)" },
-  altraParadigm7Men: { href: u("B0C4MLDLCY"), img: null, brand: "Altra", name: "Altra Paradigm 7 (Men's)" },
-  altraParadigm7Women: { href: u("B0C4MG47S1"), img: null, brand: "Altra", name: "Altra Paradigm 7 (Women's)" },
-  sauconyEchelon9Men: { href: u("B0CK7GM43Y"), img: null, brand: "Saucony", name: "Saucony Echelon 9, wide fit (Men's)" },
-  sauconyEchelon9Women: { href: u("B0CM7DTXG1"), img: null, brand: "Saucony", name: "Saucony Echelon 9, wide fit (Women's)" },
-  skechersArchFit2Men: { href: u("B0CH3SNMHM"), img: null, brand: "Skechers", name: "Skechers GO WALK Arch Fit 2.0 (Men's)" },
-  skechersArchFit2Women: { href: u("B0CNPGMK7Z"), img: null, brand: "Skechers", name: "Skechers GO WALK Arch Fit 2.0 (Women's)" },
-  brooksLaunchGts10: { href: u("B0BJ7WPGXX"), img: null, brand: "Brooks", name: "Brooks Launch GTS 10 (Women's)" },
-  brooksDyad11: { href: u("B0CJT9GBBM"), img: null, brand: "Brooks", name: "Brooks Dyad 11, wide/walking (Women's)" },
-  nikeStructure25: { href: u("B0CTDHNTHS"), img: null, brand: "Nike", name: "Nike Structure 25 (Men's)" },
-  onCloudrunner2: { href: u("B0DCT1PDCY"), img: null, brand: "On", name: "On Cloudrunner 2 (Men's)" },
+  nb1540Men: { href: u("B0CLB9FYZ5"), img: null, brand: "New Balance", name: "New Balance 1540v4 (Men's)", guide: "/guides/is-new-balance-1540v4-good-for-flat-feet/" },
+  nb1540Women: { href: u("B0CLBDXRJG"), img: null, brand: "New Balance", name: "New Balance 1540v4 (Women's)", guide: "/guides/is-new-balance-1540v4-good-for-flat-feet/" },
+  mizunoHorizon7Men: { href: u("B0D1598WB5"), img: null, brand: "Mizuno", name: "Mizuno Wave Horizon 7 (Men's)", guide: "/guides/is-mizuno-wave-horizon-7-good-for-flat-feet/" },
+  mizunoHorizon7Women: { href: u("B0DHW5WQM5"), img: null, brand: "Mizuno", name: "Mizuno Wave Horizon 7 (Women's)", guide: "/guides/is-mizuno-wave-horizon-7-good-for-flat-feet/" },
+  sauconyTempus2Men: { href: u("B0CM9XT8L5"), img: null, brand: "Saucony", name: "Saucony Tempus 2 (Men's)", guide: "/guides/is-saucony-tempus-2-good-for-flat-feet/" },
+  sauconyTempus2Women: { href: u("B0D3N63NJ3"), img: null, brand: "Saucony", name: "Saucony Tempus 2 (Women's)", guide: "/guides/is-saucony-tempus-2-good-for-flat-feet/" },
+  altraParadigm7Men: { href: u("B0C4MLDLCY"), img: null, brand: "Altra", name: "Altra Paradigm 7 (Men's)", guide: "/guides/is-altra-paradigm-7-good-for-flat-feet/" },
+  altraParadigm7Women: { href: u("B0C4MG47S1"), img: null, brand: "Altra", name: "Altra Paradigm 7 (Women's)", guide: "/guides/is-altra-paradigm-7-good-for-flat-feet/" },
+  sauconyEchelon9Men: { href: u("B0CK7GM43Y"), img: null, brand: "Saucony", name: "Saucony Echelon 9, wide fit (Men's)", guide: "/guides/is-saucony-echelon-9-good-for-flat-feet/" },
+  sauconyEchelon9Women: { href: u("B0CM7DTXG1"), img: null, brand: "Saucony", name: "Saucony Echelon 9, wide fit (Women's)", guide: "/guides/is-saucony-echelon-9-good-for-flat-feet/" },
+  skechersArchFit2Men: { href: u("B0CH3SNMHM"), img: null, brand: "Skechers", name: "Skechers GO WALK Arch Fit 2.0 (Men's)", guide: "/guides/is-skechers-go-walk-arch-fit-2-good-for-flat-feet/" },
+  skechersArchFit2Women: { href: u("B0CNPGMK7Z"), img: null, brand: "Skechers", name: "Skechers GO WALK Arch Fit 2.0 (Women's)", guide: "/guides/is-skechers-go-walk-arch-fit-2-good-for-flat-feet/" },
+  brooksLaunchGts10: { href: u("B0BJ7WPGXX"), img: null, brand: "Brooks", name: "Brooks Launch GTS 10 (Women's)", guide: "/guides/is-brooks-launch-gts-10-good-for-flat-feet/" },
+  brooksDyad11: { href: u("B0CJT9GBBM"), img: null, brand: "Brooks", name: "Brooks Dyad 11, wide/walking (Women's)", guide: "/guides/is-brooks-dyad-11-good-for-flat-feet/" },
+  nikeStructure25: { href: u("B0CTDHNTHS"), img: null, brand: "Nike", name: "Nike Structure 25 (Men's)", guide: "/guides/is-nike-structure-25-good-for-flat-feet/" },
+  onCloudrunner2: { href: u("B0DCT1PDCY"), img: null, brand: "On", name: "On Cloudrunner 2 (Men's)", guide: "/guides/is-on-cloudrunner-2-good-for-flat-feet/" },
   nb847v4: { href: `https://www.amazon.com/s?k=New+Balance+847v4&tag=${TAG}`, img: null, brand: "New Balance", name: "New Balance 847v4", search: true },
   sauconyOmniWalker3: { href: `https://www.amazon.com/s?k=Saucony+Omni+Walker+3&tag=${TAG}`, img: null, brand: "Saucony", name: "Saucony Omni Walker 3", search: true },
   rykaDevotionX: { href: `https://www.amazon.com/s?k=Ryka+Devotion+X&tag=${TAG}`, img: null, brand: "Ryka", name: "Ryka Devotion X", search: true },
@@ -69,6 +74,20 @@ const NEW_PRODUCTS = {
   theraBandBands: { href: `https://www.amazon.com/s?k=TheraBand+resistance+bands&tag=${TAG}`, img: null, brand: "TheraBand", name: "TheraBand resistance bands", search: true },
   balegaHiddenComfort: { href: `https://www.amazon.com/s?k=Balega+Hidden+Comfort&tag=${TAG}`, img: null, brand: "Balega", name: "Balega Hidden Comfort socks", search: true },
   thorloExperia: { href: `https://www.amazon.com/s?k=Thorlo+Experia&tag=${TAG}`, img: null, brand: "Thorlo", name: "Thorlo Experia socks", search: true },
-  superfeetBlue: { href: u("B0011YC2J6"), img: "/assets/images/products/superfeet-all-purpose-blue.webp", brand: "Superfeet", name: "Superfeet All-Purpose Support Medium Arch (Blue)" }
+  superfeetBlue: { href: u("B0011YC2J6"), img: "/assets/images/products/superfeet-all-purpose-blue.webp", brand: "Superfeet", name: "Superfeet All-Purpose Support Medium Arch (Blue)" },
+  // --- Added 2026-12-17 (batch 4). Owner-supplied link.amazon short links, used exactly as given
+  // (each was checked to resolve to an amazon.com/dp listing with tag=flatfeetshoeg-20). Photos: see IMG below.
+  eccoHelsinki2PlainToe: { href: "https://link.amazon/B0j97RJDZ", img: IMG("ecco-helsinki-2-plain-toe"), brand: "ECCO", name: "ECCO Helsinki 2.0 Plain Toe Tie (Men's)", guide: "/guides/is-ecco-helsinki-2-good-for-flat-feet/" },
+  eccoHelsinki2BikeToe: { href: "https://link.amazon/B0buH1jDD", img: IMG("ecco-helsinki-2-bike-toe"), brand: "ECCO", name: "ECCO Helsinki 2.0 Bike Toe Tie (Men's)", guide: "/guides/is-ecco-helsinki-2-good-for-flat-feet/" },
+  eccoHelsinki2ApronToe: { href: "https://link.amazon/B08bxu3cU", img: IMG("ecco-helsinki-2-apron-toe"), brand: "ECCO", name: "ECCO Helsinki 2.0 Easy Slip Apron Toe Tie (Men's)", guide: "/guides/is-ecco-helsinki-2-good-for-flat-feet/" },
+  brooksCascadia20: { href: "https://link.amazon/B09qJyVlM", img: IMG("brooks-cascadia-20"), brand: "Brooks", name: "Brooks Cascadia 20 (Men's)", guide: "/guides/is-brooks-cascadia-20-good-for-flat-feet/" },
+  brooksCascadia19: { href: "https://link.amazon/B09JBvpu7", img: IMG("brooks-cascadia-19"), brand: "Brooks", name: "Brooks Cascadia 19 (Men's)", guide: "/guides/is-brooks-cascadia-20-good-for-flat-feet/" },
+  hokaSpeedgoat7: { href: "https://link.amazon/B0eDjsgK2", img: IMG("hoka-speedgoat-7"), brand: "Hoka", name: "Hoka Speedgoat 7 (Men's)", guide: "/guides/is-hoka-speedgoat-7-good-for-flat-feet/" },
+  sauconyPeregrine16: { href: "https://link.amazon/B0bvIvxuH", img: IMG("saucony-peregrine-16"), brand: "Saucony", name: "Saucony Peregrine 16 (Men's)", guide: "/guides/is-saucony-peregrine-16-good-for-flat-feet/" },
+  sauconyPeregrine12: { href: "https://link.amazon/B060BRKhx", img: IMG("saucony-peregrine-12"), brand: "Saucony", name: "Saucony Peregrine 12 (Men's)", guide: "/guides/is-saucony-peregrine-16-good-for-flat-feet/" },
+  reebokNanoX5: { href: "https://link.amazon/B0im68Cgl", img: IMG("reebok-nano-x5"), brand: "Reebok", name: "Reebok Nano X5 (Men's)", guide: "/guides/is-reebok-nano-x5-good-for-flat-feet/" },
+  reebokNanoGym: { href: "https://link.amazon/B0bdm3czD", img: IMG("reebok-nano-gym"), brand: "Reebok", name: "Reebok Nano Gym 1.0 (Men's)", guide: "/guides/is-reebok-nano-x5-good-for-flat-feet/" },
+  brooksAddictionGts15: { href: "https://link.amazon/B02alObQm", img: IMG("brooks-addiction-gts-15"), brand: "Brooks", name: "Brooks Addiction GTS 15 (Men's)", guide: "/guides/is-brooks-addiction-gts-15-good-for-flat-feet/" },
+  asicsKayano31Women: { href: "https://link.amazon/B03EAuaSx", img: IMG("asics-gel-kayano-31-women"), brand: "ASICS", name: "ASICS Gel-Kayano 31 (Women's)", guide: "/guides/is-asics-gel-kayano-31-good-for-flat-feet/" }
 };
 module.exports = { NEW_PRODUCTS };

@@ -555,7 +555,9 @@ ${NOTE4("Adrenaline GTS-тен басқа бұл аяқ киімдерді ме�
         <h3>Saucony Hurricane 25 (ерлер және әйелдер)</h3>
         <p>Ішкі тірегі мен жұмсақ көбігі бар Saucony-дің амортизацияланған тұрақтылық аяқ киімі. Қатты жүрісті қаламай, тірек қаласаңыз, жақсы сәйкес келеді. <a href="/shoe-reviews/saucony-guide-review/">Saucony Guide</a> – сол брендтің жеңілірек нұсқасы.</p>
         <h3>ASICS Gel-Kayano</h3>
-        <p>Бұл тізімдегі ең құрылымды аяқ киім, орташа мен ауыр гиперпронацияға арналған. <a href="/shoe-reviews/asics-gel-kayano-review/">Gel-Kayano шолуын</a> оқыңыз.</p>`
+        <p>Бұл тізімдегі ең құрылымды аяқ киім, орташа мен ауыр гиперпронацияға арналған. <a href="/shoe-reviews/asics-gel-kayano-review/">Gel-Kayano шолуын</a> оқыңыз. Тиімді баға іздейтін әйелдер <a href="/guides/is-asics-gel-kayano-31-good-for-flat-feet/">Gel-Kayano 31</a> моделін қарап шыққаны жөн: ол енді ең жаңа Kayano емес, сондықтан жиі арзанырақ, әрі ASICS-тің жұмсағырақ 4D Guidance тірегімен жасалған.</p>
+        <h3>Brooks Addiction GTS 15</h3>
+        <p>Brooks-тың максималды тіректі аяқ киімі: GuideRails, кең әрі қатты негіз, сондай-ақ кең және өте кең өлшемдер. Күмбезіңіз толығымен құласа, Adrenaline-нің орнына осыны таңдаңыз. Толығырақ: <a href="/guides/is-brooks-addiction-gts-15-good-for-flat-feet/">Brooks Addiction GTS 15 жалпақ табанға жарай ма?</a></p>`
       },
       {
         id: "choose", h2: "Олардың арасынан қалай таңдауға болады",
@@ -581,7 +583,7 @@ ${NOTE4("Adrenaline GTS-тен басқа бұл аяқ киімдерді ме�
     ],
     shop: {
       h2: SHOP_H2,
-      ids: [["hokaArahi9", "Hoka Arahi 9 (ерлер)"], ["hokaGaviota5Men", "Hoka Gaviota 5 (ерлер)"], ["hokaGaviota5Women", "Hoka Gaviota 5 (әйелдер)"], ["brooksAdrenaline", "Brooks Adrenaline GTS"], ["brooksBeastGts24", "Brooks Beast GTS 24 (ерлер)"], ["brooksArielGts24", "Brooks Ariel GTS 24 (әйелдер)"], ["asicsGt2000Men", "ASICS GT-2000 14 (ерлер)"], ["asicsGt2000Women", "ASICS GT-2000 14 (әйелдер)"], ["mizunoInspire22Men", "Mizuno Wave Inspire 22 (ерлер)"], ["mizunoInspire22Women", "Mizuno Wave Inspire 22 (әйелдер)"], ["nb860v14", "New Balance 860 v14 (ерлер)"], ["sauconyHurricane25Men", "Saucony Hurricane 25 (ерлер)"], ["sauconyHurricane25Women", "Saucony Hurricane 25 (әйелдер)"], ["asicsGelKayano", "ASICS Gel-Kayano"]],
+      ids: [["hokaArahi9", "Hoka Arahi 9 (ерлер)"], ["hokaGaviota5Men", "Hoka Gaviota 5 (ерлер)"], ["hokaGaviota5Women", "Hoka Gaviota 5 (әйелдер)"], ["brooksAdrenaline", "Brooks Adrenaline GTS"], ["brooksBeastGts24", "Brooks Beast GTS 24 (ерлер)"], ["brooksArielGts24", "Brooks Ariel GTS 24 (әйелдер)"], ["asicsGt2000Men", "ASICS GT-2000 14 (ерлер)"], ["asicsGt2000Women", "ASICS GT-2000 14 (әйелдер)"], ["mizunoInspire22Men", "Mizuno Wave Inspire 22 (ерлер)"], ["mizunoInspire22Women", "Mizuno Wave Inspire 22 (әйелдер)"], ["nb860v14", "New Balance 860 v14 (ерлер)"], ["sauconyHurricane25Men", "Saucony Hurricane 25 (ерлер)"], ["sauconyHurricane25Women", "Saucony Hurricane 25 (әйелдер)"], ["asicsGelKayano", "ASICS Gel-Kayano"], ["asicsKayano31Women", "ASICS Gel-Kayano 31 (әйелдер)"], ["brooksAddictionGts15", "Brooks Addiction GTS 15 (ерлер)"]],
       all: ["/best-running-shoes-flat-feet/", "«Жалпақ табанға арналған үздік жүгіру аяқ киімі» бетіндегі барлық таңдауды қараңыз &rarr;"]
     },
     faq: [
@@ -610,6 +612,7 @@ ${NOTE4("Adrenaline GTS-тен басқа бұл аяқ киімдерді ме�
         id: "verdict", h2: "Қысқаша қорытынды",
         html: `        <ul>
           <li><strong>Ең көп тірек:</strong> Brooks Beast GTS 24 (ерлер) не Ariel GTS 24 (әйелдер).</li>
+          <li><strong>Кең және өте кең өлшемдегі максималды тірек:</strong> <a href="/guides/is-brooks-addiction-gts-15-good-for-flat-feet/">Brooks Addiction GTS 15</a>.</li>
           <li><strong>Жұмсағырақ максималды тірек:</strong> Hoka Gaviota 5 не Saucony Hurricane 25.</li>
           <li><strong>Қатты, құрылымды сезім:</strong> <a href="/shoe-reviews/asics-gel-kayano-review/">ASICS Gel-Kayano</a>.</li>
           <li><strong>Жаяу жүру мен тұруға максималды амортизация:</strong> <a href="/shoe-reviews/hoka-bondi-review/">Hoka Bondi</a>.</li>
@@ -620,6 +623,7 @@ ${NOTE4("бұл аяқ киімдер өндірушілердің ақпара�
         id: "table", h2: "Максималды тіректі таңдаулар салыстырмасы",
         html: `${table(["Аяқ киім", "Қалай тірек береді", "Сезімі", "Кімге қолайлы"], [
           ["Brooks Beast / Ariel GTS 24", "<strong>Кең негіз және GuideRails</strong>", "Қатты, қорғайтын", "Ауыр жалпақ табан, салмағы ауыр жүгірушілер"],
+          ["<a href=\"/guides/is-brooks-addiction-gts-15-good-for-flat-feet/\">Brooks Addiction GTS 15</a>", "GuideRails, кең әрі қатты негіз", "Қатты, тұрақты", "Ауыр гиперпронация, жаяу жүру, кең аяқ"],
           ["Hoka Gaviota 5", "H-Frame, кең платформа", "Жұмсақ", "Тірегі бар ұзақ жүгіру"],
           ["Saucony Hurricane 25", "Ішкі тірек, кең негіз", "Жұмсақ, амортизацияланған", "Амортизация мен тірек бірге"],
           ["ASICS Gel-Kayano", "Құрылымды бағыттау", "Қатты", "Орташа мен ауыр гиперпронация"],
@@ -635,12 +639,14 @@ ${NOTE4("бұл аяқ киімдер өндірушілердің ақпара�
         id: "picks", h2: "Таңдаулар",
         html: `        <h3>Brooks Beast GTS 24 және Ariel GTS 24</h3>
         <p>Beast – Brooks-тың ерлерге арналған максималды тірек моделі, ал Ariel – әйелдерге арналғаны. Екеуі де GuideRails мен кең негізді пайдаланады. Олар мен киіп көрген, жұмсағырақ аяқ киім болып табылатын стандартты <a href="/shoe-reviews/brooks-adrenaline-gts-review/">Adrenaline GTS</a>-ке қарағанда көбірек бақылау қажет ететін жүгірушілерге арналған. Кең нұсқаларды тізімнен тексеріңіз.</p>
+        <h3>Brooks Addiction GTS 15</h3>
+        <p>Brooks-тың тағы бір максималды тіректі аяқ киімі; жеңіл жүгіруге ғана емес, жаяу жүруге және күні бойы тұруға да көптен бері сүйікті таңдау. GuideRails пен кең, қатты негіз ішке аунауды шектейді, әдетте кең және өте кең өлшемдерде шығарылады. Толық жауап: <a href="/guides/is-brooks-addiction-gts-15-good-for-flat-feet/">Brooks Addiction GTS 15 жалпақ табанға жарай ма?</a></p>
         <h3>Hoka Gaviota 5</h3>
         <p>Hoka-ның H-Frame құрылымы бар амортизациясы жоғары тұрақтылық аяқ киімі. Ол Beast-ке қарағанда жұмсағырақ сезіледі. Ерлер мен әйелдер нұсқаларында бар.</p>
         <h3>Saucony Hurricane 25</h3>
         <p>Ішкі тірегі бар жұмсақ көбікті қалайтын жүгірушілерге арналған амортизацияланған тұрақтылық аяқ киімі. Ерлер мен әйелдер нұсқалары бар.</p>
         <h3>ASICS Gel-Kayano</h3>
-        <p>Көпжылдық құрылымды тұрақтылық аяқ киімі. <a href="/shoe-reviews/asics-gel-kayano-review/">Gel-Kayano шолуын</a> және <a href="/comparisons/asics-gel-kayano-vs-hoka-bondi/">Gel-Kayano пен Hoka Bondi</a> салыстыруын оқыңыз.</p>
+        <p>Көпжылдық құрылымды тұрақтылық аяқ киімі. <a href="/shoe-reviews/asics-gel-kayano-review/">Gel-Kayano шолуын</a>, <a href="/guides/is-asics-gel-kayano-31-good-for-flat-feet/">Gel-Kayano 31 нұсқаулығын</a> (әйелдер моделіне сілтеме, жиі жеңілдікпен сатылады) және <a href="/comparisons/asics-gel-kayano-vs-hoka-bondi/">Gel-Kayano пен Hoka Bondi</a> салыстыруын оқыңыз.</p>
         <h3>Hoka Bondi</h3>
         <p>Қатаң мағынада тұрақтылық аяқ киімі емес, бірақ оның өте кең, биік платформасы тұрақты сезіледі және қатты едендe ұзақ сағат өткізетіндердің сүйікті таңдауы. <a href="/shoe-reviews/hoka-bondi-review/">Hoka Bondi шолуын</a> қараңыз.</p>
         <p>Жеңілірек тұрақтылық нұсқалары үшін <a href="/guides/best-stability-running-shoes-for-flat-feet-2026/">жалпақ табанға арналған үздік тұрақтылық жүгіру аяқ киіміне</a> оралыңыз.</p>`
@@ -657,7 +663,7 @@ ${NOTE4("бұл аяқ киімдер өндірушілердің ақпара�
     ],
     shop: {
       h2: SHOP_H2,
-      ids: [["brooksBeastGts24", "Brooks Beast GTS 24 (ерлер)"], ["brooksArielGts24", "Brooks Ariel GTS 24 (әйелдер)"], ["hokaGaviota5Men", "Hoka Gaviota 5 (ерлер)"], ["hokaGaviota5Women", "Hoka Gaviota 5 (әйелдер)"], ["sauconyHurricane25Men", "Saucony Hurricane 25 (ерлер)"], ["sauconyHurricane25Women", "Saucony Hurricane 25 (әйелдер)"], ["asicsGelKayano", "ASICS Gel-Kayano"], ["hokaBondi", "Hoka Bondi"]],
+      ids: [["brooksBeastGts24", "Brooks Beast GTS 24 (ерлер)"], ["brooksArielGts24", "Brooks Ariel GTS 24 (әйелдер)"], ["hokaGaviota5Men", "Hoka Gaviota 5 (ерлер)"], ["hokaGaviota5Women", "Hoka Gaviota 5 (әйелдер)"], ["sauconyHurricane25Men", "Saucony Hurricane 25 (ерлер)"], ["sauconyHurricane25Women", "Saucony Hurricane 25 (әйелдер)"], ["brooksAddictionGts15", "Brooks Addiction GTS 15 (ерлер)"], ["asicsGelKayano", "ASICS Gel-Kayano"], ["asicsKayano31Women", "ASICS Gel-Kayano 31 (әйелдер)"], ["hokaBondi", "Hoka Bondi"]],
       all: ["/best-shoes-for-overpronation/", "«Гиперпронацияға арналған үздік аяқ киім» бетіндегі барлық таңдауды қараңыз &rarr;"]
     },
     faq: [

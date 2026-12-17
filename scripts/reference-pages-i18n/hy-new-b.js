@@ -560,7 +560,9 @@ ${NOTE4("բացի Adrenaline GTS-ից, այս կոշիկները ես չեմ կ�
         <h3>Saucony Hurricane 25 (տղամարդկանց և կանանց)</h3>
         <p>Saucony-ի մեղմացումով կայունացնող կոշիկը՝ ներքին հենարանով և փափուկ փրփուրով։ Լավ ընտրություն է, եթե կոշտ քայլվածքի փոխարեն հենարան եք ուզում։ <a href="/shoe-reviews/saucony-guide-review/">Saucony Guide</a>-ը նույն ապրանքանիշի ավելի թեթև տարբերակն է։</p>
         <h3>ASICS Gel-Kayano</h3>
-        <p>Այս ցուցակի ամենակառուցվածքային կոշիկը՝ կառուցված չափավորից ծանր գերպրոնացիայի համար։ Կարդացեք <a href="/shoe-reviews/asics-gel-kayano-review/">Gel-Kayano-ի ակնարկը</a>։</p>`
+        <p>Այս ցուցակի ամենակառուցվածքային կոշիկը՝ կառուցված չափավորից ծանր գերպրոնացիայի համար։ Կարդացեք <a href="/shoe-reviews/asics-gel-kayano-review/">Gel-Kayano-ի ակնարկը</a>։ Կանայք, ովքեր խնայել են ուզում, թող նայեն <a href="/guides/is-asics-gel-kayano-31-good-for-flat-feet/">Gel-Kayano 31</a>-ին. այն այլևս Kayano-ի ամենանոր տարբերակը չէ, ուստի հաճախ ավելի էժան է, և ունի ASICS-ի ավելի փափուկ 4D Guidance հենարանը։</p>
+        <h3>Brooks Addiction GTS 15</h3>
+        <p>Brooks-ի առավելագույն հենարանով կոշիկը՝ GuideRails-ով, լայն ու կոշտ հիմքով և լայն ու շատ լայն չափսերով։ Ընտրեք այն Adrenaline-ի փոխարեն, եթե ձեր կամարները լրիվ փլվում են։ Տեսեք <a href="/guides/is-brooks-addiction-gts-15-good-for-flat-feet/">Brooks Addiction GTS 15-ը հարմա՞ր է տափակ ոտքերի համար</a>։</p>`
       },
       {
         id: "choose", h2: "Ինչպես ընտրել դրանց միջև",
@@ -586,7 +588,7 @@ ${NOTE4("բացի Adrenaline GTS-ից, այս կոշիկները ես չեմ կ�
     ],
     shop: {
       h2: PRICES,
-      ids: [["hokaArahi9", "Hoka Arahi 9 (տղամարդկանց)"], ["hokaGaviota5Men", "Hoka Gaviota 5 տղամարդկանց"], ["hokaGaviota5Women", "Hoka Gaviota 5 կանանց"], ["brooksAdrenaline", "Brooks Adrenaline GTS"], ["brooksBeastGts24", "Brooks Beast GTS 24 (տղամարդկանց)"], ["brooksArielGts24", "Brooks Ariel GTS 24 (կանանց)"], ["asicsGt2000Men", "ASICS GT-2000 14 տղամարդկանց"], ["asicsGt2000Women", "ASICS GT-2000 14 կանանց"], ["mizunoInspire22Men", "Mizuno Wave Inspire 22 տղամարդկանց"], ["mizunoInspire22Women", "Mizuno Wave Inspire 22 կանանց"], ["nb860v14", "New Balance 860 v14 (տղամարդկանց)"], ["sauconyHurricane25Men", "Saucony Hurricane 25 տղամարդկանց"], ["sauconyHurricane25Women", "Saucony Hurricane 25 կանանց"], ["asicsGelKayano", "ASICS Gel-Kayano"]],
+      ids: [["hokaArahi9", "Hoka Arahi 9 (տղամարդկանց)"], ["hokaGaviota5Men", "Hoka Gaviota 5 տղամարդկանց"], ["hokaGaviota5Women", "Hoka Gaviota 5 կանանց"], ["brooksAdrenaline", "Brooks Adrenaline GTS"], ["brooksBeastGts24", "Brooks Beast GTS 24 (տղամարդկանց)"], ["brooksArielGts24", "Brooks Ariel GTS 24 (կանանց)"], ["asicsGt2000Men", "ASICS GT-2000 14 տղամարդկանց"], ["asicsGt2000Women", "ASICS GT-2000 14 կանանց"], ["mizunoInspire22Men", "Mizuno Wave Inspire 22 տղամարդկանց"], ["mizunoInspire22Women", "Mizuno Wave Inspire 22 կանանց"], ["nb860v14", "New Balance 860 v14 (տղամարդկանց)"], ["sauconyHurricane25Men", "Saucony Hurricane 25 տղամարդկանց"], ["sauconyHurricane25Women", "Saucony Hurricane 25 կանանց"], ["asicsGelKayano", "ASICS Gel-Kayano"], ["asicsKayano31Women", "ASICS Gel-Kayano 31 (կանանց)"], ["brooksAddictionGts15", "Brooks Addiction GTS 15 (տղամարդկանց)"]],
       all: ["/best-running-shoes-flat-feet/", "Բոլոր ընտրությունները՝ «Տափակ ոտքերի լավագույն վազքի կոշիկները» &rarr;"]
     },
     faq: [
@@ -615,6 +617,7 @@ ${NOTE4("բացի Adrenaline GTS-ից, այս կոշիկները ես չեմ կ�
         id: "verdict", h2: "Արագ եզրակացություն",
         html: `        <ul>
           <li><strong>Ամենաշատ հենարանը.</strong> Brooks Beast GTS 24 (տղամարդկանց) կամ Ariel GTS 24 (կանանց)։</li>
+          <li><strong>Առավելագույն հենարան լայն և շատ լայն չափսերով.</strong> <a href="/guides/is-brooks-addiction-gts-15-good-for-flat-feet/">Brooks Addiction GTS 15</a>։</li>
           <li><strong>Ավելի փափուկ առավելագույն հենարան.</strong> Hoka Gaviota 5 կամ Saucony Hurricane 25։</li>
           <li><strong>Կոշտ, կառուցվածքային զգացողություն.</strong> <a href="/shoe-reviews/asics-gel-kayano-review/">ASICS Gel-Kayano</a>։</li>
           <li><strong>Առավելագույն մեղմացում քայլելու և կանգնելու համար.</strong> <a href="/shoe-reviews/hoka-bondi-review/">Hoka Bondi</a>։</li>
@@ -625,6 +628,7 @@ ${NOTE4("այս կոշիկները նկարագրված են արտադրողն�
         id: "table", h2: "Առավելագույն հենարանով ընտրությունները՝ համեմատված",
         html: `${table(["Կոշիկ", "Ինչպես է հենարան տալիս", "Զգացողություն", "Լավագույնը"], [
           ["Brooks Beast / Ariel GTS 24", "<strong>Լայն հիմք և GuideRails</strong>", "Կոշտ, պաշտպանող", "Ծանր տափակ ոտքեր, ավելի ծանր վազորդներ"],
+          ["<a href=\"/guides/is-brooks-addiction-gts-15-good-for-flat-feet/\">Brooks Addiction GTS 15</a>", "GuideRails, լայն կոշտ հիմք", "Կոշտ, կայուն", "Ուժեղ գերպրոնացիա, քայլք, լայն ոտքեր"],
           ["Hoka Gaviota 5", "H-Frame, լայն հարթակ", "Փափուկ", "Երկար վազքեր՝ հենարանով"],
           ["Saucony Hurricane 25", "Ներքին հենարան, լայն հիմք", "Փափուկ, մեղմացված", "Մեղմացում և հենարան"],
           ["ASICS Gel-Kayano", "Կառուցվածքային ուղղորդում", "Կոշտ", "Չափավորից ծանր գերպրոնացիա"],
@@ -640,12 +644,14 @@ ${NOTE4("այս կոշիկները նկարագրված են արտադրողն�
         id: "picks", h2: "Ընտրությունները",
         html: `        <h3>Brooks Beast GTS 24 և Ariel GTS 24</h3>
         <p>Beast-ը Brooks-ի տղամարդկանց առավելագույն հենարանով մոդելն է, իսկ Ariel-ը՝ կանանց։ Երկուսն էլ օգտագործում են GuideRails և լայն հիմք։ Դրանք նախատեսված են այն վազորդների համար, ում ավելի շատ վերահսկողություն է պետք, քան ստանդարտ <a href="/shoe-reviews/brooks-adrenaline-gts-review/">Adrenaline GTS</a>-ը, որը կրել եմ և որն ավելի մեղմ կոշիկ է։ Ստուգեք հայտարարությունը լայն տարբերակների համար։</p>
+        <h3>Brooks Addiction GTS 15</h3>
+        <p>Brooks-ի մյուս առավելագույն հենարանով կոշիկը և վաղուց սիրված ընտրություն ամբողջ օրը քայլելու և կանգնելու, ինչպես նաև հանգիստ վազքերի համար։ GuideRails-ը և լայն, կոշտ հիմքը սահմանափակում են ներս գլորվելը, և այն սովորաբար լինում է լայն և շատ լայն չափսերով։ Ամբողջական պատասխանը՝ <a href="/guides/is-brooks-addiction-gts-15-good-for-flat-feet/">Brooks Addiction GTS 15-ը հարմա՞ր է տափակ ոտքերի համար</a>։</p>
         <h3>Hoka Gaviota 5</h3>
         <p>Բարձր մեղմացումով կայունացնող կոշիկ՝ Hoka-ի H-Frame-ով։ Այն սովորաբար Beast-ից ավելի փափուկ է զգացվում։ Հասանելի է տղամարդկանց և կանանց տարբերակներով։</p>
         <h3>Saucony Hurricane 25</h3>
         <p>Մեղմացումով կայունացնող կոշիկ՝ նրանց համար, ովքեր ներքին հենարանով փափուկ փրփուր են ուզում։ Հասանելի են տղամարդկանց և կանանց տարբերակները։</p>
         <h3>ASICS Gel-Kayano</h3>
-        <p>Երկար ժամանակ գոյություն ունեցող կառուցվածքային կայունացնող կոշիկ։ Կարդացեք <a href="/shoe-reviews/asics-gel-kayano-review/">Gel-Kayano-ի ակնարկը</a> և <a href="/comparisons/asics-gel-kayano-vs-hoka-bondi/">Gel-Kayano ընդդեմ Hoka Bondi</a> համեմատությունը։</p>
+        <p>Երկար ժամանակ գոյություն ունեցող կառուցվածքային կայունացնող կոշիկ։ Կարդացեք <a href="/shoe-reviews/asics-gel-kayano-review/">Gel-Kayano-ի ակնարկը</a>, մեր <a href="/guides/is-asics-gel-kayano-31-good-for-flat-feet/">Gel-Kayano 31-ի ուղեցույցը</a> (կանացի մոդելի հղում, հաճախ զեղչված) և <a href="/comparisons/asics-gel-kayano-vs-hoka-bondi/">Gel-Kayano ընդդեմ Hoka Bondi</a> համեմատությունը։</p>
         <h3>Hoka Bondi</h3>
         <p>Խիստ իմաստով կայունացնող կոշիկ չէ, բայց նրա շատ լայն, բարձր հարթակը կայուն է զգացվում և սիրելի է կոշտ հատակների վրա երկար ժամեր անցկացնողների համար։ Տեսեք <a href="/shoe-reviews/hoka-bondi-review/">Hoka Bondi-ի ակնարկը</a>։</p>
         <p>Ավելի թեթև կայունացնող տարբերակների համար վերադարձեք <a href="/guides/best-stability-running-shoes-for-flat-feet-2026/">տափակ ոտքերի լավագույն կայունացնող վազքի կոշիկները</a>։</p>`
@@ -662,7 +668,7 @@ ${NOTE4("այս կոշիկները նկարագրված են արտադրողն�
     ],
     shop: {
       h2: PRICES,
-      ids: [["brooksBeastGts24", "Brooks Beast GTS 24 (տղամարդկանց)"], ["brooksArielGts24", "Brooks Ariel GTS 24 (կանանց)"], ["hokaGaviota5Men", "Hoka Gaviota 5 տղամարդկանց"], ["hokaGaviota5Women", "Hoka Gaviota 5 կանանց"], ["sauconyHurricane25Men", "Saucony Hurricane 25 տղամարդկանց"], ["sauconyHurricane25Women", "Saucony Hurricane 25 կանանց"], ["asicsGelKayano", "ASICS Gel-Kayano"], ["hokaBondi", "Hoka Bondi"]],
+      ids: [["brooksBeastGts24", "Brooks Beast GTS 24 (տղամարդկանց)"], ["brooksArielGts24", "Brooks Ariel GTS 24 (կանանց)"], ["hokaGaviota5Men", "Hoka Gaviota 5 տղամարդկանց"], ["hokaGaviota5Women", "Hoka Gaviota 5 կանանց"], ["sauconyHurricane25Men", "Saucony Hurricane 25 տղամարդկանց"], ["sauconyHurricane25Women", "Saucony Hurricane 25 կանանց"], ["brooksAddictionGts15", "Brooks Addiction GTS 15 (տղամարդկանց)"], ["asicsGelKayano", "ASICS Gel-Kayano"], ["asicsKayano31Women", "ASICS Gel-Kayano 31 (կանանց)"], ["hokaBondi", "Hoka Bondi"]],
       all: ["/best-shoes-for-overpronation/", "Բոլոր ընտրությունները՝ «Գերպրոնացիայի լավագույն կոշիկները» &rarr;"]
     },
     faq: [

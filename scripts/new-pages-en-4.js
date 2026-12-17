@@ -140,7 +140,9 @@ ${NOTE("apart from the Adrenaline GTS, I haven't worn these shoes.")}`
         <h3>Saucony Hurricane 25 (men's and women's)</h3>
         <p>Saucony's cushioned stability shoe with medial support and a soft foam. A good fit if you want support without a firm ride. The <a href="/shoe-reviews/saucony-guide-review/">Saucony Guide</a> is the lighter option from the same brand.</p>
         <h3>ASICS Gel-Kayano</h3>
-        <p>The most structured shoe in this list, built for moderate to severe overpronation. Read the <a href="/shoe-reviews/asics-gel-kayano-review/">Gel-Kayano review</a>.</p>`
+        <p>The most structured shoe in this list, built for moderate to severe overpronation. Read the <a href="/shoe-reviews/asics-gel-kayano-review/">Gel-Kayano review</a>. Women looking for value should check the <a href="/guides/is-asics-gel-kayano-31-good-for-flat-feet/">Gel-Kayano 31</a>: no longer the newest Kayano, so often cheaper, with ASICS' softer 4D Guidance support.</p>
+        <h3>Brooks Addiction GTS 15</h3>
+        <p>Brooks' max-support shoe, with GuideRails, a broad firm base and wide and extra-wide sizes. Pick it over the Adrenaline when your arches collapse fully. See <a href="/guides/is-brooks-addiction-gts-15-good-for-flat-feet/">is the Brooks Addiction GTS 15 good for flat feet?</a></p>`
       },
       {
         id: "choose", h2: "How to choose between them",
@@ -166,7 +168,7 @@ ${NOTE("apart from the Adrenaline GTS, I haven't worn these shoes.")}`
     ],
     shop: {
       h2: "Check current prices",
-      ids: [["hokaArahi9", "Hoka Arahi 9 (men's)"], ["hokaGaviota5Men", "Hoka Gaviota 5 Men's"], ["hokaGaviota5Women", "Hoka Gaviota 5 Women's"], ["brooksAdrenaline", "Brooks Adrenaline GTS"], ["brooksBeastGts24", "Brooks Beast GTS 24 (men's)"], ["brooksArielGts24", "Brooks Ariel GTS 24 (women's)"], ["asicsGt2000Men", "ASICS GT-2000 14 Men's"], ["asicsGt2000Women", "ASICS GT-2000 14 Women's"], ["mizunoInspire22Men", "Mizuno Wave Inspire 22 Men's"], ["mizunoInspire22Women", "Mizuno Wave Inspire 22 Women's"], ["nb860v14", "New Balance 860 v14 (men's)"], ["sauconyHurricane25Men", "Saucony Hurricane 25 Men's"], ["sauconyHurricane25Women", "Saucony Hurricane 25 Women's"], ["asicsGelKayano", "ASICS Gel-Kayano"]],
+      ids: [["hokaArahi9", "Hoka Arahi 9 (men's)"], ["hokaGaviota5Men", "Hoka Gaviota 5 Men's"], ["hokaGaviota5Women", "Hoka Gaviota 5 Women's"], ["brooksAdrenaline", "Brooks Adrenaline GTS"], ["brooksBeastGts24", "Brooks Beast GTS 24 (men's)"], ["brooksArielGts24", "Brooks Ariel GTS 24 (women's)"], ["asicsGt2000Men", "ASICS GT-2000 14 Men's"], ["asicsGt2000Women", "ASICS GT-2000 14 Women's"], ["mizunoInspire22Men", "Mizuno Wave Inspire 22 Men's"], ["mizunoInspire22Women", "Mizuno Wave Inspire 22 Women's"], ["nb860v14", "New Balance 860 v14 (men's)"], ["sauconyHurricane25Men", "Saucony Hurricane 25 Men's"], ["sauconyHurricane25Women", "Saucony Hurricane 25 Women's"], ["asicsGelKayano", "ASICS Gel-Kayano"], ["asicsKayano31Women", "ASICS Gel-Kayano 31 (women's)"], ["brooksAddictionGts15", "Brooks Addiction GTS 15 (men's)"]],
       all: ["/best-running-shoes-flat-feet/", "See every pick in Best Running Shoes for Flat Feet &rarr;"]
     },
     faq: [
@@ -185,7 +187,7 @@ ${NOTE("apart from the Adrenaline GTS, I haven't worn these shoes.")}`
     crumbName: "Best Max-Support Shoes for Flat Feet",
     date: DATE,
     title: "Best Max-Support Shoes for Severe Flat Feet",
-    description: "Max-support shoes for severe flat feet and heavier runners: Brooks Beast and Ariel GTS 24, Hoka Gaviota 5, Saucony Hurricane 25, Kayano and Bondi.",
+    description: "Max-support shoes for severe flat feet and heavier runners: Brooks Beast, Ariel and Addiction GTS, Hoka Gaviota 5, Saucony Hurricane 25, Kayano and Bondi.",
     eyebrow: "Flat Feet Academy",
     h1: "Best Max-Support Shoes for Severe Flat Feet and Heavier Runners",
     lede: "If your arches collapse heavily or you're a heavier runner, you want a wide base, a structured heel and a firm inner side. The Brooks Beast GTS 24 (men's) and Ariel GTS 24 (women's) are built for this. The Hoka Gaviota 5, Saucony Hurricane 25 and ASICS Gel-Kayano are good alternatives, and the Hoka Bondi suits walking and standing.",
@@ -194,6 +196,7 @@ ${NOTE("apart from the Adrenaline GTS, I haven't worn these shoes.")}`
         id: "verdict", h2: "Quick verdict",
         html: `        <ul>
           <li><strong>Most support:</strong> Brooks Beast GTS 24 (men's) or Ariel GTS 24 (women's).</li>
+          <li><strong>Max support in wide and extra-wide:</strong> <a href="/guides/is-brooks-addiction-gts-15-good-for-flat-feet/">Brooks Addiction GTS 15</a>.</li>
           <li><strong>Softer max support:</strong> Hoka Gaviota 5 or Saucony Hurricane 25.</li>
           <li><strong>Firm, structured feel:</strong> <a href="/shoe-reviews/asics-gel-kayano-review/">ASICS Gel-Kayano</a>.</li>
           <li><strong>Maximum cushioning for walking and standing:</strong> <a href="/shoe-reviews/hoka-bondi-review/">Hoka Bondi</a>.</li>
@@ -204,6 +207,7 @@ ${NOTE("these shoes are described from the manufacturers' information, and I hav
         id: "table", h2: "Max-support picks compared",
         html: `${table(["Shoe", "How it supports", "Feel", "Best for"], [
           ["Brooks Beast / Ariel GTS 24", "<strong>Wide base plus GuideRails</strong>", "Firm, protective", "Severe flat feet, heavier runners"],
+          ["<a href=\"/guides/is-brooks-addiction-gts-15-good-for-flat-feet/\">Brooks Addiction GTS 15</a>", "GuideRails, broad firm base", "Firm, steady", "Heavy overpronation, walking, wide feet"],
           ["Hoka Gaviota 5", "H-Frame, wide platform", "Plush", "Long runs with support"],
           ["Saucony Hurricane 25", "Medial support, wide base", "Soft, cushioned", "Cushioning plus support"],
           ["ASICS Gel-Kayano", "Structured guidance", "Firm", "Moderate to severe overpronation"],
@@ -219,12 +223,14 @@ ${NOTE("these shoes are described from the manufacturers' information, and I hav
         id: "picks", h2: "The picks",
         html: `        <h3>Brooks Beast GTS 24 and Ariel GTS 24</h3>
         <p>The Beast is Brooks' men's max-support model and the Ariel is the women's. Both use GuideRails and a broad base. They are built for runners who need more control than the standard <a href="/shoe-reviews/brooks-adrenaline-gts-review/">Adrenaline GTS</a>, which I've worn and is a gentler shoe. Check the listing for wide options.</p>
+        <h3>Brooks Addiction GTS 15</h3>
+        <p>Brooks' other max-support shoe, and a long-time favorite for walking and standing all day as well as easy runs. GuideRails and a broad, firm base limit inward roll, and it usually comes in wide and extra-wide. Full answer: <a href="/guides/is-brooks-addiction-gts-15-good-for-flat-feet/">is the Brooks Addiction GTS 15 good for flat feet?</a></p>
         <h3>Hoka Gaviota 5</h3>
         <p>A high-cushion stability shoe with Hoka's H-Frame. It tends to feel softer than the Beast. Available in men's and women's versions.</p>
         <h3>Saucony Hurricane 25</h3>
         <p>A cushioned stability shoe aimed at runners who want plush foam with medial support. Men's and women's versions are available.</p>
         <h3>ASICS Gel-Kayano</h3>
-        <p>A long-standing structured stability shoe. Read the <a href="/shoe-reviews/asics-gel-kayano-review/">Gel-Kayano review</a> and the <a href="/comparisons/asics-gel-kayano-vs-hoka-bondi/">Gel-Kayano vs. Hoka Bondi</a> comparison.</p>
+        <p>A long-standing structured stability shoe. Read the <a href="/shoe-reviews/asics-gel-kayano-review/">Gel-Kayano review</a>, our <a href="/guides/is-asics-gel-kayano-31-good-for-flat-feet/">Gel-Kayano 31 guide</a> (women's link, often discounted) and the <a href="/comparisons/asics-gel-kayano-vs-hoka-bondi/">Gel-Kayano vs. Hoka Bondi</a> comparison.</p>
         <h3>Hoka Bondi</h3>
         <p>Not a stability shoe in the strict sense, but its very wide, tall platform feels stable and is a favorite for people who spend long hours on hard floors. See the <a href="/shoe-reviews/hoka-bondi-review/">Hoka Bondi review</a>.</p>
         <p>For lighter stability options, go back to <a href="/guides/best-stability-running-shoes-for-flat-feet-2026/">best stability running shoes for flat feet</a>.</p>`
@@ -241,7 +247,7 @@ ${NOTE("these shoes are described from the manufacturers' information, and I hav
     ],
     shop: {
       h2: "Check current prices",
-      ids: [["brooksBeastGts24", "Brooks Beast GTS 24 (men's)"], ["brooksArielGts24", "Brooks Ariel GTS 24 (women's)"], ["hokaGaviota5Men", "Hoka Gaviota 5 Men's"], ["hokaGaviota5Women", "Hoka Gaviota 5 Women's"], ["sauconyHurricane25Men", "Saucony Hurricane 25 Men's"], ["sauconyHurricane25Women", "Saucony Hurricane 25 Women's"], ["asicsGelKayano", "ASICS Gel-Kayano"], ["hokaBondi", "Hoka Bondi"]],
+      ids: [["brooksBeastGts24", "Brooks Beast GTS 24 (men's)"], ["brooksArielGts24", "Brooks Ariel GTS 24 (women's)"], ["hokaGaviota5Men", "Hoka Gaviota 5 Men's"], ["hokaGaviota5Women", "Hoka Gaviota 5 Women's"], ["sauconyHurricane25Men", "Saucony Hurricane 25 Men's"], ["sauconyHurricane25Women", "Saucony Hurricane 25 Women's"], ["brooksAddictionGts15", "Brooks Addiction GTS 15 (men's)"], ["asicsGelKayano", "ASICS Gel-Kayano"], ["asicsKayano31Women", "ASICS Gel-Kayano 31 (women's)"], ["hokaBondi", "Hoka Bondi"]],
       all: ["/best-shoes-for-overpronation/", "See every pick in Best Shoes for Overpronation &rarr;"]
     },
     faq: [
