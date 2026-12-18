@@ -94,7 +94,7 @@ The site is fully built and functional, but a few things are placeholders that *
 | Legal pages | [privacy-policy/index.html](privacy-policy/index.html), [affiliate-disclosure/index.html](affiliate-disclosure/index.html), [medical-disclaimer/index.html](medical-disclaimer/index.html) | Content is complete and accurate to how the site actually works, but still worth a quick pass against your local jurisdiction's requirements. |
 | `og-default.png` | `assets/images/` | A branded placeholder is included (1200×630). Swap for your own design if you want something more custom. |
 
-Contact is intentionally simple: the [contact page](contact/index.html) is a direct `mailto:` link to `arshak94nersisyan@gmail.com` — no form, no third-party form-processing service, no extra account to manage. If you'd rather not expose that inbox directly to spam crawlers later, consider a forwarding alias, but nothing needs to change in the code to launch.
+Contact is intentionally simple: the [contact page](contact/index.html) is a direct `mailto:` link to `info@flatfeetshoeguide.com` — no form, no third-party form-processing service, no extra account to manage. If you'd rather not expose that inbox directly to spam crawlers later, consider a forwarding alias, but nothing needs to change in the code to launch.
 
 ## Medical / trust positioning
 
