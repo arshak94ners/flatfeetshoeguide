@@ -15,6 +15,7 @@
  */
 
 module.exports = {
+  contactEmail: "info@flatfeetshoeguide.com",
   // Official social profiles (footer, homepage, Organization schema). Keep URLs clean, no tracking params.
   social: [
     { key: "youtube", name: "YouTube", url: "https://www.youtube.com/@FlatFeetShoeGuide" },

@@ -235,6 +235,7 @@ function render(ctx) {
     langLinks: renderLangLinks(ctx),
     footerColumns: renderFooterColumns(ctx),
     socialLinks: renderSocialLinks(lang),
+    contactEmail: config.contactEmail,
     year: String(new Date().getFullYear())
   };
   return {
