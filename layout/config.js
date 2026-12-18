@@ -232,7 +232,9 @@ module.exports = {
       associates: "As an Amazon Associate, we earn from qualifying purchases.",
       backToTop: "Back to top",
 
-      followUs: "Follow us"
+      followUs: "Follow us",
+
+      opensNewTab: "(opens in a new tab)"
     },
     zh: {
       skipLink: "跳到正文",
@@ -297,7 +299,9 @@ module.exports = {
       associates: "作为亚马逊联盟会员，我们会从符合条件的购买中获得佣金。",
       backToTop: "返回顶部",
 
-      followUs: "关注我们"
+      followUs: "关注我们",
+
+      opensNewTab: "（在新标签页中打开）"
     },
     ru: {
       skipLink: "Перейти к содержимому",
@@ -362,7 +366,9 @@ module.exports = {
       associates: "Как партнёр Amazon, мы зарабатываем на соответствующих покупках.",
       backToTop: "Наверх",
 
-      followUs: "Мы в соцсетях"
+      followUs: "Мы в соцсетях",
+
+      opensNewTab: "(откроется в новой вкладке)"
     },
     uk: {
       skipLink: "Перейти до змісту",
@@ -427,7 +433,9 @@ module.exports = {
       associates: "Як партнер Amazon, ми заробляємо на відповідних покупках.",
       backToTop: "Догори",
 
-      followUs: "Ми в соцмережах"
+      followUs: "Ми в соцмережах",
+
+      opensNewTab: "(відкриється в новій вкладці)"
     },
     hy: {
       skipLink: "Անցնել բովանդակությանը",
@@ -492,7 +500,9 @@ module.exports = {
       associates: "Որպես Amazon Associate՝ մենք վաստակում ենք որակավորվող գնումներից։",
       backToTop: "Վերև",
 
-      followUs: "Հետևեք մեզ"
+      followUs: "Հետևեք մեզ",
+
+      opensNewTab: "(կբացվի նոր ներդիրում)"
     },
     kk: {
       skipLink: "Мазмұнға өту",
@@ -557,7 +567,9 @@ module.exports = {
       associates: "Amazon серіктесі ретінде, біз сәйкес сатып алулардан табыс табамыз.",
       backToTop: "Жоғарыға",
 
-      followUs: "Бізді бақылаңыз"
+      followUs: "Бізді бақылаңыз",
+
+      opensNewTab: "(жаңа қойындыда ашылады)"
     },
     uz: {
       skipLink: "Kontentga o'tish",
@@ -622,7 +634,9 @@ module.exports = {
       associates: "Amazon hamkor dasturi a'zosi sifatida, biz malakali xaridlardan daromad olamiz.",
       backToTop: "Yuqoriga",
 
-      followUs: "Bizni kuzating"
+      followUs: "Bizni kuzating",
+
+      opensNewTab: "(yangi varaqda ochiladi)"
     }
   }
 };
