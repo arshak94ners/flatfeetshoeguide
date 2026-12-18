@@ -15,6 +15,11 @@
  */
 
 module.exports = {
+  // Official social profiles (footer, homepage, Organization schema). Keep URLs clean, no tracking params.
+  social: [
+    { key: "youtube", name: "YouTube", url: "https://www.youtube.com/@FlatFeetShoeGuide" },
+    { key: "pinterest", name: "Pinterest", url: "https://www.pinterest.com/FlatFeetShoeGuide/" }
+  ],
   siteUrl: "https://flatfeetshoeguide.com",
   defaultLang: "en",
   langs: ["en", "hy", "kk", "ru", "uk", "uz", "zh"],
@@ -225,7 +230,9 @@ module.exports = {
       sitemap: "Sitemap",
       rights: "All rights reserved.",
       associates: "As an Amazon Associate, we earn from qualifying purchases.",
-      backToTop: "Back to top"
+      backToTop: "Back to top",
+
+      followUs: "Follow us"
     },
     zh: {
       skipLink: "跳到正文",
@@ -288,7 +295,9 @@ module.exports = {
       sitemap: "网站地图",
       rights: "版权所有。",
       associates: "作为亚马逊联盟会员，我们会从符合条件的购买中获得佣金。",
-      backToTop: "返回顶部"
+      backToTop: "返回顶部",
+
+      followUs: "关注我们"
     },
     ru: {
       skipLink: "Перейти к содержимому",
@@ -351,7 +360,9 @@ module.exports = {
       sitemap: "Карта сайта",
       rights: "Все права защищены.",
       associates: "Как партнёр Amazon, мы зарабатываем на соответствующих покупках.",
-      backToTop: "Наверх"
+      backToTop: "Наверх",
+
+      followUs: "Мы в соцсетях"
     },
     uk: {
       skipLink: "Перейти до змісту",
@@ -414,7 +425,9 @@ module.exports = {
       sitemap: "Карта сайту",
       rights: "Усі права захищено.",
       associates: "Як партнер Amazon, ми заробляємо на відповідних покупках.",
-      backToTop: "Догори"
+      backToTop: "Догори",
+
+      followUs: "Ми в соцмережах"
     },
     hy: {
       skipLink: "Անցնել բովանդակությանը",
@@ -477,7 +490,9 @@ module.exports = {
       sitemap: "Կայքի քարտեզ",
       rights: "Բոլոր իրավունքները պաշտպանված են։",
       associates: "Որպես Amazon Associate՝ մենք վաստակում ենք որակավորվող գնումներից։",
-      backToTop: "Վերև"
+      backToTop: "Վերև",
+
+      followUs: "Հետևեք մեզ"
     },
     kk: {
       skipLink: "Мазмұнға өту",
@@ -540,7 +555,9 @@ module.exports = {
       sitemap: "Сайт картасы",
       rights: "Барлық құқықтар қорғалған.",
       associates: "Amazon серіктесі ретінде, біз сәйкес сатып алулардан табыс табамыз.",
-      backToTop: "Жоғарыға"
+      backToTop: "Жоғарыға",
+
+      followUs: "Бізді бақылаңыз"
     },
     uz: {
       skipLink: "Kontentga o'tish",
@@ -603,7 +620,9 @@ module.exports = {
       sitemap: "Sayt xaritasi",
       rights: "Barcha huquqlar himoyalangan.",
       associates: "Amazon hamkor dasturi a'zosi sifatida, biz malakali xaridlardan daromad olamiz.",
-      backToTop: "Yuqoriga"
+      backToTop: "Yuqoriga",
+
+      followUs: "Bizni kuzating"
     }
   }
 };

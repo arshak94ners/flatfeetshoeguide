@@ -697,6 +697,17 @@ table.compare tbody tr:hover { background: var(--color-bg-alt); }
 .footer-brand .footer-note { font-size: 0.85rem; color: #b7cbc8; }
 .footer-brand .btn { color: #fff; margin-top: var(--space-1); }
 .footer-brand .btn:hover { text-decoration: none; }
+.footer-social { margin-top: var(--space-3); }
+.footer-brand .footer-social-title { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fff; margin: 0 0 0.6rem; }
+.footer-social-list { display: flex; flex-wrap: wrap; gap: 0.6rem; list-style: none; padding: 0; margin: 0; }
+.footer-social-list a { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.45rem 0.85rem; border: 1px solid rgba(255,255,255,0.3); border-radius: 999px; font-size: 0.9rem; }
+.footer-social-list a:hover { background: rgba(255,255,255,0.12); border-color: #fff; text-decoration: none; }
+.social-cards { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+.social-card { display: flex; flex-direction: column; gap: 0.15rem; flex: 1 1 240px; max-width: 320px; padding: var(--space-3); border: 1px solid var(--color-border); border-radius: 12px; color: inherit; text-decoration: none; }
+.social-card:hover { border-color: var(--color-primary); text-decoration: none; }
+.social-card svg { color: var(--color-primary); margin-bottom: 0.4rem; }
+.social-card-name { font-weight: 700; }
+.social-card-handle { color: var(--color-text-muted); font-size: 0.9rem; }
 .footer-grid h2 { font-family: var(--font-body); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fff; margin-bottom: 0.9rem; }
 .footer-grid ul { display: grid; gap: 0.55rem; list-style: none; padding: 0; margin: 0; font-size: 0.93rem; }
 .footer-grid a[aria-current="page"] { color: #fff; font-weight: 700; }
