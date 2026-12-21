@@ -220,6 +220,15 @@ function renderSocialLinks(lang) {
     .join("\n");
 }
 
+// Preload only the font files a language actually paints with, so the swap from
+// the fallback font happens before first paint (no layout shift).
+function renderFontPreloads(lang) {
+  const files = ["source-serif-4-latin-wght-normal", "ibm-plex-sans-latin-400-normal"];
+  if (["ru", "uk", "kk"].includes(lang)) files.push("source-serif-4-cyrillic-wght-normal", "ibm-plex-sans-cyrillic-400-normal");
+  if (lang === "kk") files.push("source-serif-4-cyrillic-ext-wght-normal", "ibm-plex-sans-cyrillic-ext-400-normal");
+  return files.map((f) => `<link rel="preload" href="/assets/fonts/${f}.woff2" as="font" type="font/woff2" crossorigin>`).join("\n");
+}
+
 function render(ctx) {
   const { lang } = ctx;
   const strings = {};
@@ -235,6 +244,7 @@ function render(ctx) {
     langLinks: renderLangLinks(ctx),
     footerColumns: renderFooterColumns(ctx),
     socialLinks: renderSocialLinks(lang),
+    fontPreloads: renderFontPreloads(lang),
     contactEmail: config.contactEmail,
     year: String(new Date().getFullYear())
   };
