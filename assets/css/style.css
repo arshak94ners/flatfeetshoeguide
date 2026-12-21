@@ -592,6 +592,19 @@ table.compare img { border-radius: var(--radius-sm); margin-bottom: 0.5rem; }
 .finder-product .tag { display: inline-block; font-size: 0.7rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.12em; color: var(--color-primary); margin-bottom: 0.75rem; }
 .finder-product img { margin-inline: auto; border-radius: var(--radius-sm); }
 .finder-product h3 { margin-top: var(--space-2); }
+.finder-summary { font-family: var(--font-heading); font-size: 1.15rem; margin-bottom: var(--space-2); }
+.finder-photo { display: block; background: #fff; border-radius: var(--radius-sm); }
+.finder-mono { display: flex; align-items: center; justify-content: center; aspect-ratio: 3 / 2; font-family: var(--font-heading); font-weight: 600; font-size: 1.5rem; color: var(--color-primary-dark); background: var(--color-primary-light); border-radius: var(--radius-sm); padding: 0.5rem; text-align: center; }
+.finder-reasons { list-style: none; padding: 0; margin: 0.5rem 0 0; display: grid; gap: 0.25rem; font-size: 0.9rem; color: var(--color-text-muted); text-align: left; }
+.finder-reasons li { padding-left: 1.2rem; position: relative; }
+.finder-reasons li::before { content: "\2713"; position: absolute; left: 0; color: var(--color-primary); font-weight: 600; }
+.finder-more-title { margin-top: var(--space-4); font-size: 1.1rem; }
+.finder-more { list-style: none; padding: 0; margin: var(--space-2) 0 0; border-top: 1px solid var(--color-border); }
+.finder-more-item { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1rem; padding: 0.7rem 0; border-bottom: 1px solid var(--color-border); }
+.finder-more-name { font-weight: 600; min-width: 0; overflow-wrap: anywhere; }
+.finder-more-meta { font-weight: 400; color: var(--color-text-muted); font-size: 0.875rem; }
+.finder-more-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+.finder-more-info { font-size: 0.875rem; }
 .finder-product-ctas { display: flex; flex-direction: column; gap: 0.5rem; margin-top: var(--space-2); }
 
 .compare-pickers, .db-filters { display: grid; gap: var(--space-2); margin-block: var(--space-3); }
