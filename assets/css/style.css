@@ -598,10 +598,11 @@ table.compare img { border-radius: var(--radius-sm); margin-bottom: 0.5rem; }
 @media (min-width: 640px) { .compare-pickers, .db-filters { grid-template-columns: repeat(3, 1fr); } }
 
 /* Reserve space for JS-rendered regions until they are filled (prevents layout shift). */
-#compare-picker:empty, #db-filters-root:empty { min-height: 270.8px; }
+#compare-picker, #db-filters-root { display: flow-root; } /* contain the pickers' own margins so filling them in cannot shift the page */
+#compare-picker:empty, #db-filters-root:empty { min-height: 318.8px; }
 #compare-table-root:empty { min-height: 56.1px; }
 #db-results:empty { min-height: 1450px; }
-@media (min-width: 640px) { #compare-picker:empty, #db-filters-root:empty { min-height: 79.6px; } #compare-table-root:empty { min-height: 28px; } }
+@media (min-width: 640px) { #compare-picker:empty, #db-filters-root:empty { min-height: 127.6px; } #compare-table-root:empty { min-height: 28px; } }
 @media (min-width: 900px) { #compare-table-root:empty { min-height: 29.7px; } }
 
 /* ---------- Glossary ---------- */
