@@ -233,6 +233,11 @@
     });
   }
 
+  function isIllus(g) {
+    for (var i = 0; i < g.variants.length; i++) if (g.variants[i].img && !g.variants[i].illus) return false;
+    return true;
+  }
+
   function firstWith(g, key) {
     for (var i = 0; i < g.variants.length; i++) if (g.variants[i][key]) return g.variants[i][key];
     return "";
@@ -246,11 +251,13 @@
     }).join("");
   }
 
+  var SUB_NOUN = { running: "running shoe", walk: "walking shoe", hike: "hiking shoe", boot: "boot", stand: "clog", safety: "safety-toe work shoe", office: "dress shoe", lift: "training shoe", cross: "cross-training shoe", court: "court shoe", bball: "basketball shoe", golf: "golf shoe", sandal: "sandal", slipper: "slipper", adult: "sneaker", kids: "kids' sneaker", insole: "insole", aid: "arch support", sock: "sock", recover: "foot recovery tool" };
+
   function renderProductCard(g, roleLabel, a) {
     var p = g.p, img = firstWith(g, "img"), more = firstWith(g, "more");
-    var photo = img
-      ? '<img src="' + escapeHtml(img) + '" alt="' + escapeHtml(g.name) + '" width="200" height="133" loading="lazy">'
-      : '<span class="finder-mono">' + escapeHtml(g.name.split(/[ ,(]/)[0]) + "</span>";
+    var illus = isIllus(g);
+    var photo = '<img src="' + escapeHtml(img) + '" alt="' + (illus ? "Illustration of a " + escapeHtml(SUB_NOUN[p.sub || p.cat] || "shoe") + " (not a photo of this exact model)" : escapeHtml(g.name)) + '" width="200" height="133" loading="lazy">' +
+      (illus ? '<span class="finder-illus-note" aria-hidden="true">Illustration</span>' : "");
     var li = reasons(p, a).map(function (t) { return "<li>" + escapeHtml(t) + "</li>"; }).join("");
     return (
       '<div class="finder-product">' +

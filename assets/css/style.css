@@ -593,8 +593,8 @@ table.compare img { border-radius: var(--radius-sm); margin-bottom: 0.5rem; }
 .finder-product img { margin-inline: auto; border-radius: var(--radius-sm); }
 .finder-product h3 { margin-top: var(--space-2); }
 .finder-summary { font-family: var(--font-heading); font-size: 1.15rem; margin-bottom: var(--space-2); }
-.finder-photo { display: block; background: #fff; border-radius: var(--radius-sm); }
-.finder-mono { display: flex; align-items: center; justify-content: center; aspect-ratio: 3 / 2; font-family: var(--font-heading); font-weight: 600; font-size: 1.5rem; color: var(--color-primary-dark); background: var(--color-primary-light); border-radius: var(--radius-sm); padding: 0.5rem; text-align: center; }
+.finder-photo { position: relative; display: block; background: #fff; border-radius: var(--radius-sm); }
+.finder-illus-note { position: absolute; right: 6px; bottom: 6px; font-size: 0.6875rem; line-height: 1; padding: 3px 6px; border-radius: 2px; background: rgba(27,37,40,.72); color: #fbf8f2; letter-spacing: .04em; text-transform: uppercase; }
 .finder-reasons { list-style: none; padding: 0; margin: 0.5rem 0 0; display: grid; gap: 0.25rem; font-size: 0.9rem; color: var(--color-text-muted); text-align: left; }
 .finder-reasons li { padding-left: 1.2rem; position: relative; }
 .finder-reasons li::before { content: "\2713"; position: absolute; left: 0; color: var(--color-primary); font-weight: 600; }
