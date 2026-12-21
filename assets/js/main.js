@@ -116,3 +116,90 @@
     bar.classList.toggle("is-visible", !e.isIntersecting && e.boundingClientRect.top < 0);
   }).observe(source);
 })();
+
+(function () {
+  "use strict";
+
+  // Long-article helpers (progressive enhancement; the content is all in the
+  // HTML already): a thin reading-progress line under the top edge, and a
+  // floating "On this page" rail on wide screens, cloned from the page's own
+  // table of contents and highlighted as you scroll.
+  var main = document.getElementById("main");
+  var article = main && main.querySelector(".article-body");
+  if (!article) return;
+
+  if (main.scrollHeight < 3000) return;
+
+  var bar = document.createElement("div");
+  bar.className = "read-progress";
+  bar.setAttribute("aria-hidden", "true");
+  document.body.appendChild(bar);
+
+  var toc = main.querySelector(".toc");
+  var rail = null, links = [], targets = [];
+  if (toc) {
+    var srcLinks = toc.querySelectorAll("ol a[href^='#']");
+    if (srcLinks.length > 1) {
+      rail = document.createElement("nav");
+      rail.className = "toc-rail";
+      var title = toc.querySelector("h2");
+      rail.setAttribute("aria-label", title ? title.textContent.trim() : "On this page");
+      var p = document.createElement("p");
+      p.textContent = title ? title.textContent.trim() : "";
+      var ol = document.createElement("ol");
+      Array.prototype.forEach.call(srcLinks, function (a) {
+        var id = decodeURIComponent(a.getAttribute("href").slice(1));
+        var t = document.getElementById(id);
+        if (!t) return;
+        var li = document.createElement("li");
+        var link = document.createElement("a");
+        link.href = a.getAttribute("href");
+        link.textContent = a.textContent;
+        li.appendChild(link);
+        ol.appendChild(li);
+        links.push(link);
+        targets.push(t);
+      });
+      rail.appendChild(p);
+      rail.appendChild(ol);
+      document.body.appendChild(rail);
+    }
+  }
+
+  function placeRail() {
+    if (!rail) return;
+    var wide = main.querySelector(".top-picks, .product-card, .table-wrap, .toc") || article;
+    var col = article.getBoundingClientRect();
+    var right = Math.max(col.right, wide.getBoundingClientRect().right);
+    var left = right + 40;
+    if (left + 216 > window.innerWidth) { rail.classList.remove("is-ready"); return; }
+    rail.style.left = left + "px";
+    rail.classList.add("is-ready");
+  }
+
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var doc = document.documentElement;
+    var max = doc.scrollHeight - doc.clientHeight;
+    bar.style.transform = "scaleX(" + (max > 0 ? Math.min(1, window.scrollY / max) : 0) + ")";
+    if (rail) {
+      var tocBottom = toc.getBoundingClientRect().bottom;
+      rail.classList.toggle("is-visible", tocBottom < 0);
+      var cur = -1, line = 140;
+      for (var i = 0; i < targets.length; i++) {
+        if (targets[i].getBoundingClientRect().top <= line) cur = i;
+      }
+      links.forEach(function (l, i) {
+        l.classList.toggle("is-current", i === cur);
+        if (i === cur) l.setAttribute("aria-current", "location"); else l.removeAttribute("aria-current");
+      });
+    }
+  }
+  function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", function () { placeRail(); onScroll(); });
+  window.addEventListener("load", function () { placeRail(); update(); });
+  placeRail();
+  update();
+})();
