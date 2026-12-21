@@ -29,7 +29,7 @@ for (const f of files) {
   for (const href of hrefs) {
     const [cleanPath, anchor] = href.split('#');
     if (!cleanPath) continue;
-    if (/\.(css|js|xml|txt|svg|png|webp|webmanifest)$/.test(cleanPath)) continue;
+    if (/\.(css|js|xml|txt|svg|png|webp|webmanifest|woff2)$/.test(cleanPath)) continue;
     if (!existingPaths.has(cleanPath)) {
       console.log(`BROKEN in ${path.relative(ROOT, f)}: ${href}`);
       brokenCount++;

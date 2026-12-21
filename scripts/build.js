@@ -220,12 +220,14 @@ function renderSocialLinks(lang) {
     .join("\n");
 }
 
-// Preload only the font files a language actually paints with, so the swap from
-// the fallback font happens before first paint (no layout shift).
+// Cyrillic-script languages preload their body font so the fallback-to-web-font swap
+// finishes before first paint (otherwise the Cyrillic and Cyrillic-ext files can arrive
+// at different times and re-wrap paragraphs). Latin pages deliberately preload nothing:
+// preloads compete with the render-blocking CSS and cost first paint.
 function renderFontPreloads(lang) {
-  const files = ["source-serif-4-latin-wght-normal", "ibm-plex-sans-latin-400-normal"];
-  if (["ru", "uk", "kk"].includes(lang)) files.push("source-serif-4-cyrillic-wght-normal", "ibm-plex-sans-cyrillic-400-normal");
-  if (lang === "kk") files.push("source-serif-4-cyrillic-ext-wght-normal", "ibm-plex-sans-cyrillic-ext-400-normal");
+  const files = [];
+  if (["ru", "uk", "kk"].includes(lang)) files.push("ibm-plex-sans-cyrillic-400-normal");
+  if (lang === "kk") files.push("ibm-plex-sans-cyrillic-ext-400-normal");
   return files.map((f) => `<link rel="preload" href="/assets/fonts/${f}.woff2" as="font" type="font/woff2" crossorigin>`).join("\n");
 }
 

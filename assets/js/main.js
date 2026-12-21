@@ -127,6 +127,11 @@
   var main = document.getElementById("main");
   var article = main && main.querySelector(".article-body");
   if (!article) return;
+  // Wait until the page is idle so this never competes with first render.
+  function start() { (window.requestIdleCallback || function (f) { setTimeout(f, 200); })(init); }
+  if (document.readyState === "complete") start(); else window.addEventListener("load", start);
+
+  function init() {
 
   if (main.scrollHeight < 3000) return;
 
@@ -203,4 +208,5 @@
   window.addEventListener("load", function () { placeRail(); update(); });
   placeRail();
   update();
+  }
 })();
