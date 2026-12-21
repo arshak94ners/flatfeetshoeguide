@@ -80,3 +80,12 @@ Authors keep the current workflow (data file → generator, or copy a page folde
 8. [ ] Enhancements (progress, TOC rail, table hint)
 9. [ ] Verify all 728 pages × 4 widths, SEO/affiliate diff, Lighthouse, fix loop
 10. [ ] DESIGN.md, handoff report
+
+## Outcome and deviations (final)
+
+- All checklist items done; all 728 pages verified in a browser at 1440/1024/768/390 (no horizontal scroll, no console errors, no failed requests, no missing images).
+- SEO/affiliate snapshot diff against the baseline: **zero differences** for title, description, canonical, robots, OG/Twitter, hreflang, H1, heading order, JSON-LD, all 4,262 affiliate hrefs/rel/target, internal links, breadcrumbs, image alts, iframes and all main-content text. `_redirects`, `_headers`, `robots.txt`, `sitemap.xml`, `llms.txt` untouched.
+- Deviation: serif is one **static 600 weight** (not variable) and Latin fonts are **not preloaded** — both measured to give better first paint. Only Cyrillic pages preload their body font.
+- Deviation: Georgian (ka) keeps the hamburger menu up to 1700 px (its labels are ~35% longer; the baseline overflowed at 1440).
+- Page bodies were intentionally not rewritten; the redesign is stylesheet + `layout/` templates + `main.js`.
+- Known: `/compare/` and `/shoe-database/` and `/shoe-finder/` render with JS (as before); layout shift on `/compare/` is higher than baseline in one width (0.19 vs 0.09), database/finder improved.
