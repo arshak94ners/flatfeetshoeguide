@@ -168,11 +168,12 @@
 
   function placeRail() {
     if (!rail) return;
-    var wide = main.querySelector(".top-picks, .product-card, .table-wrap, .toc") || article;
-    var col = article.getBoundingClientRect();
-    var right = Math.max(col.right, wide.getBoundingClientRect().right);
-    var left = right + 40;
-    if (left + 216 > window.innerWidth) { rail.classList.remove("is-ready"); return; }
+    var right = article.getBoundingClientRect().right;
+    Array.prototype.forEach.call(main.querySelectorAll(".top-picks, .product-card, .table-wrap, .score-card, .shop-box, .calculator, .grid, .product-hero"), function (el) {
+      right = Math.max(right, el.getBoundingClientRect().right);
+    });
+    var left = right + 32;
+    if (left + 200 + 16 > window.innerWidth) { rail.classList.remove("is-ready"); return; }
     rail.style.left = left + "px";
     rail.classList.add("is-ready");
   }
