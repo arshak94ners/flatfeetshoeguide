@@ -27,6 +27,7 @@
 const fs = require("fs");
 const path = require("path");
 const crypto = require("crypto");
+const { fixPickLabels } = require("./pick-labels");
 
 const ROOT = path.resolve(__dirname, "..");
 const LAYOUT = path.join(ROOT, "layout");
@@ -443,6 +444,8 @@ function build() {
       html = html.replace(regionRe(name), () => block);
     }
     html = applyHreflang(html, ctx);
+    // Product cards whose label only repeats the product name get a "what it's for" label.
+    html = fixPickLabels(html, ctx.lang);
     // Cache-bust every local stylesheet/script reference outside the regions too.
     html = html.replace(
       /(href|src)="(\/assets\/[^"?]+\.(?:css|js))(?:\?v=[^"]*)?"/g,
