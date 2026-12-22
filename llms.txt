@@ -40,9 +40,9 @@
 
 - [Foot Length to Shoe Size Chart (cm to EU, US, UK)](https://flatfeetshoeguide.com/foot-length-to-shoe-size/): Find your shoe size from your foot length in centimeters: a 0.5 cm chart from 22.5 to 32.5 cm with EU, US men's, US women's and UK sizes, plus a converter.
 - [Kids' Shoe Size Chart by Foot Length (US, UK, EU, cm)](https://flatfeetshoeguide.com/kids-shoe-size-chart/): Kids' shoe size chart by foot length in inches and cm, with US, UK and EU sizes for toddlers, little kids and big kids, plus how much growing room to leave.
-- [Shoe Size Conversion Chart: EU to US, UK & CM (2026)](https://flatfeetshoeguide.com/shoe-size-conversion-chart/): Free EU to US/UK/CM shoe size conversion chart and calculator, plus width sizing (B/D/2E/4E), kids' sizes, and brand-specific sizing notes.
+- [Shoe Size Conversion Chart: EU to US & UK, Men's and Women's](https://flatfeetshoeguide.com/shoe-size-conversion-chart/): EU to US and UK shoe sizes in one chart, men's and women's, with foot length in cm. EU 42 = US men's 8.5–9 = UK 7.5–8. Plus US to EU and a live converter.
 - [Shoe Width Chart: B, D, 2E, 4E in Inches & mm (+ Calculator)](https://flatfeetshoeguide.com/shoe-width-chart/): Shoe width chart for men's and women's sizes in inches and mm, what B, D, 2E and 4E mean, and a calculator that finds your width letter from two measurements.
-- [Women's to Men's Shoe Size Conversion Chart (US, UK, EU)](https://flatfeetshoeguide.com/womens-to-mens-shoe-size-conversion/): Convert women's shoe sizes to men's and back: subtract 1.5 in US sizing. Full chart with UK and EU, and how width changes when you switch.
+- [Women's to Men's Shoe Size Conversion: Subtract 1.5 (Chart)](https://flatfeetshoeguide.com/womens-to-mens-shoe-size-conversion/): Women's to men's shoe size: subtract 1.5. Women's 7.5 = men's 6, women's 9 = men's 7.5, women's 10.5 = men's 9. Full US, UK and EU chart, plus width tips.
 
 ## Interactive tools
 

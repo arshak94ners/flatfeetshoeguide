@@ -517,6 +517,13 @@ table.compare tbody th, table.compare tbody td:first-child { font-weight: 600; }
 table.compare tbody tr:last-child th, table.compare tbody tr:last-child td { border-bottom: none; }
 table.compare tbody tr:hover > * { background: color-mix(in srgb, var(--color-primary) 6%, var(--surface)); }
 table.compare img { border-radius: var(--radius-sm); margin-bottom: 0.5rem; }
+/* Size charts are short numbers: on phones fit all columns on screen instead of scrolling sideways. */
+@media (max-width: 719px) {
+  table.compare.size-chart { min-width: 0; font-size: 0.9rem; font-variant-numeric: tabular-nums; }
+  table.compare.size-chart th, table.compare.size-chart td { padding: 0.55rem 0.4rem; }
+  table.compare.size-chart thead th { font-size: 0.64rem; letter-spacing: 0.04em; white-space: normal; vertical-align: bottom; }
+  table.compare.size-chart td:first-child { position: static; box-shadow: none; white-space: nowrap; }
+}
 @media (max-width: 719px) { table.compare tbody td:first-child, table.compare tbody th:first-child { position: sticky; left: 0; background: var(--surface); box-shadow: 1px 0 0 var(--color-border); z-index: 1; } table.compare thead th:first-child { position: sticky; left: 0; z-index: 2; } }
 .compare-links { font-size: 0.9rem; }
 

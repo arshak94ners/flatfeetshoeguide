@@ -88,6 +88,16 @@ function fixMissingTranslationLinks(html) {
   });
 }
 
+/**
+ * Sizing pages hold short numeric tables; class "size-chart" lets them fit a
+ * phone screen instead of scrolling sideways (see style.css).
+ */
+const SIZE_PAGE_RE = /^(?:[a-z-]+\/)?(?:shoe-size-conversion-chart|womens-to-mens-shoe-size-conversion|kids-shoe-size-chart|foot-length-to-shoe-size|guides\/eu-\d+-shoe-size-in-cm)\/index\.html$/;
+function markSizeTables(html, rel) {
+  if (!SIZE_PAGE_RE.test(rel.replace(/\\/g, "/"))) return html;
+  return html.replace(/<table class="compare">/g, '<table class="compare size-chart">');
+}
+
 /** Translated page if it exists, else the English one, else null (skip link). */
 function resolveHref(lang, relPath) {
   if (lang !== config.defaultLang && pageExists(lang, relPath)) return urlFor(lang, relPath);
@@ -465,6 +475,7 @@ function build() {
     html = fixMissingTranslationLinks(html);
     // Year in titles, headings and link text follows config.titleYear.
     html = applyTitleYear(html, config.titleYear);
+    html = markSizeTables(html, ctx.rel);
     // Cache-bust every local stylesheet/script reference outside the regions too.
     html = html.replace(
       /(href|src)="(\/assets\/[^"?]+\.(?:css|js))(?:\?v=[^"]*)?"/g,
