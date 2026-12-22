@@ -20,7 +20,7 @@ const PAGES = [
     crumbs: [{ name: "Guides", path: "guides/" }],
     crumbName: "EU 45 shoe size in cm",
     date: DATE,
-    title: "EU 45 Shoe Size in CM, US and UK (Men's and Women's)",
+    title: "EU 45 in US & UK Size: Men's 11–11.5, Women's 12.5–13, UK 10–10.5",
     description: "What is EU 45 in cm, US and UK? Foot length 29 cm, US men's 11–11.5, women's 12.5–13, UK 10–10.5. Plus how to check the fit, and what to do for flat or wide feet.",
     eyebrow: "Size guide",
     h1: "EU 45 Shoe Size in CM, US and UK: What It Means and How to Check Your Fit",

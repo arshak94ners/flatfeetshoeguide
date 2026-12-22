@@ -83,7 +83,10 @@ function page(n, lang) {
   // in neighbors, EU 45 links to its long page (same URL pattern) — pattern already matches.
   const others = SIZES.filter((s) => s !== n).map((s) => `<a href="/guides/eu-${s}-shoe-size-in-cm/">EU ${s}</a>`).join(" · ");
 
-  const title = en ? `EU ${n} Shoe Size in CM, US and UK (Men's and Women's)` : `${n} EU размер обуви в см: US, UK и длина стопы`;
+  // Titles carry the answer: searchers see the conversion in the result itself.
+  const title = en
+    ? (womenNone ? `EU ${n} in US & UK Size: Men's ${um}, UK ${uk} (${nums.len} cm)` : `EU ${n} in US & UK Size: Men's ${um}, Women's ${uw}, UK ${uk}`)
+    : `${n} EU размер: ${nums.len} см, US муж. ${nums.um}${womenNone ? "" : `, жен. ${nums.uw}`}, UK ${nums.uk}`;
   const description = en
     ? `EU ${n} shoe size in cm, US and UK: foot length ${nums.len} cm (${nums.inch} in), US men's ${um}, US women's ${womenNone ? "not usually made" : uw}, UK ${uk}. Fit tips for flat or wide feet.`
     : `${n} EU размер в см: длина стопы ${nums.len} см, US мужской ${nums.um}, US женский ${womenNone ? "обычно не выпускают" : nums.uw}, UK ${nums.uk}. Советы по посадке при плоскостопии.`;
@@ -228,7 +231,7 @@ ${P("Розміри — це конверсії та наближені знач
   return {
     lang: "uk", path: `uk/guides/eu-${n}-shoe-size-in-cm`, crumbs: [{ name: "Посібники", path: "uk/guides/" }],
     crumbName: `EU ${n} у см`, date: DATE,
-    title: `${n} EU розмір взуття в см: US, UK та довжина стопи`,
+    title: `${n} EU розмір: ${lenS} см, US чол. ${d(um)}${womenNone ? "" : `, жін. ${d(uw)}`}, UK ${d(uk)}`,
     description: `${n} EU розмір у см: довжина стопи ${lenS} см, US чоловічий ${d(um)}, US жіночий ${womenNone ? "зазвичай не випускають" : d(uw)}, UK ${d(uk)}. Поради щодо посадки за плоскостопості.`,
     eyebrow: "Розміри", h1: `${n} EU розмір взуття в см, US і UK`,
     lede: `Європейський розмір ${n} підходить стопі завдовжки близько ${lenS} см (${inch} дюйма). В американській системі це чоловічий ${d(um)}${womenNone ? "" : ` або жіночий ${d(uw)}`}, у британській — ${d(uk)}. Взуття всередині довше за стопу, приблизно ${last} см, щоб пальцям вистачало місця. За плоскостопості або широкої стопи ширина та місце для устілки важливі не менше за довжину.`,
