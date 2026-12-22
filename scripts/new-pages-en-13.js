@@ -148,6 +148,9 @@ const T = {
   }
 };
 
+Object.assign(T, require("./uk-size-i18n"));
+const LANGS = ["en", "ru", "uk", "hy", "kk", "uz", "hi", "ka", "pt-br", "tr", "zh"];
+
 function page(u, lang) {
   const t = T[lang], r = row(u);
   const cells = (x, bold) => {
@@ -162,7 +165,7 @@ function page(u, lang) {
   return {
     lang,
     path: `${pre}guides/uk-${slug(u)}-shoe-size-in-us-and-eu`,
-    crumbs: [{ name: t.guides, path: `${pre}guides/` }],
+    crumbs: t.guides ? [{ name: t.guides, path: `${pre}guides/` }] : [],
     crumbName: t.crumb(r),
     date: DATE,
     title: t.title(r),
@@ -182,5 +185,5 @@ function page(u, lang) {
   };
 }
 
-const PAGES = ["en", "ru", "uk"].flatMap((lang) => SIZES.map((u) => page(u, lang)));
-module.exports = { PAGES, SIZES, href };
+const PAGES = LANGS.flatMap((lang) => SIZES.map((u) => page(u, lang)));
+module.exports = { PAGES, SIZES, LANGS, href };
