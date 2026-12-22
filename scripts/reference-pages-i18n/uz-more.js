@@ -89,7 +89,7 @@ const PAGES = [
     ],
     shop: {
       h2: "Ko'p talablarga javob beradigan poyabzallar",
-      ids: [["brooksAdrenaline", "Yugurish va kundalik"], ["newBalance928", "Yurish, eng keng o'lcham"], ["newBalance990", "Stabil kundalik krossovka"]],
+      ids: [["brooksAdrenaline", "Yugurish va kundalik"], ["newBalance928", "Yurish, eng keng o'lcham"], ["newBalance990", "Stabil kundalik krossovka"], ["nb990Marblehead", "New Balance 990, Reflection/Marblehead rangi"]],
       all: ["/best-shoes-for-flat-feet/", "Yassi tovon uchun eng yaxshi poyabzallardagi barcha tanlovlar &rarr;"]
     },
     faq: [

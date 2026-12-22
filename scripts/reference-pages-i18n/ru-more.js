@@ -90,7 +90,7 @@ const PAGES = [
     ],
     shop: {
       h2: "Обувь, которая отвечает большинству пунктов",
-      ids: [["brooksAdrenaline", "Бег и каждый день"], ["newBalance928", "Ходьба, самая широкая посадка"], ["newBalance990", "Устойчивые кроссовки на каждый день"]],
+      ids: [["brooksAdrenaline", "Бег и каждый день"], ["newBalance928", "Ходьба, самая широкая посадка"], ["newBalance990", "Устойчивые кроссовки на каждый день"], ["nb990Marblehead", "New Balance 990, расцветка Reflection/Marblehead"]],
       all: ["/best-shoes-for-flat-feet/", "Все модели из подборки «Лучшая обувь при плоскостопии» &rarr;"]
     },
     faq: [

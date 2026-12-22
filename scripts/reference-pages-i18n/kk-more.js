@@ -89,7 +89,7 @@ const PAGES = [
     ],
     shop: {
       h2: "Тізімнің көп тармағына сай келетін аяқ киім",
-      ids: [["brooksAdrenaline", "Жүгіру және күнделікті"], ["newBalance928", "Жаяу жүру, ең кең отырыс"], ["newBalance990", "Тұрақты күнделікті кроссовка"]],
+      ids: [["brooksAdrenaline", "Жүгіру және күнделікті"], ["newBalance928", "Жаяу жүру, ең кең отырыс"], ["newBalance990", "Тұрақты күнделікті кроссовка"], ["nb990Marblehead", "New Balance 990, Reflection/Marblehead түсі"]],
       all: ["/best-shoes-for-flat-feet/", "«Жалпақ табанға арналған үздік аяқ киім» бетіндегі барлық таңдауды қараңыз &rarr;"]
     },
     faq: [

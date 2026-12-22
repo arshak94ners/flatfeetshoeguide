@@ -88,7 +88,7 @@ const PAGES = [
     ],
     shop: {
       h2: "Կոշիկներ, որոնք համապատասխանում են կետերի մեծ մասին",
-      ids: [["brooksAdrenaline", "Վազք և ամենօրյա կրում"], ["newBalance928", "Քայլք, ամենալայն չափսեր"], ["newBalance990", "Կայուն ամենօրյա սպորտային կոշիկ"]],
+      ids: [["brooksAdrenaline", "Վազք և ամենօրյա կրում"], ["newBalance928", "Քայլք, ամենալայն չափսեր"], ["newBalance990", "Կայուն ամենօրյա սպորտային կոշիկ"], ["nb990Marblehead", "New Balance 990, Reflection/Marblehead գույն"]],
       all: ["/best-shoes-for-flat-feet/", "Բոլոր ընտրությունները՝ «Լավագույն կոշիկները տափակ ոտքերի համար» &rarr;"]
     },
     faq: [

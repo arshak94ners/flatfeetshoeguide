@@ -87,7 +87,7 @@ const PAGES = [
     ],
     shop: {
       h2: "Взуття, яке відповідає більшості пунктів",
-      ids: [["brooksAdrenaline", "Біг і щоденне носіння"], ["newBalance928", "Ходьба, найширша посадка"], ["newBalance990", "Стабільні кросівки на кожен день"]],
+      ids: [["brooksAdrenaline", "Біг і щоденне носіння"], ["newBalance928", "Ходьба, найширша посадка"], ["newBalance990", "Стабільні кросівки на кожен день"], ["nb990Marblehead", "New Balance 990, колір Reflection/Marblehead"]],
       all: ["/best-shoes-for-flat-feet/", "Усі моделі в добірці «Найкраще взуття при плоскостопості» &rarr;"]
     },
     faq: [
