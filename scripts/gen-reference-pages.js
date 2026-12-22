@@ -35,7 +35,7 @@ const UI = {
     cta: "Check Price", newTab: " (opens in a new tab)",
     note: `Affiliate links: if you buy through them, I may earn a commission at no extra cost to you. See the <a href="/affiliate-disclosure/">affiliate disclosure</a>.`,
     author: "Written by Arshak Nersisyan",
-    bio: `I'm 32, based in Yerevan, Armenia, and I have grade 2 flat feet myself. Guides like this one combine that first-hand perspective with published medical and sizing sources, not clinical training. Read more <a href="/about/">about my approach</a>, or see my <a href="/medical-disclaimer/">medical disclaimer</a>.`
+    bio: `I'm the author and editor of Flat Feet Shoe Guide, and I have grade 2 flat feet myself. Guides like this one combine that first-hand perspective with published medical and sizing sources, not clinical training. Read more <a href="/about/">about my approach</a>, or see my <a href="/medical-disclaimer/">medical disclaimer</a>.`
   },
   ru: {
     updated: "Обновлено",
@@ -43,7 +43,7 @@ const UI = {
     cta: "Узнать цену", newTab: " (открывается в новой вкладке)",
     note: `Партнёрские ссылки: если вы покупаете по ним, я могу получить комиссию без дополнительных затрат для вас. Подробнее — в <a href="/ru/affiliate-disclosure/">раскрытии партнёрских связей</a>.`,
     author: "Автор: Arshak Nersisyan",
-    bio: `Мне 32, я живу в Ереване, Армения, и у меня самого плоскостопие 2-й степени. Этот гид сочетает мой личный опыт с опубликованными медицинскими источниками и данными о размерах, а не с клинической подготовкой. Узнайте больше <a href="/ru/about/">о моём подходе</a> или посмотрите мой <a href="/ru/medical-disclaimer/">медицинский дисклеймер</a>.`
+    bio: `Я автор и редактор Flat Feet Shoe Guide, и у меня самого плоскостопие 2-й степени. Этот гид сочетает мой личный опыт с опубликованными медицинскими источниками и данными о размерах, а не с клинической подготовкой. Узнайте больше <a href="/ru/about/">о моём подходе</a> или посмотрите мой <a href="/ru/medical-disclaimer/">медицинский дисклеймер</a>.`
   },
   // cta/newTab/note match scripts/add-shop-blocks.js; author boxes match the
   // existing translated pages.
@@ -53,7 +53,7 @@ const UI = {
     cta: "Дізнатися ціну", newTab: " (відкриється в новій вкладці)",
     note: `Партнерські посилання: якщо ви купуєте за ними, я можу отримати комісію без додаткових витрат для вас. Докладніше — у <a href="/uk/affiliate-disclosure/">розкритті партнерських зв'язків</a>.`,
     author: "Автор: Arshak Nersisyan",
-    bio: `Мені 32 роки, я живу в Єревані, Вірменія, і сам маю плоскостопість 2 ступеня. Цей гід поєднує мій власний досвід з опублікованими медичними джерелами та даними про розміри, а не з клінічною освітою. Читайте більше <a href="/uk/about/">про мій підхід</a> або ознайомтеся з <a href="/uk/medical-disclaimer/">медичним застереженням</a>.`
+    bio: `Я автор і редактор Flat Feet Shoe Guide, і сам маю плоскостопість 2 ступеня. Цей гід поєднує мій власний досвід з опублікованими медичними джерелами та даними про розміри, а не з клінічною освітою. Читайте більше <a href="/uk/about/">про мій підхід</a> або ознайомтеся з <a href="/uk/medical-disclaimer/">медичним застереженням</a>.`
   },
   hy: {
     updated: "Թարմացվել է",
@@ -61,7 +61,7 @@ const UI = {
     cta: "Տեսնել գինը", newTab: " (բացվում է նոր ներդիրում)",
     note: `Աֆիլիեյթ հղումներ. եթե գնում եք դրանցով, ես կարող եմ կոմիսիոն ստանալ՝ առանց ձեզ համար լրացուցիչ ծախսի։ Տեսեք <a href="/hy/affiliate-disclosure/">աֆիլիեյթ բացահայտումը</a>։`,
     author: "Հեղինակ՝ Arshak Nersisyan",
-    bio: `Ես 32 տարեկան եմ, ապրում եմ Երևանում, Հայաստան, և ինքս ունեմ 2-րդ աստիճանի տափակ ոտքեր։ Այս ուղեցույցը համադրում է իմ անձնական փորձը հրապարակված բժշկական աղբյուրների և չափսերի տվյալների հետ, ոչ թե կլինիկական պատրաստվածություն։ Կարդացեք ավելին <a href="/hy/about/">իմ մոտեցման մասին</a>, կամ տեսեք իմ <a href="/hy/medical-disclaimer/">բժշկական հրաժարումը</a>։`
+    bio: `Ես Flat Feet Shoe Guide-ի հեղինակն ու խմբագիրն եմ, և ինքս ունեմ 2-րդ աստիճանի տափակ ոտքեր։ Այս ուղեցույցը համադրում է իմ անձնական փորձը հրապարակված բժշկական աղբյուրների և չափսերի տվյալների հետ, ոչ թե կլինիկական պատրաստվածություն։ Կարդացեք ավելին <a href="/hy/about/">իմ մոտեցման մասին</a>, կամ տեսեք իմ <a href="/hy/medical-disclaimer/">բժշկական հրաժարումը</a>։`
   },
   kk: {
     updated: "Жаңартылған",
@@ -69,7 +69,7 @@ const UI = {
     cta: "Бағасын көру", newTab: " (жаңа бетте ашылады)",
     note: `Серіктестік сілтемелер: олар арқылы сатып алсаңыз, мен сізге қосымша шығынсыз комиссия алуым мүмкін. <a href="/kk/affiliate-disclosure/">Серіктестік ашықтығын</a> қараңыз.`,
     author: "Автор: Arshak Nersisyan",
-    bio: `Мен 32 жастамын, Ереван, Армения қаласында тұрамын, және өзімде 2-дәрежелі жалпақ табан бар. Бұл нұсқаулық менің жеке тәжірибемді жарияланған медициналық дереккөздермен және өлшем деректерімен біріктіреді, клиникалық дайындыққа емес. <a href="/kk/about/">Тәсілім туралы</a> толығырақ оқыңыз, немесе <a href="/kk/medical-disclaimer/">медициналық ескертуімді</a> қараңыз.`
+    bio: `Мен Flat Feet Shoe Guide сайтының авторы әрі редакторымын, және өзімде 2-дәрежелі жалпақ табан бар. Бұл нұсқаулық менің жеке тәжірибемді жарияланған медициналық дереккөздермен және өлшем деректерімен біріктіреді, клиникалық дайындыққа емес. <a href="/kk/about/">Тәсілім туралы</a> толығырақ оқыңыз, немесе <a href="/kk/medical-disclaimer/">медициналық ескертуімді</a> қараңыз.`
   },
   uz: {
     updated: "Yangilangan",
@@ -77,7 +77,7 @@ const UI = {
     cta: "Narxni ko'rish", newTab: " (yangi oynada ochiladi)",
     note: `Hamkorlik havolalari: ular orqali xarid qilsangiz, sizga qo'shimcha xarajatsiz komissiya olishim mumkin. <a href="/uz/affiliate-disclosure/">Hamkorlik oshkoraligini</a> ko'ring.`,
     author: "Muallif — Arshak Nersisyan",
-    bio: `Men 32 yoshdaman, Armaniston, Yerevan shahrida yashayman va o'zimda 2-darajali yassi tovon bor. Ushbu qo'llanma shaxsiy tajribamni nashr etilgan tibbiy manbalar va o'lcham ma'lumotlari bilan birlashtiradi, klinik ta'limga emas. <a href="/uz/about/">Yondashuvim haqida</a> batafsil o'qing yoki <a href="/uz/medical-disclaimer/">tibbiy ogohlantirishimni</a> ko'ring.`
+    bio: `Men Flat Feet Shoe Guide saytining muallifi va muharririman, o'zimda 2-darajali yassi tovon bor. Ushbu qo'llanma shaxsiy tajribamni nashr etilgan tibbiy manbalar va o'lcham ma'lumotlari bilan birlashtiradi, klinik ta'limga emas. <a href="/uz/about/">Yondashuvim haqida</a> batafsil o'qing yoki <a href="/uz/medical-disclaimer/">tibbiy ogohlantirishimni</a> ko'ring.`
   }
 };
 

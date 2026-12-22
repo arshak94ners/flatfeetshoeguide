@@ -114,7 +114,7 @@ const AUTHOR_BOX = `<section class="section section-alt" style="padding-block:2.
         </div>
         <div>
           <h3>Written by Arshak Nersisyan</h3>
-          <p>I'm 32, based in Yerevan, Armenia, and I have grade 2 flat feet myself. Roundups like this one combine that first-hand perspective with manufacturer specifications and verified buyer feedback, not clinical training. Read more <a href="/about/">about my approach</a>, or see my <a href="/medical-disclaimer/">medical disclaimer</a>.</p>
+          <p>I'm the author and editor of Flat Feet Shoe Guide, and I have grade 2 flat feet myself. Roundups like this one combine that first-hand perspective with manufacturer specifications and verified buyer feedback, not clinical training. Read more <a href="/about/">about my approach</a>, or see my <a href="/medical-disclaimer/">medical disclaimer</a>.</p>
         </div>
       </div>
     </div>

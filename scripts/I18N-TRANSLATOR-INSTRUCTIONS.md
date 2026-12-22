@@ -15,7 +15,7 @@ Manifest of all pages + precomputed hreflang blocks: `scripts\i18n-manifest.json
 
 - The site name **"Flat Feet Shoe Guide"** — keep in English/Latin script everywhere, including in the `<title>`, headings, JSON-LD, footer, nav brand.
 - All **product/brand names**: Brooks Adrenaline GTS, ASICS Gel-Kayano, Saucony Guide, New Balance 928, New Balance 990 (Series), Hoka Bondi, Skechers (Work Relaxed Fit), Timberland PRO (Composite Toe), Nike Metcon, ASICS Gel-Quantum, Birkenstock Arizona, OOFOS OOahh, Superfeet GREEN, Powerstep Pinnacle, Sof Sole (Plantar Fasciitis Insoles). Also brand-only mentions: Brooks, ASICS, Saucony, New Balance, Hoka, Skechers, Timberland PRO, Nike, Birkenstock, OOFOS, Superfeet, Powerstep, Sof Sole.
-- The author's name **"Arshak Nersisyan"** and city **"Yerevan, Armenia"** (you may write the city/country in your target script if that's the natural local convention for place names, but do not alter meaning).
+- The author's name **"Arshak Nersisyan"**, presented as the author and editor of Flat Feet Shoe Guide. Do not add the author's age or where they live.
 - All URLs, hrefs, file paths, CSS classes, `id`/`data-*` attribute values, script `src` paths.
 - All Amazon affiliate links (`href="https://www.amazon.com/..."`) — copy byte-for-byte, never touch the query string or `tag=`.
 - JSON-LD `@context`, `@type` keys and any schema.org URLs.
