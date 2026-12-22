@@ -193,7 +193,7 @@ function renderPage(page) {
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      mainEntity: page.faq.map((f) => ({ "@type": "Question", name: stripTags(f.q), acceptedAnswer: { "@type": "Answer", text: stripTags(f.a) } }))
+      mainEntity: page.faq.map((f) => ({ "@type": "Question", name: stripTags(f.q), acceptedAnswer: { "@type": "Answer", text: Array.isArray(f.a) ? stripTags(f.a.join(" ").replace(/<\/li>/g, "</li> ")).replace(/\s+/g, " ").trim() : stripTags(f.a) } }))
     }
   ];
 
@@ -262,7 +262,9 @@ ${page.shop ? shopBox(page) : ""}
         <h2 id="faq">${ui.faq}</h2>
 ${page.faq.map((f) => `        <details class="faq-item">
           <summary>${f.q}</summary>
-          <p class="faq-answer">${f.a}</p>
+${Array.isArray(f.a)
+    ? `          <div class="faq-answer">\n${f.a.map((p) => (/^<(ul|ol|table|div)/.test(p) ? `            ${p}` : `            <p>${p}</p>`)).join("\n")}\n          </div>`
+    : `          <p class="faq-answer">${f.a}</p>`}
         </details>`).join("\n")}
 ${sources}
       </div>

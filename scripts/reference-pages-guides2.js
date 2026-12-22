@@ -14,7 +14,7 @@ const PAGES = [
     path: "guides/how-to-choose-shoes-for-flat-feet",
     crumbs: [{ name: "Guides", path: "guides/" }],
     crumbName: "How to Choose Shoes for Flat Feet",
-    date: DATE,
+    date: "2026-12-22",
     title: "How to Choose Shoes for Flat Feet: A 10-Point Checklist",
     description: "What to look for in shoes for flat feet: heel counter, midsole, width, drop, insole and fit, with in-store tests and the mistakes that waste money.",
     eyebrow: "Flat Feet Academy",
@@ -82,10 +82,82 @@ const PAGES = [
       all: ["/best-shoes-for-flat-feet/", "See every pick in Best Shoes for Flat Feet &rarr;"]
     },
     faq: [
-      { q: "What should I look for in shoes for flat feet?", a: "A firm heel counter, a sole that resists twisting and bends only at the toes, a wide stable base, support on the inner side if you overpronate, the right width, and a removable insole." },
-      { q: "Are stability shoes always best for flat feet?", a: "Not always. They help if you overpronate or have arch, shin or knee pain. If you're pain-free, the most comfortable supportive shoe is often the best choice." },
-      { q: "Should shoes for flat feet be wide?", a: "Many people with flat feet need a wider fit, especially in the forefoot. Measure your width rather than guessing." },
-      { q: "Do I need to break in shoes for flat feet?", a: "A good supportive shoe should feel comfortable from the start. If it hurts in the store, it's probably the wrong shoe." }
+      { q: "What should I look for in shoes for flat feet?", a: [
+        "Five features matter more than the brand or the price tag. You can check all of them in the store in about two minutes:",
+        `<ul>
+              <li><strong>Heel counter:</strong> squeeze the back of the heel. It should hold its shape, because a soft heel lets a flat foot roll inward.</li>
+              <li><strong>Torsional stiffness:</strong> wring the shoe like a towel. It should resist twisting through the middle.</li>
+              <li><strong>Flex point:</strong> push the toe up. It should bend where your toes bend and stay firm under the arch.</li>
+              <li><strong>Base width:</strong> from behind, the sole should be at least as wide as the heel of the upper.</li>
+              <li><strong>Fit and insole:</strong> the right width (not just length), a roomy toe box, and a removable insole so you can add arch support later.</li>
+            </ul>`,
+        "Inner-side support (a firmer medial post, guide rails or a wider platform) is the sixth feature, and it's the one you need only if you actually overpronate or have symptoms. The full list is in the <a href=\"#checklist\">10-point checklist</a> above."
+      ] },
+      { q: "How common are flat feet, and does everyone with them need special shoes?", a: [
+        "Flat feet are common. A 2023 systematic review in the <em>Journal of Foot &amp; Ankle Surgery</em> pooled 12 population studies covering about 16,000 people and found an overall prevalence of <strong>15.6%</strong>. The StatPearls medical reference puts the share with <em>some</em> degree of flattening at 20% to 37%. The numbers vary because studies measure the arch in different ways.",
+        "Most of these are <strong>flexible</strong> flat feet: the arch reappears when you sit or stand on tiptoe. Cleveland Clinic notes that many adults with flexible flat feet have no symptoms at all. If that's you, you don't need corrective or \"orthopedic\" shoes. A well-built, comfortable shoe from the checklist is enough. Specialized stability shoes and insoles become worth it when you have pain, overpronate noticeably, or stand or run for long periods."
+      ] },
+      { q: "Are stability shoes always best for flat feet?", a: [
+        "No. The research points both ways, and that is useful in itself:",
+        `<ul>
+              <li><strong>Mild pronation isn't automatically a problem.</strong> Nielsen et al. (2014, <em>British Journal of Sports Medicine</em>) gave 927 novice runners the same neutral shoe and followed them for a year. 252 got injured, but runners with moderately pronated feet were <em>not</em> at higher risk than those with neutral feet after 250 km. The pronated group actually had 0.37 fewer injuries per 1,000 km than the neutral group.</li>
+              <li><strong>Clear pronators do benefit from more support.</strong> In a blinded randomized trial of 372 recreational runners (Malisoux et al., 2016, <em>BJSM</em>), motion-control shoes cut overall injury risk by about 45% (hazard ratio 0.55). In the 94 runners with pronated feet, the risk was about a third of that in standard shoes (HR 0.34). In neutral feet the difference wasn't significant.</li>
+            </ul>`,
+        "The practical takeaway: if your feet visibly roll in, your shoes wear on the inner edge, or you get arch, shin or knee pain, a stability shoe is a sensible starting point. If you're pain-free with mildly flat feet, pick the most comfortable supportive shoe and don't pay extra for maximum correction. See <a href=\"/guides/stability-vs-neutral-vs-motion-control/\">stability vs. neutral vs. motion control</a>."
+      ] },
+      { q: "How do I choose between two shoes that both pass the checklist?", a: [
+        "Pick the one that feels better. This isn't just a shortcut: Nigg and colleagues proposed the \"comfort filter\" in a 2015 <em>British Journal of Sports Medicine</em> review of running-shoe research. Their argument is that runners, using their own sense of comfort, tend to pick the shoe that lets the body move along its preferred path, and that this works better than prescribing shoes by foot type alone.",
+        "To make the comparison fair, try one shoe on each foot, walk (or jog) for a few minutes, then swap sides. Notice heel slip, pressure under the arch, and whether the inner side of the foot feels like it's sinking. Comfort is a filter <em>after</em> the structural checks, not instead of them."
+      ] },
+      { q: "Should shoes for flat feet be wide?", a: [
+        "Often, yes, especially in the forefoot. A flat arch spreads the foot longer and wider when it takes your weight, so a shoe that fits when you're sitting can feel tight once you stand.",
+        "Poor fit is very common in general. A 2018 review in the <em>Journal of Foot and Ankle Research</em> (Buldt &amp; Menz) found that <strong>63% to 72%</strong> of people in the studies it covered wore shoes that didn't match the length or width of their feet, and incorrect fit was linked to foot pain, corns, calluses and lesser-toe deformities.",
+        "Measure your width rather than guessing, and buy a wide fitting (2E in men's, D in women's) or extra-wide (4E men's, 2E women's) instead of going up a size. A longer shoe moves the flex point away from your toes and barely adds width. Use the <a href=\"/shoe-width-chart/\">shoe width chart</a> and the guide to <a href=\"/guides/how-to-measure-your-feet/\">measuring your feet</a>."
+      ] },
+      { q: "How much room should I leave at the toe?", a: [
+        "About a thumb's width, roughly 1 to 1.5 cm (0.4 to 0.6 in), between your longest toe and the end of the shoe while you're standing. Your longest toe may be the second toe, not the big one.",
+        "Measure both feet in the afternoon with the socks you'll wear, and fit the larger foot. If you use an orthotic, put it in before you judge the length: a full-length insole takes up space and can make a shoe that felt right suddenly short."
+      ] },
+      { q: "Does heel drop matter for flat feet?", a: [
+        "Less than marketing suggests, but changing it suddenly can matter. In a randomized trial of 553 recreational runners (Malisoux et al., 2016, <em>American Journal of Sports Medicine</em>), shoes with a 10 mm, 6 mm or 0 mm drop gave no significant overall difference in injury risk over six months.",
+        "The breakdown by experience was different: low-drop shoes were linked to <em>lower</em> risk in occasional runners (HR 0.48) but <em>higher</em> risk in regular runners (HR 1.67). If you already run regularly, stay close to the drop you're used to, and switch gradually if you change. Most stability shoes for flat feet sit around 8 to 12 mm."
+      ] },
+      { q: "Do I need custom orthotics, or are store-bought insoles enough?", a: [
+        "Start with a good shoe, then a firm off-the-shelf insole. The evidence for orthotics in flexible flat feet is thinner than most people expect: a 2014 systematic review in the <em>Journal of Foot and Ankle Research</em> (Banwell et al.) screened 2,211 articles, found 13 usable studies, and concluded there was <strong>no high-level evidence</strong> for foot orthoses in adults with flexible flat feet. There was only low-level evidence that they reduce pain and rearfoot roll.",
+        "That doesn't mean they don't help: many people feel a clear difference. It means you should try a $40 to $60 semi-rigid insole before paying several hundred for a custom pair, and see a podiatrist if pain continues after a few weeks. Compare options in <a href=\"/best-insoles-for-flat-feet/\">best insoles for flat feet</a>."
+      ] },
+      { q: "How often should I replace shoes for flat feet?", a: [
+        "Sooner than most people do, because the support goes before the upper looks worn. The American Academy of Orthopaedic Surgeons says the EVA foam in running shoes shows structural damage after about 120 miles (190 km) and has lost around <strong>45% of its shock absorption by 500 miles</strong> (800 km).",
+        "AAOS gives a rule of thumb: divide 75,000 by your body weight in pounds to get the miles a pair should last. A 150 lb (68 kg) runner gets about 500 miles; a 200 lb (91 kg) runner gets about 375 miles (600 km). For walking or work shoes, replace them when the heel counter goes soft, the midsole creases deeply on the inner side, or the shoe leans inward when you put it on a table. See <a href=\"/guides/how-to-read-shoe-wear-patterns/\">how to read shoe wear</a>."
+      ] },
+      { q: "Do I need to break in shoes for flat feet?", a: [
+        "No. A supportive shoe should feel comfortable from the first try. Leather uppers soften a little with wear, but the midsole, heel counter and arch support won't change in a way that fixes a bad fit. If a shoe pinches, rubs or presses hard under the arch in the store, it's the wrong shoe or the wrong width.",
+        "What does take time is getting used to <em>more</em> support than you're used to. If you move from a flat, flexible shoe to a stability shoe or add an arch insole, wear it for a couple of hours a day at first and build up over one to two weeks."
+      ] },
+      { q: "When should I see a doctor instead of just buying new shoes?", a: [
+        "Shoes can't fix everything. Book an appointment if you notice any of these:",
+        `<ul>
+              <li>Pain or swelling on the inside of the ankle that lasts more than a couple of weeks.</li>
+              <li>One foot getting flatter than the other, or an arch that's flattening over months.</li>
+              <li>You can't do a single-leg heel raise on the painful side.</li>
+              <li>A stiff foot whose arch doesn't reappear when you sit or stand on tiptoe.</li>
+              <li>Numbness, tingling, or pain after a fall or twist.</li>
+            </ul>`,
+        "The American Academy of Orthopaedic Surgeons lists these as signs of progressive collapsing foot deformity, often from <a href=\"/guides/posterior-tibial-tendon-dysfunction/\">posterior tibial tendon dysfunction</a>. It responds well to treatment when caught early."
+      ] }
+    ],
+    sources: [
+      ["https://pubmed.ncbi.nlm.nih.gov/37286098/", "Journal of Foot &amp; Ankle Surgery (2023): Prevalence and clinical factors associated with pes planus, a population-based systematic review"],
+      ["https://www.ncbi.nlm.nih.gov/books/NBK430802/", "StatPearls (NCBI): Pes Planus"],
+      SRC.ccFlat,
+      SRC.nielsenRun,
+      ["https://pmc.ncbi.nlm.nih.gov/articles/PMC4853529/", "Malisoux et al. (2016), British Journal of Sports Medicine: injury risk in runners using standard or motion control shoes"],
+      ["https://pubmed.ncbi.nlm.nih.gov/26221015/", "Nigg et al. (2015), British Journal of Sports Medicine: running shoes and running injuries, the comfort filter"],
+      ["https://pmc.ncbi.nlm.nih.gov/articles/PMC6064070/", "Buldt &amp; Menz (2018), Journal of Foot and Ankle Research: incorrectly fitted footwear, foot pain and foot disorders"],
+      ["https://pubmed.ncbi.nlm.nih.gov/27501833/", "Malisoux et al. (2016), American Journal of Sports Medicine: heel-to-toe drop and injury risk"],
+      ["https://pmc.ncbi.nlm.nih.gov/articles/PMC4108129/", "Banwell et al. (2014), Journal of Foot and Ankle Research: foot orthoses for adults with flexible pes planus"],
+      ["https://www.orthoinfo.org/staying-healthy/athletic-shoes/", "AAOS OrthoInfo: Athletic Shoes"],
+      SRC.aaosPcfd
     ]
   },
 
