@@ -6,7 +6,7 @@
  */
 "use strict";
 
-const { DATE, SRC } = require("./reference-shared");
+const { DATE, SRC, CHOOSE_SHOES_SOURCES } = require("./reference-shared");
 
 const PAGES = [
   {
@@ -146,19 +146,7 @@ const PAGES = [
         "The American Academy of Orthopaedic Surgeons lists these as signs of progressive collapsing foot deformity, often from <a href=\"/guides/posterior-tibial-tendon-dysfunction/\">posterior tibial tendon dysfunction</a>. It responds well to treatment when caught early."
       ] }
     ],
-    sources: [
-      ["https://pubmed.ncbi.nlm.nih.gov/37286098/", "Journal of Foot &amp; Ankle Surgery (2023): Prevalence and clinical factors associated with pes planus, a population-based systematic review"],
-      ["https://www.ncbi.nlm.nih.gov/books/NBK430802/", "StatPearls (NCBI): Pes Planus"],
-      SRC.ccFlat,
-      SRC.nielsenRun,
-      ["https://pmc.ncbi.nlm.nih.gov/articles/PMC4853529/", "Malisoux et al. (2016), British Journal of Sports Medicine: injury risk in runners using standard or motion control shoes"],
-      ["https://pubmed.ncbi.nlm.nih.gov/26221015/", "Nigg et al. (2015), British Journal of Sports Medicine: running shoes and running injuries, the comfort filter"],
-      ["https://pmc.ncbi.nlm.nih.gov/articles/PMC6064070/", "Buldt &amp; Menz (2018), Journal of Foot and Ankle Research: incorrectly fitted footwear, foot pain and foot disorders"],
-      ["https://pubmed.ncbi.nlm.nih.gov/27501833/", "Malisoux et al. (2016), American Journal of Sports Medicine: heel-to-toe drop and injury risk"],
-      ["https://pmc.ncbi.nlm.nih.gov/articles/PMC4108129/", "Banwell et al. (2014), Journal of Foot and Ankle Research: foot orthoses for adults with flexible pes planus"],
-      ["https://www.orthoinfo.org/staying-healthy/athletic-shoes/", "AAOS OrthoInfo: Athletic Shoes"],
-      SRC.aaosPcfd
-    ]
+    sources: CHOOSE_SHOES_SOURCES
   },
 
   {

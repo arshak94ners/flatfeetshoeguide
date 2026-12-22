@@ -5,7 +5,7 @@
  */
 "use strict";
 
-const { DATE, SRC } = require("../reference-shared");
+const { DATE, SRC, CHOOSE_SHOES_SOURCES } = require("../reference-shared");
 const { scoreTable } = require("../reference-tables");
 
 const GUIDE_CRUMBS = [{ name: "Qo'llanmalar", path: "uz/guides/" }];
@@ -25,7 +25,7 @@ const PAGES = [
     path: "uz/guides/how-to-choose-shoes-for-flat-feet",
     crumbs: GUIDE_CRUMBS,
     crumbName: "Yassi tovon uchun poyabzal tanlash",
-    date: DATE,
+    date: "2026-12-22",
     title: "Yassi tovon uchun poyabzal tanlash: 10 bandli ro'yxat",
     description: "Yassi tovon uchun poyabzalda nimaga qarash kerak: poshna qopqog'i, o'rta taglik, kenglik, drop, ichki taglik, moslik, do'kon testlari va xatolar.",
     eyebrow: GUIDE_EYEBROW,
@@ -93,11 +93,71 @@ const PAGES = [
       all: ["/best-shoes-for-flat-feet/", "Yassi tovon uchun eng yaxshi poyabzallardagi barcha tanlovlar &rarr;"]
     },
     faq: [
-      { q: "Yassi tovon uchun poyabzalda nimaga e'tibor berish kerak?", a: "Qattiq poshna qopqog'i, buralishga qarshilik qiladigan va faqat barmoqlar joyidan bukiladigan taglik, keng stabil asos, ortiqcha pronatsiya bo'lsa ichki tomonda tayanch, to'g'ri kenglik va olinadigan ichki taglik." },
-      { q: "Yassi tovon uchun stabillik poyabzali har doim eng yaxshisimi?", a: "Har doim emas. Ortiqcha pronatsiya yoki gumbaz, boldir yoki tizza og'rig'i bo'lsa, ular yordam beradi. Og'riq bo'lmasa, eng qulay tayanchli poyabzal ko'pincha eng yaxshi tanlov." },
-      { q: "Yassi tovon uchun poyabzal keng bo'lishi kerakmi?", a: "Yassi tovonli ko'p odamlarga, ayniqsa oyoq old qismida, kengroq poyabzal kerak. Kenglikni taxmin qilmang, o'lchang." },
-      { q: "Yassi tovon uchun poyabzalga kiyib o'rganish kerakmi?", a: "Yaxshi tayanchli poyabzal boshidanoq qulay bo'lishi kerak. Agar u do'konda og'ritsa, ehtimol bu sizga mos poyabzal emas." }
-    ]
+      { q: "Yassi tovon uchun poyabzalda nimaga e'tibor berish kerak?", a: [
+        "Brend yoki narxdan ko'ra beshta xususiyat muhimroq. Ularning barchasini do'konda taxminan ikki daqiqada tekshirish mumkin:",
+        `<ul>
+              <li><strong>Poshna qopqog'i:</strong> poshnaning orqa qismini siqing. U shaklini saqlashi kerak, chunki yumshoq poshna yassi oyoqning ichkariga aylanishiga yo'l qo'yadi.</li>
+              <li><strong>Buralishga qattiqlik:</strong> poyabzalni kir siqqandek burang. O'rta qismi buralishga qarshilik qilishi kerak.</li>
+              <li><strong>Bukilish nuqtasi:</strong> tumshug'ini yuqoriga bosing. Poyabzal barmoqlaringiz bukiladigan joyda bukilishi va gumbaz ostida qattiq qolishi kerak.</li>
+              <li><strong>Asos kengligi:</strong> orqadan qaraganda taglik ustki qismning poshnasidan kamida tor bo'lmasligi kerak.</li>
+              <li><strong>Moslik va ichki taglik:</strong> faqat uzunlik emas, to'g'ri kenglik, keng barmoqlar qismi va keyinroq gumbaz tayanchini qo'shish uchun olinadigan ichki taglik.</li>
+            </ul>`,
+        "Ichki tomondagi tayanch (qattiqroq medial ustun, yo'naltiruvchi relslar yoki kengroq platforma) oltinchi xususiyat bo'lib, u faqat haqiqatan ortiqcha pronatsiyangiz yoki shikoyatlaringiz bo'lsa kerak. To'liq ro'yxat yuqoridagi <a href=\"#checklist\">10 bandli tekshiruv ro'yxatida</a>."
+      ] },
+      { q: "Yassi tovon qanchalik keng tarqalgan va u bor har bir kishiga maxsus poyabzal kerakmi?", a: [
+        "Yassi tovon ko'p uchraydi. <em>Journal of Foot &amp; Ankle Surgery</em> jurnalida chop etilgan 2023 yilgi tizimli sharh taxminan 16 000 kishini qamragan 12 ta populyatsion tadqiqotni birlashtirib, umumiy tarqalishni <strong>15,6%</strong> deb topgan. StatPearls tibbiy ma'lumotnomasi gumbazi <em>qaysidir</em> darajada yassilangan odamlar ulushini 20% dan 37% gacha deb ko'rsatadi. Raqamlar farq qiladi, chunki tadqiqotlar gumbazni turli usullarda o'lchaydi.",
+        "Ularning aksariyati <strong>egiluvchan</strong> yassi tovon: o'tirganda yoki oyoq uchida turganda gumbaz yana paydo bo'ladi. Cleveland Clinic ta'kidlashicha, egiluvchan yassi tovonli ko'plab kattalarda hech qanday shikoyat bo'lmaydi. Agar siz ham shundaysiz, sizga tuzatuvchi yoki \"ortopedik\" poyabzal kerak emas. Ro'yxatdagi talablarga javob beradigan, sifatli va qulay poyabzal yetarli. Maxsus stabillik poyabzallari va ichki tagliklar og'riq bo'lsa, pronatsiya sezilarli bo'lsa yoki uzoq vaqt tik tursangiz yoxud yugursangiz o'zini oqlaydi."
+      ] },
+      { q: "Yassi tovon uchun stabillik poyabzali har doim eng yaxshisimi?", a: [
+        "Yo'q. Tadqiqotlar ikki tomonni ham ko'rsatadi va buning o'zi foydali:",
+        `<ul>
+              <li><strong>Yengil pronatsiya avtomatik ravishda muammo emas.</strong> Nielsen et al. (2014, <em>British Journal of Sports Medicine</em>) 927 nafar yangi boshlovchi yuguruvchiga bir xil neytral poyabzal berib, ularni bir yil kuzatgan. 252 kishi jarohat olgan, ammo o'rtacha pronatsiyali oyoqli yuguruvchilarda 250 km dan keyin jarohat xavfi neytral oyoqlilarnikidan yuqori <em>bo'lmagan</em>. Aksincha, pronatsiyali guruhda har 1 000 km ga neytral guruhdagidan 0,37 ta kam jarohat qayd etilgan.</li>
+              <li><strong>Pronatsiyasi aniq bo'lganlar ko'proq tayanchdan foyda ko'radi.</strong> 372 nafar havaskor yuguruvchi ishtirok etgan ko'r randomizatsiyalangan sinovda (Malisoux et al., 2016, <em>BJSM</em>) harakat nazorati poyabzallari umumiy jarohat xavfini taxminan 45% ga kamaytirgan (xavf nisbati 0,55). Pronatsiyali oyoqli 94 nafar yuguruvchida xavf oddiy poyabzaldagiga nisbatan taxminan uchdan biriga teng bo'lgan (HR 0,34). Neytral oyoqlarda farq sezilarli bo'lmagan.</li>
+            </ul>`,
+        "Amaliy xulosa: agar oyoqlaringiz ko'rinarli darajada ichkariga aylansa, poyabzalingiz ichki chetidan yeyilsa yoki gumbaz, boldir yoki tizzada og'riq bo'lsa, stabillik poyabzali boshlash uchun oqilona tanlov. Agar yengil yassi tovoningiz bo'lib, og'riq sezmasangiz, eng qulay tayanchli poyabzalni tanlang va maksimal tuzatish uchun ortiqcha pul to'lamang. <a href=\"/guides/stability-vs-neutral-vs-motion-control/\">Stabillik, neytral va harakat nazorati poyabzallari</a> sahifasini ko'ring."
+      ] },
+      { q: "Ikkalasi ham ro'yxatdan o'tgan ikki poyabzal orasidan qanday tanlash kerak?", a: [
+        "Qulayrog'ini tanlang. Bu shunchaki oson yo'l emas: Nigg va hamkasblari 2015 yilda <em>British Journal of Sports Medicine</em> jurnalidagi yugurish poyabzallari bo'yicha tadqiqotlar sharhida \"qulaylik filtri\"ni taklif qilgan. Ularning fikricha, yuguruvchilar o'z qulaylik hissiga tayanib, tanaga o'zi afzal ko'rgan yo'nalishda harakatlanishga imkon beradigan poyabzalni tanlashga moyil bo'ladi va bu faqat oyoq turiga qarab poyabzal tavsiya qilishdan yaxshiroq natija beradi.",
+        "Taqqoslash adolatli bo'lishi uchun har bir oyog'ingizga bittadan poyabzal kiying, bir necha daqiqa yuring (yoki yengil yuguring), so'ng ularni almashtiring. Poshna sirpanishi, gumbaz ostidagi bosim va oyoqning ichki tomoni cho'kayotgandek tuyulishiga e'tibor bering. Qulaylik tuzilma tekshiruvlarining o'rnini bosmaydi, balki ulardan <em>keyingi</em> filtr hisoblanadi."
+      ] },
+      { q: "Yassi tovon uchun poyabzal keng bo'lishi kerakmi?", a: [
+        "Ko'pincha ha, ayniqsa old qismida. Yassi gumbaz og'irlikni qabul qilganda oyoqni uzunroq va kengroq yoyadi, shuning uchun o'tirganingizda mos kelgan poyabzal tik turganingizda tor tuyulishi mumkin.",
+        "Noto'g'ri moslik umuman juda keng tarqalgan. <em>Journal of Foot and Ankle Research</em> jurnalidagi 2018 yilgi sharh (Buldt &amp; Menz) u qamragan tadqiqotlarda odamlarning <strong>63% dan 72% gacha</strong> qismi oyog'ining uzunligi yoki kengligiga mos kelmaydigan poyabzal kiyganini aniqlagan. Noto'g'ri moslik oyoq og'rig'i, qadoqlar, qotgan teri va kichik barmoqlar deformatsiyalari bilan bog'liq bo'lgan.",
+        "Kenglikni taxmin qilmang, o'lchang va bir o'lcham kattasini olish o'rniga keng (erkaklar uchun 2E, ayollar uchun D) yoki juda keng (erkaklar uchun 4E, ayollar uchun 2E) variantni oling. Uzunroq poyabzal bukilish nuqtasini barmoqlaringizdan uzoqlashtiradi va kenglikni deyarli oshirmaydi. <a href=\"/shoe-width-chart/\">Poyabzal kengligi jadvali</a> va <a href=\"/guides/how-to-measure-your-feet/\">oyoqni o'lchash</a> bo'yicha qo'llanmadan foydalaning."
+      ] },
+      { q: "Barmoqlar oldida qancha joy qoldirish kerak?", a: [
+        "Tik turganingizda eng uzun barmog'ingiz bilan poyabzal uchi orasida taxminan bosh barmoq kengligida, ya'ni 1 dan 1,5 sm gacha (0,4 dan 0,6 dyuymgacha) joy qolishi kerak. Eng uzun barmog'ingiz bosh barmoq emas, ikkinchi barmoq bo'lishi ham mumkin.",
+        "Ikkala oyog'ingizni tushdan keyin, kiyadigan paypog'ingiz bilan o'lchang va kattarog'iga qarab tanlang. Agar ortopedik taglik ishlatsangiz, uzunlikni baholashdan oldin uni poyabzalga soling: to'liq uzunlikdagi ichki taglik joy egallaydi va mos tuyulgan poyabzalni birdan kalta qilib qo'yishi mumkin."
+      ] },
+      { q: "Yassi tovon uchun poshna dropi muhimmi?", a: [
+        "Reklamada aytilganchalik emas, lekin uni keskin o'zgartirish ahamiyatli bo'lishi mumkin. 553 nafar havaskor yuguruvchi ishtirokidagi randomizatsiyalangan sinovda (Malisoux et al., 2016, <em>American Journal of Sports Medicine</em>) 10 mm, 6 mm yoki 0 mm dropli poyabzallar olti oy davomida jarohat xavfida umumiy jihatdan sezilarli farq bermagan.",
+        "Tajribaga qarab ajratilganda manzara boshqacha bo'lgan: past dropli poyabzallar vaqti-vaqti bilan yuguradiganlarda <em>pastroq</em> xavf (HR 0,48), muntazam yuguradiganlarda esa <em>yuqoriroq</em> xavf (HR 1,67) bilan bog'liq bo'lgan. Agar allaqachon muntazam yugursangiz, o'rganib qolgan dropingizga yaqinroq poyabzal tanlang va o'zgartirmoqchi bo'lsangiz, buni asta-sekin qiling. Yassi tovon uchun stabillik poyabzallarining aksariyatida drop 8–12 mm atrofida."
+      ] },
+      { q: "Menga individual ortopedik taglik kerakmi yoki do'kondagi ichki tagliklar yetarlimi?", a: [
+        "Yaxshi poyabzaldan boshlang, keyin tayyor qattiq ichki taglikni sinab ko'ring. Egiluvchan yassi tovonda ortopedik tagliklar bo'yicha dalillar ko'pchilik o'ylaganidan kamroq: <em>Journal of Foot and Ankle Research</em> jurnalidagi 2014 yilgi tizimli sharh (Banwell et al.) 2 211 ta maqolani ko'rib chiqib, 13 ta yaroqli tadqiqot topgan va egiluvchan yassi tovonli kattalarda oyoq ortezlari uchun <strong>yuqori darajadagi dalil yo'q</strong> degan xulosaga kelgan. Ular og'riqni va oyoqning orqa qismi ichkariga aylanishini kamaytirishi haqida faqat past darajadagi dalillar bo'lgan.",
+        "Bu ular yordam bermaydi degani emas: ko'pchilik aniq farqni sezadi. Bu shuni anglatadiki, individual juftga bir necha yuz dollar to'lashdan oldin $40 dan $60 gacha turadigan yarim qattiq ichki taglikni sinab ko'ring, og'riq bir necha haftadan keyin ham davom etsa, podiatrga murojaat qiling. Variantlarni <a href=\"/best-insoles-for-flat-feet/\">yassi tovon uchun eng yaxshi ichki tagliklar</a> sahifasida solishtiring."
+      ] },
+      { q: "Yassi tovon uchun poyabzalni qanchalik tez-tez almashtirish kerak?", a: [
+        "Ko'pchilik o'ylaganidan ertaroq, chunki tayanch ustki qism eskirgan ko'rinishidan oldin yo'qoladi. Amerika ortopedik jarrohlar akademiyasi (AAOS) ma'lumotiga ko'ra, yugurish poyabzallaridagi EVA ko'pigi taxminan 190 km (120 mil) dan keyin tuzilmaviy shikastlanish belgilarini ko'rsatadi va <strong>800 km (500 mil) ga kelib zarba yutish qobiliyatining taxminan 45% ini yo'qotadi</strong>.",
+        "AAOS oddiy qoida beradi: bir juft poyabzal necha mil yurishini bilish uchun 75 000 ni funtdagi tana vazningizga bo'ling. 68 kg (150 funt) vaznli yuguruvchi uchun bu taxminan 500 mil (800 km), 91 kg (200 funt) vaznli yuguruvchi uchun esa taxminan 375 mil (600 km). Yurish yoki ish poyabzallarini poshna qopqog'i yumshab qolganda, o'rta taglik ichki tomonida chuqur burmalar paydo bo'lganda yoki stol ustiga qo'yganingizda poyabzal ichkariga qiyshayganda almashtiring. <a href=\"/guides/how-to-read-shoe-wear-patterns/\">Poyabzal yeyilishini qanday o'qish</a> sahifasini ko'ring."
+      ] },
+      { q: "Yassi tovon uchun poyabzalga kiyib o'rganish kerakmi?", a: [
+        "Yo'q. Tayanchli poyabzal birinchi kiyishdanoq qulay bo'lishi kerak. Charm ustki qism kiyilgan sari biroz yumshaydi, lekin o'rta taglik, poshna qopqog'i va gumbaz tayanchi noto'g'ri moslikni tuzatadigan darajada o'zgarmaydi. Agar poyabzal do'konda qissa, ishqalasa yoki gumbaz ostini qattiq bossa, demak bu noto'g'ri poyabzal yoki noto'g'ri kenglik.",
+        "Vaqt talab qiladigan narsa esa odatlanganingizdan <em>ko'proq</em> tayanchga ko'nikish. Agar yassi, egiluvchan poyabzaldan stabillik poyabzaliga o'tsangiz yoki gumbaz tayanchli ichki taglik qo'shsangiz, avvaliga kuniga bir-ikki soat kiying va bir-ikki hafta ichida vaqtni asta-sekin oshiring."
+      ] },
+      { q: "Qachon shunchaki yangi poyabzal sotib olish o'rniga shifokorga borish kerak?", a: [
+        "Poyabzal hamma narsani tuzata olmaydi. Quyidagilardan birini sezsangiz, qabulga yoziling:",
+        `<ul>
+              <li>To'piqning ichki tomonida bir-ikki haftadan ortiq davom etadigan og'riq yoki shish.</li>
+              <li>Bir oyoq ikkinchisidan yassiroq bo'lib borayotgan bo'lsa yoki gumbaz oylar davomida pasayib borayotgan bo'lsa.</li>
+              <li>Og'riyotgan tomonda bir oyoqda oyoq uchiga ko'tarila olmasangiz.</li>
+              <li>O'tirganda yoki oyoq uchida turganda gumbazi qayta paydo bo'lmaydigan qattiq oyoq.</li>
+              <li>Uvishish, chumoli o'rmalagandek his yoki yiqilish yoxud oyoq qayrilishidan keyingi og'riq.</li>
+            </ul>`,
+        "Amerika ortopedik jarrohlar akademiyasi bularni ko'pincha <a href=\"/guides/posterior-tibial-tendon-dysfunction/\">orqa katta boldir payi disfunksiyasi</a> sababli yuzaga keladigan progressiv cho'kuvchi oyoq deformatsiyasi belgilari sifatida sanab o'tadi. Erta aniqlansa, u davolashga yaxshi javob beradi."
+      ] }
+    ],
+    sources: CHOOSE_SHOES_SOURCES
   },
 
   // ===================================================================
