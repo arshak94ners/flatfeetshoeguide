@@ -184,9 +184,9 @@ function renderPage(page) {
       description: page.description,
       inLanguage: page.lang,
       author: { "@type": "Person", name: "Arshak Nersisyan", url: `${SITE}/${home}about/` },
-      publisher: { "@type": "Organization", name: "Flat Feet Shoe Guide", logo: { "@type": "ImageObject", url: `${SITE}/assets/images/apple-touch-icon.png` } },
+      publisher: { "@type": "Organization", name: "Flat Feet Shoe Guide", logo: { "@type": "ImageObject", url: `${SITE}/assets/images/brand/apple-touch-icon.png` } },
       mainEntityOfPage: url,
-      image: page.ogImage || `${SITE}/assets/images/og-default.png`,
+      image: page.ogImage || `${SITE}/assets/images/brand/og-image.png`,
       datePublished: page.date,
       dateModified: page.date
     },
@@ -221,7 +221,7 @@ ${page.sources.map(([href, text]) => `          <li><a href="${href}" rel="noope
 <meta property="og:title" content="${page.title}">
 <meta property="og:description" content="${page.description}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="${page.ogImage || `${SITE}/assets/images/og-default.png`}">
+<meta property="og:image" content="${page.ogImage || `${SITE}/assets/images/brand/og-image.png`}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${page.title}">
 <meta name="twitter:description" content="${page.description}">
@@ -275,7 +275,7 @@ ${sources}
     <div class="container">
       <div class="author-box">
         <div class="author-avatar">
-          <img src="/assets/images/logo-icon.svg" alt="" width="56" height="56" loading="lazy">
+          <img src="/assets/images/brand/avatar.svg" alt="" width="56" height="56" loading="lazy">
         </div>
         <div>
           <h3>${ui.author}</h3>

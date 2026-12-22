@@ -175,10 +175,12 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 /* ---------- Header / nav ---------- */
 .site-header { background: var(--color-bg); border-bottom: 1px solid var(--color-border); position: sticky; top: 0; z-index: 100; }
 .site-header .container { display: flex; align-items: center; justify-content: space-between; min-height: var(--header-h); gap: var(--space-2); }
-.brand { display: flex; align-items: center; gap: 0.7rem; font-family: var(--font-heading); font-weight: 600; font-size: 1.2rem; line-height: 1.1; letter-spacing: -0.01em; text-decoration: none; color: var(--color-text); white-space: nowrap; min-width: 0; }
-.brand img { flex: none; }
-.brand .brand-sub { display: block; font-family: var(--font-body); font-weight: 400; font-size: 0.7rem; letter-spacing: 0.02em; color: var(--color-text-muted); margin-top: 0.15rem; overflow: hidden; text-overflow: ellipsis; }
-@media (max-width: 380px) { .brand .brand-sub { display: none; } }
+/* Logo: brand-kit/1-website/logo.svg (reversed in dark mode). The kit asks for
+   at least 24px height and a quarter of the mark's height as clear space. */
+.brand { display: flex; align-items: center; flex: 0 1 auto; min-width: 0; padding-block: 0.5rem; text-decoration: none; }
+.brand picture { display: block; min-width: 0; }
+.brand img { display: block; width: auto; height: 36px; max-width: 100%; object-fit: contain; object-position: left center; }
+@media (max-width: 400px) { .brand img { height: 30px; } }
 
 .nav-toggle { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 46px; height: 46px; background: none; border: 1px solid var(--color-border-strong); border-radius: var(--radius); cursor: pointer; color: var(--color-text); }
 .nav-toggle .bar { width: 18px; height: 2px; background: currentColor; display: block; position: relative; transition: background 0.15s ease; }
@@ -544,10 +546,12 @@ table.compare img { border-radius: var(--radius-sm); margin-bottom: 0.5rem; }
 .site-footer a { color: #d6e4e1; text-decoration: none; }
 .site-footer a:hover { color: #fff; text-decoration: underline; text-underline-offset: 0.2em; }
 .site-footer p { color: #d6e4e1; }
-.footer-grid { display: grid; gap: var(--space-4) var(--space-3); grid-template-columns: 1fr 1fr; }
+.footer-grid { display: grid; gap: var(--space-4) var(--space-3); grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.site-footer a, .site-footer p, .site-footer li { overflow-wrap: break-word; }
 .footer-brand { grid-column: 1 / -1; }
 @media (min-width: 1000px) { .footer-grid { grid-template-columns: 1.6fr repeat(4, 1fr); gap: var(--space-4); } .footer-brand { grid-column: auto; } }
-.footer-logo { display: inline-flex; align-items: center; gap: 0.6rem; font-family: var(--font-heading); font-weight: 600; font-size: 1.25rem; color: #fff !important; margin-bottom: var(--space-2); }
+.footer-logo { display: inline-block; margin-bottom: var(--space-2); padding-block: 0.25rem; }
+.footer-logo img { display: block; width: auto; height: 32px; }
 .footer-brand p { max-width: 40ch; font-size: 0.95rem; line-height: 1.6; }
 .footer-brand .footer-note { font-size: 0.85rem; color: #9db8b4; }
 .footer-brand .btn { margin-top: var(--space-1); }
@@ -560,8 +564,8 @@ table.compare img { border-radius: var(--radius-sm); margin-bottom: 0.5rem; }
 .footer-social-list a { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 40px; padding: 0.4rem 0.9rem; border: 1px solid rgba(255,255,255,0.3); border-radius: var(--radius); font-size: 0.9rem; }
 .footer-social-list a:hover { background: rgba(255,255,255,0.1); border-color: #fff; text-decoration: none; }
 .footer-grid h2 { font-family: var(--font-body); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.14em; font-weight: 600; color: #9db8b4; margin: 0 0 1rem; padding-bottom: 0.7rem; border-bottom: 1px solid rgba(255,255,255,0.16); }
-.footer-grid ul { display: grid; gap: 0.15rem; list-style: none; padding: 0; margin: 0; font-size: 0.93rem; }
-.footer-grid ul a { display: inline-block; padding: 0.3rem 0; }
+.footer-grid ul { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.15rem; list-style: none; padding: 0; margin: 0; font-size: 0.93rem; }
+.footer-grid ul a { display: inline-block; max-width: 100%; padding: 0.3rem 0; }
 .footer-grid .footer-social-list a { display: inline-flex; padding: 0.4rem 0.9rem; }
 .footer-grid a[aria-current="page"] { color: #fff; font-weight: 600; }
 .footer-bottom { border-top: 1px solid rgba(255,255,255,0.16); margin-top: var(--space-4); padding-top: var(--space-3); font-size: 0.85rem; color: #9db8b4; display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1) var(--space-3); justify-content: space-between; }
