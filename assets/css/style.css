@@ -375,9 +375,33 @@ hr.divider { border: none; border-top: 1px solid var(--color-border); margin-blo
 .container:has(> .article-body) > h2.article-body { max-width: var(--col-prose); margin: 3rem auto var(--space-2); padding-top: 1.4rem; border-top: 1px solid var(--color-border); }
 /* Pages whose first heading is a plain section (hubs, tools) keep full width. */
 
-/* ---------- Disclosure banner ---------- */
-.disclosure-banner { background: var(--surface); border: 1px solid var(--color-border-strong); border-left: 4px solid var(--color-text); border-radius: var(--radius); padding: 0.85rem 1.1rem; font-size: 0.9rem; line-height: 1.5; color: var(--color-text); margin-block: var(--space-3); }
-.disclosure-banner a { color: var(--color-primary); font-weight: 600; }
+/* ---------- Affiliate disclosure: quiet fine print ----------
+   .disclosure-banner (top of articles and tools) and .shop-note (above
+   product lists) share one style: small muted text with an info glyph,
+   present and readable but lighter than the content it sits beside. */
+.disclosure-banner, .shop-note {
+  position: relative;
+  padding-left: 1.4em;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+  max-width: var(--col-prose);
+}
+.disclosure-banner { margin-block: calc(var(--space-2) * -0.25) var(--space-3); }
+.disclosure-banner::before, .shop-note::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.2em;
+  width: 1.05em;
+  height: 1.05em;
+  background: var(--color-primary);
+  opacity: 0.75;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='6.75' fill='none' stroke='%23000' stroke-width='1.5'/%3E%3Crect x='7.25' y='7' width='1.5' height='4.75' rx='.75'/%3E%3Ccircle cx='8' cy='4.9' r='.95'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='6.75' fill='none' stroke='%23000' stroke-width='1.5'/%3E%3Crect x='7.25' y='7' width='1.5' height='4.75' rx='.75'/%3E%3Ccircle cx='8' cy='4.9' r='.95'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.disclosure-banner a, .shop-note a { color: inherit; font-weight: 500; text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); }
+.disclosure-banner a:hover, .shop-note a:hover { color: var(--color-primary); text-decoration-color: currentColor; }
 
 /* ---------- TOC ---------- */
 .toc { background: var(--surface); border: 1px solid var(--color-border); border-radius: var(--radius); padding: 1.1rem 1.4rem 1.2rem; margin-block: var(--space-3) 0; }
@@ -403,7 +427,7 @@ hr.divider { border: none; border-top: 1px solid var(--color-border); margin-blo
 /* ---------- Top-picks strip & pick cards ---------- */
 .top-picks { list-style: none; padding: 0; margin: var(--space-4) auto var(--space-4); display: grid; gap: 0.75rem; counter-reset: pick; }
 @media (min-width: 640px) { .top-picks { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 1rem; } .top-picks:has(> li:only-child) { grid-template-columns: minmax(170px, 16rem); } }
-.pick-card { display: grid; grid-template-columns: 104px 1fr; gap: 0.95rem; align-items: center; padding: 0.8rem; margin: 0; border: 1px solid var(--color-border); border-top: 3px solid var(--color-primary); border-radius: var(--radius); background: var(--surface); counter-increment: pick; }
+.pick-card { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 0.95rem; align-items: center; padding: 0.8rem; margin: 0; border: 1px solid var(--color-border); border-top: 3px solid var(--color-primary); border-radius: var(--radius); background: var(--surface); counter-increment: pick; }
 @media (min-width: 640px) { .pick-card { display: flex; flex-direction: column; align-items: stretch; padding: 0.9rem 0.95rem 1rem; } }
 .article-body .top-picks { padding-left: 0; }
 .article-body .pick-card { margin-bottom: 0; padding-left: 0.8rem; }
@@ -412,8 +436,8 @@ hr.divider { border: none; border-top: 1px solid var(--color-border); margin-blo
 .pick-mono { display: flex; align-items: center; justify-content: center; aspect-ratio: 3 / 2; font-family: var(--font-heading); font-weight: 600; color: var(--color-primary-dark); background: var(--color-primary-light); }
 .pick-body { display: flex; flex-direction: column; align-items: flex-start; gap: 0.3rem; min-width: 0; }
 @media (min-width: 640px) { .pick-body { flex: 1; } .pick-body .btn { margin-top: auto; } }
-.pick-label { font-size: 0.7rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; line-height: 1.35; color: var(--color-accent-dark); }
-.pick-name { margin: 0 0 0.45rem; font-family: var(--font-heading); font-weight: 600; font-size: 1.12rem; line-height: 1.25; }
+.pick-label { font-size: 0.7rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; line-height: 1.35; color: var(--color-accent-dark); overflow-wrap: break-word; max-width: 100%; }
+.pick-name { margin: 0 0 0.45rem; font-family: var(--font-heading); font-weight: 600; font-size: 1.12rem; line-height: 1.25; overflow-wrap: break-word; max-width: 100%; }
 .pick-name a { color: var(--color-text); text-decoration: none; }
 .pick-name a:hover { text-decoration: underline; }
 .pick-body .btn { width: 100%; }
@@ -649,7 +673,6 @@ table.compare img { border-radius: var(--radius-sm); margin-bottom: 0.5rem; }
 @media (min-width: 640px) { .shop-box .top-picks { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); } .shop-box .top-picks:has(> li:nth-child(4):last-child) { grid-template-columns: repeat(2, 1fr); } }
 .notice-newer { margin: var(--space-3) 0; padding: 0.7rem 1rem; border-left: 4px solid var(--color-accent-dark); background: var(--color-bg-alt); border-radius: var(--radius); font-size: 0.95rem; }
 .shop-jump { margin: var(--space-3) 0; padding: 0.7rem 1rem; border-left: 4px solid var(--color-primary); background: var(--color-primary-light); border-radius: var(--radius); font-weight: 600; }
-.shop-note { font-size: 0.85rem; color: var(--color-text-muted); }
 .shop-more { margin: 0; font-weight: 600; }
 
 /* Homepage: top picks beside a featured video */
