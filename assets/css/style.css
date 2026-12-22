@@ -333,6 +333,8 @@ hr.divider { border: none; border-top: 1px solid var(--color-border); margin-blo
 .hero-photo-card::before { content: ""; position: absolute; inset: 0.5rem; border: 1px dashed var(--color-border-strong); border-radius: 2px; opacity: 0.45; pointer-events: none; }
 .hero-photo-card svg { width: 100%; height: auto; }
 @media (max-width: 899px) { .hero-photo-card { max-width: 22rem; padding: var(--space-2); } }
+/* On phones the decorative arch diagram cost a full screen before the first product; drop it there. */
+@media (max-width: 639px) { .hero-photo-card:has(img[src*="/arch-diagram"]) { display: none; } }
 
 /* ---------- Cards / grids ---------- */
 .grid { display: grid; gap: var(--space-2); }
@@ -536,6 +538,8 @@ table.compare img { border-radius: var(--radius-sm); margin-bottom: 0.5rem; }
 .callout p:last-child { margin-bottom: 0; }
 
 /* ---------- Author box ---------- */
+/* Beside text in a two-column grid (homepage "How we evaluate"), sit level with the heading instead of floating mid-column. */
+@media (min-width: 640px) { .grid > .author-box { align-self: start; margin-top: 2.4rem; } }
 .author-box { display: flex; gap: var(--space-2); align-items: flex-start; border-top: 2px solid var(--color-text); background: var(--color-bg-alt); border-radius: 0 0 var(--radius) var(--radius); padding: var(--space-3); margin-block: var(--space-4) var(--space-3); }
 .author-avatar { flex: none; width: 56px; height: 56px; border-radius: 50%; overflow: hidden; }
 .author-box h3 { font-size: 1.1rem; margin-bottom: 0.2rem; margin-top: 0; }
