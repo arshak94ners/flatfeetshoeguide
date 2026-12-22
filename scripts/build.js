@@ -92,7 +92,7 @@ function fixMissingTranslationLinks(html) {
  * Sizing pages hold short numeric tables; class "size-chart" lets them fit a
  * phone screen instead of scrolling sideways (see style.css).
  */
-const SIZE_PAGE_RE = /^(?:[a-z-]+\/)?(?:shoe-size-conversion-chart|womens-to-mens-shoe-size-conversion|kids-shoe-size-chart|foot-length-to-shoe-size|guides\/eu-\d+-shoe-size-in-cm|guides\/womens-[\d-]+-in-mens-shoe-size)\/index\.html$/;
+const SIZE_PAGE_RE = /^(?:[a-z-]+\/)?(?:shoe-size-conversion-chart|womens-to-mens-shoe-size-conversion|kids-shoe-size-chart|foot-length-to-shoe-size|guides\/eu-\d+-shoe-size-in-cm|guides\/womens-[\d-]+-in-mens-shoe-size|guides\/uk-[\d-]+-shoe-size-in-us-and-eu)\/index\.html$/;
 function markSizeTables(html, rel) {
   if (!SIZE_PAGE_RE.test(rel.replace(/\\/g, "/"))) return html;
   return html.replace(/<table class="compare">/g, '<table class="compare size-chart">');
