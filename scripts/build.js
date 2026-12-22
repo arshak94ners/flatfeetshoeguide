@@ -28,6 +28,7 @@ const fs = require("fs");
 const path = require("path");
 const crypto = require("crypto");
 const { fixPickLabels } = require("./pick-labels");
+const { applyTitleYear } = require("./title-year");
 
 const ROOT = path.resolve(__dirname, "..");
 const LAYOUT = path.join(ROOT, "layout");
@@ -462,6 +463,8 @@ function build() {
     // Product cards whose label only repeats the product name get a "what it's for" label.
     html = fixPickLabels(html, ctx.lang);
     html = fixMissingTranslationLinks(html);
+    // Year in titles, headings and link text follows config.titleYear.
+    html = applyTitleYear(html, config.titleYear);
     // Cache-bust every local stylesheet/script reference outside the regions too.
     html = html.replace(
       /(href|src)="(\/assets\/[^"?]+\.(?:css|js))(?:\?v=[^"]*)?"/g,

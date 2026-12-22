@@ -22,6 +22,10 @@ module.exports = {
     { key: "pinterest", name: "Pinterest", url: "https://www.pinterest.com/FlatFeetShoeGuide/" }
   ],
   siteUrl: "https://flatfeetshoeguide.com",
+  // Year shown in page titles ("Best Shoes for Flat Feet (2026)"). Raise it once a
+  // year, after the picks are reviewed; the build updates titles, headings, share
+  // tags and link text everywhere (see scripts/title-year.js). URLs and dates stay.
+  titleYear: 2026,
   defaultLang: "en",
   langs: ["en", "hi", "hy", "ka", "kk", "pt-br", "ru", "tr", "uk", "uz", "zh"],
   langNames: {
