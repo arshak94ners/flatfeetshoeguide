@@ -1498,7 +1498,7 @@ ${require("./new-pages-en-11").LOCK_LACES_EN}`
 // More English guides and the head-to-head comparisons live in their own files.
 PAGES.push(...require("./reference-pages-guides2").PAGES);
 PAGES.push(...require("./reference-pages-compare").PAGES);
-for (const n of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]) {
+for (const n of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]) {
   const f = require("path").join(__dirname, `new-pages-en-${n}.js`);
   if (require("fs").existsSync(f)) PAGES.push(...require(f).PAGES);
 }
