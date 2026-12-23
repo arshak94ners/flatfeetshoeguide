@@ -15,7 +15,7 @@ I have flat feet, but I have not worn these two against each other. The numbers 
 
 Newer versions of both are out. RTINGS measured the Ghost 18 at 283 g with a 10.8 mm drop, and the Adrenaline GTS 26 at 302 g with an 11.6 mm drop. Brooks lists the GTS 26 with a 10 mm drop, so the two lines are now closer in height. The choice between them does not change: only the Adrenaline has GuideRails.
 
-{{buy:brooks-adrenaline-gts}} {{buy:brooks-ghost}}
+{{buy:brooks-adrenaline-gts}} {{buy:brooks-ghost-m}} {{buy:brooks-ghost-w}}
 
 ## What GuideRails do
 

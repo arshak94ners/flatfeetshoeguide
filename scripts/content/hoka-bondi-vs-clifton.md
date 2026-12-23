@@ -16,7 +16,7 @@ I have flat feet, but I have not worn these two side by side. The figures come f
 
 A newer Clifton 11 is out. If you find the older version at a lower price, the comparison above still applies to it.
 
-{{buy:hoka-bondi}} {{buy:hoka-clifton}}
+{{buy:hoka-bondi}} {{buy:hoka-clifton-m}} {{buy:hoka-clifton-w}}
 
 ## Two things people get wrong
 

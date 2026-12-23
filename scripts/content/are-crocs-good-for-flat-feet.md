@@ -45,7 +45,7 @@ A normal arch insole rarely works in an open clog. It slides, and it lifts your 
 
 If you want a pair anyway, look for a style with a back strap or a closed heel and a more shaped footbed. LiteRide models use a softer foam insole. Avoid platform styles, because extra height makes it easier to tip.
 
-{{buy:crocs-literide-360}}
+{{buy:crocs-inmotion}}
 
 ## Better options for the same jobs
 
