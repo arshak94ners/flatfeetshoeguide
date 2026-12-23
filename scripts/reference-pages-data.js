@@ -1088,7 +1088,7 @@ ${require("./new-pages-en-11").LOCK_LACES_EN}`
         </div>
       </div>
       <div class="article-body">
-        <p>If a step feels uncomfortable, stay at that step for a few more days instead of pushing on. Some people adapt in a week, some take three or four. If your orthotics came from a podiatrist, follow their schedule if it differs.</p>`
+        <p>If a step feels uncomfortable, stay at that step for a few more days instead of pushing on. Some people adapt in a week, some take three or four. If your orthotics came from a podiatrist, follow their schedule if it differs. If it still hurts, see <a href="/guides/why-do-arch-supports-hurt/">why arch supports can hurt flat feet</a>.</p>`
       },
       {
         id: "normal", h2: "What's normal and what isn't",
@@ -1216,7 +1216,7 @@ ${require("./new-pages-en-11").LOCK_LACES_EN}`
           <li><strong>Arch support</strong> controls how your foot moves: it stops the arch collapsing and the foot rolling inward.</li>
           <li><strong>Cushioning</strong> absorbs impact: it softens each landing but doesn't control movement.</li>
         </ul>
-        <p>A thick, soft foam can actually let a flat foot sink and roll inward more, because there's nothing firm to push against.</p>`
+        <p>A thick, soft foam can actually let a flat foot sink and roll inward more, because there's nothing firm to push against. Too much support has its own problems; see <a href="/guides/why-do-arch-supports-hurt/">when arch support hurts</a>.</p>`
       },
       {
         id: "compare", h2: "Side by side",
@@ -1404,7 +1404,7 @@ ${require("./new-pages-en-11").LOCK_LACES_EN}`
         </div>
       </div>
       <div class="article-body">
-        <p>If your job needs safety footwear, choose a model rated for your workplace hazards, then add your own arch support.</p>`
+        <p>If your job needs safety footwear, choose a model rated for your workplace hazards, then add your own arch support. Our <a href="/best-steel-toe-boots-for-flat-feet/">steel and composite toe guide</a> explains what to check.</p>`
       }
     ],
     shop: {

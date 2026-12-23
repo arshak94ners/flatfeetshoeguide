@@ -261,7 +261,7 @@ ${page.sources.map(([href, text]) => `          <li><a href="${href}" rel="noope
 <link rel="stylesheet" href="/assets/css/style.css">
 <title>${page.title}</title>
 <meta name="description" content="${page.description}">
-<link rel="canonical" href="${url}">
+${page.noindex ? '<meta name="robots" content="noindex">\n' : ""}<link rel="canonical" href="${url}">
 
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Flat Feet Shoe Guide">

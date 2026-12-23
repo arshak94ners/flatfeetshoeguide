@@ -867,7 +867,7 @@ const PAGES = [
       },
       {
         id: "timberlandPremium6", bestFor: "Classic style, with comfort tech",
-        blurb: "The classic 6-inch Premium (not the PRO work boot) now includes an anti-fatigue comfort system that Timberland adapted from its PRO line, plus seam-sealed waterproof leather and PrimaLoft insulation. It's a style pick first, so plan to pair it with an arch-support insole.",
+        blurb: "The classic 6-inch Premium (not the PRO work boot) now includes an anti-fatigue comfort system that Timberland adapted from its PRO line, plus seam-sealed waterproof leather and PrimaLoft insulation. It's a style pick first, so plan to pair it with an arch-support insole. Need a safety toe? See <a href=\"/best-steel-toe-boots-for-flat-feet/\">our steel toe boot guide</a>.",
         pros: ["Anti-fatigue comfort system from Timberland PRO", "Seam-sealed waterproof leather", "PrimaLoft insulation", "Wide widths available"],
         cons: ["Stiff leather needs break-in", "Limited built-in arch support", "Heavy compared with a hiker"],
         buyFor: "People who want the iconic boot and will add an insole.",
@@ -886,7 +886,7 @@ const PAGES = [
       },
       {
         id: "winter-tips", h2: "Winter-specific tips",
-        html: `        <p>Cold, icy ground makes people with flat feet tense their feet and shorten their stride, which tires the arch faster. Good traction matters as much as support: a slip-resistant outsole lets you walk normally. Thick winter socks also take up room, so if you're between sizes, size up and use an insole to fill the extra volume.</p>`
+        html: `        <p>Cold, icy ground makes people with flat feet tense their feet and shorten their stride, which tires the arch faster. Good traction matters as much as support: a slip-resistant outsole lets you walk normally. Thick winter socks also take up room, so if you're between sizes, size up and use an insole to fill the extra volume. Ski boots work differently; see <a href="/guides/ski-boots-for-flat-feet/">ski boots for flat feet</a>.</p>`
       }
     ],
     faq: [

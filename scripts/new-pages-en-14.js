@@ -1,8 +1,8 @@
 /*
  * Batch 14 (English), 2026-12-23: size charts for Birkenstock, Crocs, Japanese,
- * EU half and youth sizes, two comparisons, then nine more pages (Brooks Ghost,
+ * EU half and youth sizes, two comparisons, then thirteen more pages (Brooks Ghost,
  * Hoka Clifton, New Balance, Birkenstock, Crocs, Skechers, On, Converse and
- * Vans, soccer cleats). The copy is in scripts/content/*.md;
+ * Vans, soccer cleats, safety boots, arch support pain, the military, ski boots). The copy is in scripts/content/*.md;
  * this file holds the page settings, products and calculators. Research-based:
  * the author has not worn or tested these products.
  *
@@ -64,6 +64,13 @@ const BUY = {
   "nb-442-team-fg": { name: "New Balance 442 V2 Team FG", asin: "B096NBQCX7", img: drawing("court", "sports shoe") },
   "nb-442-turf": { name: "New Balance 442 V2 Team TF (Turf)", asin: "B096N9DVPP", img: drawing("court", "sports shoe") },
   "nb-tekela-team-fg": { name: "New Balance Tekela Team Low Laced FG V5", asin: "B0FXN1Z41X", img: drawing("court", "sports shoe") },
+  // Same link as on /shoe-reviews/timberland-pro-composite-toe-review/.
+  "timberland-pro-composite-toe": { name: "Timberland PRO Composite Toe", href: "https://www.amazon.com/Timberland-PRO-Composite-Waterproof-Black-2024/dp/B0CJZXPYTL?linkCode=ll2&tag=flatfeetshoeg-20&linkId=9b70333a6609624dbac3ae8c3432671a&language=en_US&ref_=as_li_ss_tl", img: drawing("safety", "safety boot") },
+  "keen-flint-2-m": { name: "KEEN Utility Flint 2 Low Steel Toe (Men's)", asin: "B0F49QQ1R6", img: drawing("safety", "safety boot") },
+  "keen-flint-2-w": { name: "KEEN Utility Flint 2 Low Steel Toe (Women's)", asin: "B07VGT5D71", img: drawing("safety", "safety boot") },
+  "belleville-tr501": { name: "Belleville TR501 AMRAP Boot (Men's)", asin: "B08GNX69LH", img: drawing("boot", "boot") },
+  "superfeet-winter-thin": { name: "Superfeet Winter Thin Support", asin: "B0BH581GB1", img: drawing("insole", "insole") },
+  "smartwool-ski-w": { name: "Smartwool Ski Zero Cushion Socks (Women's)", asin: "B0B4F8KP1V", img: drawing("sock", "sock") },
   "powerstep-pinnacle": { name: "PowerStep Pinnacle", asin: "B000KPKMU8", img: drawing("insole", "insole") },
   "powerstep-pinnacle-plus-met": { name: "PowerStep Pinnacle Plus Met", asin: "B00WIY97S2", img: drawing("insole", "insole") },
   "powerstep-original": { name: "PowerStep Original" },
@@ -237,6 +244,36 @@ const DEFS = [
     h1: "Best Soccer Cleats for Flat Feet",
     itemList: ["New Balance 442 V2 Team FG", "New Balance 442 V2 Team TF (Turf)", "New Balance Tekela Team Low Laced FG V5"],
     sources: [["https://www.zappos.com/product/review/9599037", "Zappos: buyer reviews of the 442 V2 Team FG"], ["https://www.zappos.com/product/review/9599039", "Zappos: buyer reviews of the 442 V2 Team TF"], ["https://www.newbalance.com/pd/442-v2-team-fg/MS42FWT2-D-09.html", "New Balance: 442 V2 Team FG"], ["https://www.newbalance.com/pd/tekela-team-low-laced-fg-v5/ST3FV5-50389.html", "New Balance: Tekela Team Low Laced FG V5"]]
+  },
+  {
+    crumbs: [], eyebrow: "Best shoes", path: "best-steel-toe-boots-for-flat-feet", content: "best-steel-toe-boots-for-flat-feet", crumbName: "Best Steel Toe Boots for Flat Feet",
+    title: "Best Steel Toe & Safety Boots for Flat Feet (2027 Guide)",
+    description: "Steel or composite toe boots for flat feet: what to check for arch support, width and orthotics, plus safety-toe picks for concrete and long shifts.",
+    h1: "Best Steel Toe and Safety Boots for Flat Feet",
+    itemList: ["Timberland PRO Composite Toe", "KEEN Utility Flint 2 Low Steel Toe (Men's)", "KEEN Utility Flint 2 Low Steel Toe (Women's)"],
+    sources: [["https://bruntworkwear.com/blogs/the-brunt-blog/best-work-boots-for-flat-feet", "BRUNT: work boots for flat feet"], ["https://www.keenfootwear.com/collections/womens-steel-toe", "KEEN: women's steel toe work shoes"], ["https://www.scheels.com/p/mens-keen-utility-flint-ii-steel-toe-work-shoes/871209-1023268", "Scheels: KEEN Utility Flint II steel toe"]]
+  },
+  {
+    ...GUIDE, path: "guides/why-do-arch-supports-hurt", content: "why-do-arch-supports-hurt", crumbName: "Why Do Arch Supports Hurt?",
+    title: "Why Do Arch Supports Hurt My Flat Feet? 7 Causes & Fixes",
+    description: "Arch supports hurting your flat feet? It may be normal break-in, the wrong height or the wrong shoe. Find your cause by where it hurts, then fix it.",
+    h1: "Why Do Arch Supports Hurt My Flat Feet?",
+    sources: [["https://powerstep.com/blogs/news/solutions-to-common-questions-about-insoles", "PowerStep: common questions about insoles"], ["https://www.sutterhealth.org/health/orthotics", "Sutter Health: why you may need orthotics"], ["https://treadlabs.com/blogs/insoles-reach-your-stride/why-do-insoles-hurt-my-feet", "Tread Labs: why do insoles hurt my feet?"]]
+  },
+  {
+    // On hold: noindex and unlinked until paragraphs 6.18.c.(5), 1.2.e and 2.4.b are read in the official PDF.
+    ...GUIDE, noindex: true, path: "guides/flat-feet-and-the-military", content: "flat-feet-and-the-military", crumbName: "Flat Feet and the Military",
+    title: "Can You Join the Military With Flat Feet? Rules & Boots",
+    description: "Flat feet alone do not automatically keep you out of the US military. See the exact wording of the medical standard, how waivers work, and boot tips.",
+    h1: "Can You Join the Military With Flat Feet?",
+    sources: [["https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/613003_vol1.PDF", "Department of War Instruction 6130.03, Volume 1"], ["https://health.mil/About-MHS/OASDHA/HSPO/Accessions-and-Medical-Standards", "Health.mil: accessions and medical standards"]]
+  },
+  {
+    ...GUIDE, path: "guides/ski-boots-for-flat-feet", content: "ski-boots-for-flat-feet", crumbName: "Ski Boots for Flat Feet",
+    title: "Ski Boots for Flat Feet: Stop the Pain & Choose a Fit",
+    description: "Ski boots hurt flat feet when the foot collapses inside a hard shell. Learn how to choose width, when a footbed helps and what a bootfitter can do.",
+    h1: "Ski Boots for Flat Feet: How to Get a Fit That Doesn't Hurt",
+    sources: [["https://www.skimag.com/gear/foot-411-the-basics/?scope=anon", "SKI Magazine: foot basics"], ["https://www.evo.com/guides/how-to-choose-ski-snowboard-footbeds-insoles", "evo: how to choose footbeds and insoles"], ["https://theskimonster.com/blogs/posts/ski-boot-fitting-why-do-your-ski-boots-hurt", "The Ski Monster: why do your ski boots hurt?"], ["https://superfeet.com/products/winter-thin-support", "Superfeet: Winter Thin Support"]]
   }
 ];
 

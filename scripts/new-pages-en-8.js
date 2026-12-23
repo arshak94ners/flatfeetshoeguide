@@ -96,7 +96,7 @@ ${NOTE}` }
         "<strong>Long shifts on hard floors:</strong> pick the most cushioning and stability, such as the Hoka Bondi SR.",
         "<strong>Wet or greasy floors:</strong> choose a shoe sold as slip-resistant and replace it when the tread wears down.",
         "<strong>Easy on and off:</strong> a slip-on such as the Crocs works, but add an insole if the footbed is flat."
-      ])}${P("See also <a href=\"/best-work-shoes-flat-feet/\">best work shoes for flat feet</a> and <a href=\"/best-shoes-for-nurses-with-flat-feet/\">best shoes for nurses with flat feet</a>.")}
+      ])}${P("See also <a href=\"/best-work-shoes-flat-feet/\">best work shoes for flat feet</a> and <a href=\"/best-shoes-for-nurses-with-flat-feet/\">best shoes for nurses with flat feet</a>. If your job needs a toe cap, see <a href=\"/best-steel-toe-boots-for-flat-feet/\">steel toe picks for flat feet</a>.")}
 ${NOTE}` }
     ],
     shop: { h2: "Check current prices", ids: [["skechersWorkArchFitSr", "Skechers Work Arch Fit SR"], ["hokaBondiSr", "Hoka Bondi SR"], ["keenFlint2", "KEEN Utility Flint II"], ["crocsOnTheClock", "Crocs On-The-Clock Work Slip-On"], ["superfeetBlue", "Superfeet Blue insoles"]], all: ["/best-work-shoes-flat-feet/", "See more work shoes &rarr;"] },

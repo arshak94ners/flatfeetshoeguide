@@ -103,7 +103,12 @@ function runCalculator(formId, fields) {
     if (!html.includes(`<title>${p.title}</title>`) || titles[p.title].length !== 1) fail(p.path, "title missing or not unique");
     if (!html.includes(`<meta name="description" content="${p.description}">`) || descriptions[p.description].length !== 1) fail(p.path, "meta description missing or not unique");
     if (all(html, /<link rel="canonical" href="([^"]*)"/g).join() !== SITE + url) fail(p.path, "wrong canonical");
-    if (!sitemap.includes(`<loc>${SITE}${url}</loc>`)) fail(p.path, "not in sitemap.xml");
+    // A noindex page is on hold: it must stay out of the sitemap and get no links.
+    if (p.noindex) {
+      if (!html.includes('<meta name="robots" content="noindex">')) fail(p.path, "on hold but not noindex");
+      if (sitemap.includes(`<loc>${SITE}${url}</loc>`)) fail(p.path, "on hold but in sitemap.xml");
+      if (inbound[url]) fail(p.path, `on hold but linked from ${inbound[url].join(", ")}`);
+    } else if (!sitemap.includes(`<loc>${SITE}${url}</loc>`)) fail(p.path, "not in sitemap.xml");
     // 2. leftovers from the drafts (the layout markers are the site's own)
     for (const bad of ["{{", "<!--", "VERIFY", "needs_asin", "undefined"]) if (body.includes(bad)) fail(p.path, `contains "${bad}"`);
     // 3. internal links and assets
@@ -123,7 +128,7 @@ function runCalculator(formId, fields) {
       if (/-cc\.webp/.test(src) && !new RegExp(src.split("?")[0].replace(/[.]/g, "\\.") + '[\\s\\S]{0,300}<figcaption>[^\\n]*Photo: [^\\n]*creativecommons\\.org').test(body)) fail(p.path, `photo without a credit: ${src}`);
     }
     // 6. internal links in page content, menus and footers not counted
-    if ((inbound[url] || []).length < 3) fail(p.path, `only ${(inbound[url] || []).length} pages link here`);
+    if (!p.noindex && (inbound[url] || []).length < 3) fail(p.path, `only ${(inbound[url] || []).length} pages link here`);
     // 7. JSON-LD
     for (const block of all(html, /<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
       try {
