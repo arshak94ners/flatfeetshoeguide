@@ -265,7 +265,7 @@ ${kidsTable("big", "en", KIDS_HEAD)}
         html: `        <ul>
           <li><strong>Length to size:</strong> use the <a href="/shoe-size-conversion-chart/">shoe size conversion chart</a>. It covers US, UK, EU and cm. If the label shows only a JP or cm number, use the <a href="/japanese-shoe-size-to-us/">JP to US converter</a>.</li>
           <li><strong>Width to letter:</strong> use the <a href="/shoe-width-chart/">shoe width chart</a>.</li>
-          <li><strong>Children:</strong> use the <a href="/kids-shoe-size-chart/">kids' shoe size chart</a> and add 1 to 1.5 cm of growing room.</li>
+          <li><strong>Children:</strong> use the <a href="/kids-shoe-size-chart/">kids' shoe size chart</a> and add 1 to 1.5 cm of growing room. For the soccer field, see <a href="/best-soccer-cleats-for-flat-feet/">wide and orthotic-friendly cleats</a>.</li>
           <li><strong>Switching between men's and women's:</strong> see the <a href="/womens-to-mens-shoe-size-conversion/">women's to men's conversion</a>.</li>
         </ul>`
       },

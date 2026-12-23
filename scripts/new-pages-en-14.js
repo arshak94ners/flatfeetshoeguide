@@ -1,7 +1,8 @@
 /*
  * Batch 14 (English), 2026-12-23: size charts for Birkenstock, Crocs, Japanese,
- * EU half and youth sizes, two comparisons, then five more pages (Brooks Ghost,
- * Hoka Clifton, New Balance, Birkenstock, Crocs). The copy is in scripts/content/*.md;
+ * EU half and youth sizes, two comparisons, then nine more pages (Brooks Ghost,
+ * Hoka Clifton, New Balance, Birkenstock, Crocs, Skechers, On, Converse and
+ * Vans, soccer cleats). The copy is in scripts/content/*.md;
  * this file holds the page settings, products and calculators. Research-based:
  * the author has not worn or tested these products.
  *
@@ -48,6 +49,21 @@ const BUY = {
   "hoka-clifton-m": { name: "Hoka Clifton 10 (Men's)", asin: "B0D5FNNH7X", img: drawing("running", "running shoe") },
   "hoka-clifton-w": { name: "Hoka Clifton 10 (Women's)", asin: "B0D5FXLFPY", img: drawing("running", "running shoe") },
   "crocs-inmotion": { name: "Crocs InMotion Clog (LiteRide foam)", asin: "B0FPS9SRZ2", img: drawing("stand", "clog") },
+  "skechers-go-walk-m": { name: "Skechers GO WALK Arch Fit 2.0 (Men's)", asin: "B0CH3SNMHM", img: drawing("walk", "walking shoe") },
+  "skechers-go-walk-w": { name: "Skechers GO WALK Arch Fit 2.0 (Women's)", asin: "B0CNPGMK7Z", img: drawing("walk", "walking shoe") },
+  "skechers-arch-fit-m": { name: "Skechers Arch Fit 2.0 Look Ahead (Men's)", asin: "B0CFCBTJQK", img: drawing("walk", "walking shoe") },
+  "skechers-arch-fit-w": { name: "Skechers Arch Fit 2.0 Easy Chic (Women's)", asin: "B0CLYP47RN", img: drawing("walk", "walking shoe") },
+  "skechers-work-relaxed-fit": { name: "Skechers Work Relaxed Fit Cessnock (Men's)", asin: "B07FBRFCRJ", img: drawing("walk", "walking shoe") },
+  "on-cloudrunner-2": { name: "On Cloudrunner 2 (Men's)", asin: "B0DCT1PDCY", img: drawing("running", "running shoe") },
+  "on-cloudflyer-m": { name: "On Cloudflyer 5 (Men's)", asin: "B0CN92FL5N", img: drawing("running", "running shoe") },
+  "on-cloudflyer-w": { name: "On Cloudflyer 5 (Women's)", asin: "B0G6BNVY2T", img: drawing("running", "running shoe") },
+  "on-cloud-6-m": { name: "On Cloud 6 (Men's)", asin: "B0D31T6766", img: drawing("running", "running shoe") },
+  "on-cloud-6-w": { name: "On Cloud 6 (Women's)", asin: "B0D31WHL35", img: drawing("running", "running shoe") },
+  "taos-star": { name: "Taos Star (Women's)", asin: "B0141TMV48", img: drawing("walk", "sneaker") },
+  "superfeet-all-purpose-blue": { name: "Superfeet All-Purpose Support Medium Arch (Blue)", asin: "B0011YC2J6", img: drawing("insole", "insole") },
+  "nb-442-team-fg": { name: "New Balance 442 V2 Team FG", asin: "B096NBQCX7", img: drawing("court", "sports shoe") },
+  "nb-442-turf": { name: "New Balance 442 V2 Team TF (Turf)", asin: "B096N9DVPP", img: drawing("court", "sports shoe") },
+  "nb-tekela-team-fg": { name: "New Balance Tekela Team Low Laced FG V5", asin: "B0FXN1Z41X", img: drawing("court", "sports shoe") },
   "powerstep-pinnacle": { name: "PowerStep Pinnacle", asin: "B000KPKMU8", img: drawing("insole", "insole") },
   "powerstep-pinnacle-plus-met": { name: "PowerStep Pinnacle Plus Met", asin: "B00WIY97S2", img: drawing("insole", "insole") },
   "powerstep-original": { name: "PowerStep Original" },
@@ -192,6 +208,35 @@ const DEFS = [
     description: "Crocs are fine for short wear with flat feet, but podiatrists warn about weak arch support and heel hold. See the best uses, styles and alternatives.",
     h1: "Are Crocs Good for Flat Feet?",
     sources: [["https://www.healthline.com/health/are-crocs-bad-for-your-feet", "Healthline: are Crocs bad for your feet?"], ["https://www.aol.com/im-podiatrist-one-thing-wish-232500022.html", "AOL (Parade): podiatrists on Crocs"], ["https://www.sheknows.com/health-and-wellness/articles/2483921/podiatrists-crocs-foot-pain/", "SheKnows: do podiatrists hate your Crocs?"], ["https://www.npr.org/2024/10/10/nx-s1-5148628/are-crocs-bad-for-kids-feet", "NPR: are Crocs bad for kids' feet?"]]
+  },
+  {
+    ...GUIDE, path: "guides/are-skechers-good-for-flat-feet", content: "are-skechers-good-for-flat-feet", crumbName: "Are Skechers Good for Flat Feet?",
+    title: "Are Skechers Good for Flat Feet? Arch Fit vs Relaxed Fit",
+    description: "Some Skechers suit flat feet and many do not. See what Arch Fit, Relaxed Fit, Wide Fit and Memory Foam really mean, and which line to choose.",
+    h1: "Are Skechers Good for Flat Feet?",
+    sources: [["https://www.skechers.com/stories/the-comfort-lab/skechers-wide-fit-shoes-explained.html", "Skechers: guide to Wide and Extra Wide fits"], ["https://customercare.skechers.com/HelpCenter/s/article/Wide-and-Extra-Wide-Width", "Skechers help center: wide and extra wide"], ["https://www.skechers.com/stories/comfort-technology/arch-fit-explained-all-day-comfort.html", "Skechers: Arch Fit explained"]]
+  },
+  {
+    ...GUIDE, path: "guides/are-on-clouds-good-for-flat-feet", content: "are-on-clouds-good-for-flat-feet", crumbName: "Are On Clouds Good for Flat Feet?",
+    title: "Are On Clouds Good for Flat Feet? Model-by-Model Answer",
+    description: "Are On Cloud shoes good for flat feet? Some are. See how the Cloud 6, Cloudmonster, Cloudrunner and Cloudflyer compare for support, width and use.",
+    h1: "Are On Cloud Shoes Good for Flat Feet?",
+    sources: [["https://www.fleetfeet.com/blog/on-cloudrunner-2-review", "Fleet Feet: On Cloudrunner 2 review"], ["https://runrepeat.com/on-cloudrunner", "RunRepeat: On Cloudrunner"], ["https://runrepeat.com/on-cloudflyer-5", "RunRepeat: On Cloudflyer 5"], ["https://www.on.com/en-us/shop/shoes/cloudrunner", "On: the Cloudrunner"]]
+  },
+  {
+    ...GUIDE, path: "guides/are-converse-and-vans-good-for-flat-feet", content: "are-converse-and-vans-good-for-flat-feet", crumbName: "Are Converse and Vans Good for Flat Feet?",
+    title: "Are Converse and Vans Good for Flat Feet? Fixes & Swaps",
+    description: "Converse and Vans have flat soles and little arch support. See when they are fine for flat feet, which insoles fit, and similar-looking alternatives.",
+    h1: "Are Converse and Vans Good for Flat Feet?",
+    sources: [["https://www.michiganfootdoctors.com/foot-pain-from-converse-shoes/", "Michigan Foot Doctors: foot pain from Converse shoes"], ["https://www.michiganfootdoctors.com/foot-pain-from-vans-shoes/", "Michigan Foot Doctors: foot pain from Vans shoes"], ["https://taosfootwear.com/pages/sneaker-footbed", "Taos: sneaker footbed"]]
+  },
+  {
+    crumbs: [], eyebrow: "Best shoes", path: "best-soccer-cleats-for-flat-feet", content: "best-soccer-cleats-for-flat-feet", crumbName: "Best Soccer Cleats for Flat Feet",
+    title: "Best Soccer Cleats for Flat Feet: Wide & Orthotic-Friendly",
+    description: "How to choose soccer cleats for flat feet: width, removable insoles, stud type and heel hold, plus cleats that come in wide sizes for adults and kids.",
+    h1: "Best Soccer Cleats for Flat Feet",
+    itemList: ["New Balance 442 V2 Team FG", "New Balance 442 V2 Team TF (Turf)", "New Balance Tekela Team Low Laced FG V5"],
+    sources: [["https://www.zappos.com/product/review/9599037", "Zappos: buyer reviews of the 442 V2 Team FG"], ["https://www.zappos.com/product/review/9599039", "Zappos: buyer reviews of the 442 V2 Team TF"], ["https://www.newbalance.com/pd/442-v2-team-fg/MS42FWT2-D-09.html", "New Balance: 442 V2 Team FG"], ["https://www.newbalance.com/pd/tekela-team-low-laced-fg-v5/ST3FV5-50389.html", "New Balance: Tekela Team Low Laced FG V5"]]
   }
 ];
 

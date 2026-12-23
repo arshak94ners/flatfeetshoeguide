@@ -629,7 +629,7 @@ const PAGES = [
     sections: [
       {
         id: "normal-or-not", h2: "Is my child's flat foot normal?",
-        html: `        <p>Most toddlers look flat-footed because of a fat pad under the arch and loose ligaments, and arches typically develop through early childhood. The common pattern is a <strong>flexible flat foot</strong>: the arch disappears when standing but appears when your child stands on tiptoe or sits with their feet hanging. That's usually not a concern.</p>
+        html: `        <p>Most toddlers look flat-footed because of a fat pad under the arch and loose ligaments, and arches typically develop through early childhood. The common pattern is a <strong>flexible flat foot</strong>: the arch disappears when standing but appears when your child stands on tiptoe or sits with their feet hanging. That's usually not a concern. If your child plays soccer, see <a href="/best-soccer-cleats-for-flat-feet/">choosing cleats for kids with flat feet</a>.</p>
         <div class="callout callout-warn">
           <strong>See a pediatrician or podiatrist if:</strong>
           your child has pain in the feet, ankles, or legs; the foot looks flat even on tiptoe (a rigid flat foot); only one foot is affected; they tire much faster than other kids; or they limp. Our <a href="/guides/flat-feet-in-children/">flat feet in children guide</a> explains these signs in more detail.
@@ -710,7 +710,7 @@ const PAGES = [
       {
         id: "why-not-running-shoes", h2: "Why you shouldn't play in running shoes",
         html: `        <p>Running shoes have tall, soft heels and flared bases designed for straight-line motion. On a court, that softness lets the foot roll over the edge of the midsole during a side step, and with flat feet that roll starts from an already-collapsed position. Court shoes are lower, firmer, and reinforced along the sides so the foot stays on top of the platform when you change direction.</p>
-        <p>The outsole matters too: court shoes use flatter, more durable rubber with patterns like herringbone that grip a hard court without catching, while running-shoe lugs can grab and twist an ankle.</p>`
+        <p>The outsole matters too: court shoes use flatter, more durable rubber with patterns like herringbone that grip a hard court without catching, while running-shoe lugs can grab and twist an ankle. For grass and turf, see <a href="/best-soccer-cleats-for-flat-feet/">our soccer cleat picks</a>.</p>`
       },
       {
         id: "what-to-look-for", h2: "What to look for with flat feet",
@@ -961,7 +961,7 @@ const PAGES = [
       },
       {
         id: "insoles", h2: "Why an insole matters most here",
-        html: `        <p>Very few basketball shoes have meaningful arch support, because brands design for court feel and responsiveness. That makes basketball the sport where a supportive aftermarket insole does the most good. Pick the shoe for fit, lockdown, and traction, then add the arch support yourself.</p>`
+        html: `        <p>Very few basketball shoes have meaningful arch support, because brands design for court feel and responsiveness. That makes basketball the sport where a supportive aftermarket insole does the most good. Pick the shoe for fit, lockdown, and traction, then add the arch support yourself. The same goes for <a href="/best-soccer-cleats-for-flat-feet/">cleats for flat-footed soccer players</a>.</p>`
       }
     ],
     faq: [

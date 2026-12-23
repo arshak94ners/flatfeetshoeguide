@@ -232,6 +232,11 @@ function renderPage(page) {
       datePublished: page.date,
       dateModified: page.date
     },
+    ...(page.itemList ? [{
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      itemListElement: page.itemList.map((name, i) => ({ "@type": "ListItem", position: i + 1, name }))
+    }] : []),
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",

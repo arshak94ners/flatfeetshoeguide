@@ -1,7 +1,7 @@
 /*
  * Turns a Markdown page body (scripts/content/*.md) into the page object that
  * scripts/gen-reference-pages.js renders. Supports what those files use:
- * "## " headings, paragraphs, "-" and "1." lists, tables, **bold**, *italic*,
+ * "## " and "### " headings, paragraphs, "-" and "1." lists, tables, **bold**, *italic*,
  * links, and two placeholders on their own line:
  *
  *   {{buy:id}} {{buy:id2}}   buy buttons; a product without an ASIN or link renders nothing
@@ -84,6 +84,7 @@ ${body.map((r) => `              <tr${attr(r)}>${r.map(cell).join("")}</tr>`).jo
     if (/^\{\{buy:/.test(text)) return buttons([...text.matchAll(/\{\{buy:([^}]+)\}\}/g)].map((m) => m[1]));
     const w = text.match(/^\{\{widget:([^}]+)\}\}$/);
     if (w) return widgets[w[1]];
+    if (lines[0].startsWith("### ")) return `        <h3 id="${slug(lines[0].slice(4))}">${inline(lines[0].slice(4))}</h3>`;
     if (lines[0].startsWith("|")) return table(lines, sectionId);
     for (const [re, tag] of [[/^- /, "ul"], [/^\d+\. /, "ol"]]) {
       if (re.test(lines[0])) return `        <${tag}>\n${lines.map((l) => `          <li>${inline(l.replace(re, ""))}</li>`).join("\n")}\n        </${tag}>`;

@@ -125,7 +125,7 @@ const mkVs = (o) => ({
 });
 const fitStd = (extra) => `${P(extra)}\n${P(`Measure both feet and compare with our ${L.size}; leave about a thumb's width in front of the longest toe. If your foot is broad, check the ${L.width} and the width options on the listing. If you add an insole, remove the shoe's own insole first. See the ${L.ins} for options.`)}`;
 const f = (n, m) => ({ q: `Is the ${n} good for flat feet?`, a: m });
-const LIFT_FLAT = `${P("Lifting shoes help flat feet in a different way from running shoes. They do not cushion or guide a stride. They give you two things: a firm sole that does not squash under a heavy bar, and a raised heel that reduces how far your ankle has to bend in a deep squat. Studies on squatting show that soft or unstable surfaces reduce how much force you can produce, which is why lifting shoes are deliberately hard.")}
+const LIFT_FLAT = `${P("Lifting shoes help flat feet in a different way from running shoes. They do not cushion or guide a stride. They give you two things: a firm sole that does not squash under a heavy bar, and a raised heel that reduces how far your ankle has to bend in a deep squat. Studies on squatting show that soft or unstable surfaces reduce how much force you can produce, which is why lifting shoes are deliberately hard. Flat canvas sneakers are a common cheap option; see <a href=\"/guides/are-converse-and-vans-good-for-flat-feet/\">Converse and Vans for flat feet</a>.")}
 ${P(`What they do not do is hold up your arch. Flat feet often go with the knees caving inward on heavy squats, and the shoe alone will not fix that. Two things help: an arch-support insole if the shoe's insole comes out, and strength work for the foot and hips. See our ${L.ex}.`)}`;
 
 const PAGES = [

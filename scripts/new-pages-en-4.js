@@ -625,7 +625,7 @@ const EXTRA = {
       },
       {
         id: "try-safely", h2: "How to try a new brand safely",
-        html: `        <p>Switching brands is where many people run into trouble. Fit and feel differ even between models from the same brand, so treat a new brand as a trial, not a commitment.</p>
+        html: `        <p>Switching brands is where many people run into trouble. Fit and feel differ even between models from the same brand, so treat a new brand as a trial, not a commitment. On is not in this list because most of its shoes are neutral; <a href="/guides/are-on-clouds-good-for-flat-feet/">our On Cloud guide</a> covers the exceptions.</p>
         <ol>
           <li>Buy from a retailer with a clear return policy and keep the tags and packaging until you are sure.</li>
           <li>Try the shoes indoors on a clean floor first, wearing the socks you use for the activity.</li>

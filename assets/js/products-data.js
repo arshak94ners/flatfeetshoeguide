@@ -105,7 +105,7 @@ var FFSG_PRODUCTS = {
     img: "/assets/images/products/skechers-work-relaxed-fit.webp",
     alt: "Skechers Work slip-resistant shoe",
     review: "/shoe-reviews/skechers-work-relaxed-fit-review/",
-    href: "https://www.amazon.com/Shoes-Crews-Everlight-Mens-Slip/dp/B0CXF9DRPP?linkCode=ll2&tag=flatfeetshoeg-20&linkId=af446db8bc8d2bd964d1446ed219c065&language=en_US&ref_=as_li_ss_tl",
+    href: "https://www.amazon.com/dp/B07FBRFCRJ?tag=flatfeetshoeg-20",
     bestFor: "Standing shifts, no safety-toe requirement",
     supportType: "Memory-foam insole, wide base",
     drop: "Standard",
