@@ -16,7 +16,7 @@ const DATE = "2026-12-23";
 // No ASIN or href: the button stays hidden. Add one only for a listing the owner has confirmed.
 const BUY = {
   "birkenstock-arizona": { name: "Birkenstock Arizona", asin: "B000W0GWYQ" },
-  "crocs-classic-clog": { name: "Crocs Classic Clog" },
+  "crocs-classic-clog": { name: "Crocs Classic Clog", asin: "B0014C0LUC" },
   "nb-928": { name: "New Balance 928", asin: "B01MXNYU7O" },
   "nb-1540v4-m": { name: "New Balance 1540v4 (Men's)", asin: "B0CLB9FYZ5" },
   "nb-1540v4-w": { name: "New Balance 1540v4 (Women's)", asin: "B0CLBDXRJG" },
