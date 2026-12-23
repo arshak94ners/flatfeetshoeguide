@@ -66,7 +66,7 @@ const BUY = {
   "nb-tekela-team-fg": { name: "New Balance Tekela Team Low Laced FG V5", asin: "B0FXN1Z41X", img: drawing("court", "sports shoe") },
   // Same link as on /shoe-reviews/timberland-pro-composite-toe-review/.
   "timberland-pro-composite-toe": { name: "Timberland PRO Composite Toe", href: "https://www.amazon.com/Timberland-PRO-Composite-Waterproof-Black-2024/dp/B0CJZXPYTL?linkCode=ll2&tag=flatfeetshoeg-20&linkId=9b70333a6609624dbac3ae8c3432671a&language=en_US&ref_=as_li_ss_tl", img: drawing("safety", "safety boot") },
-  "keen-flint-2-m": { name: "KEEN Utility Flint 2 Low Steel Toe (Men's)", asin: "B0F49QQ1R6", img: drawing("safety", "safety boot") },
+  "keen-flint-2-m": { name: "KEEN Utility Flint 2 Low Steel Toe (Men's)", asin: "B0F45SD515", img: drawing("safety", "safety boot") },
   "keen-flint-2-w": { name: "KEEN Utility Flint 2 Low Steel Toe (Women's)", asin: "B07VGT5D71", img: drawing("safety", "safety boot") },
   "belleville-tr501": { name: "Belleville TR501 AMRAP Boot (Men's)", asin: "B08GNX69LH", img: drawing("boot", "boot") },
   "superfeet-winter-thin": { name: "Superfeet Winter Thin Support", asin: "B0BH581GB1", img: drawing("insole", "insole") },
