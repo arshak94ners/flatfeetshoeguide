@@ -57,6 +57,14 @@ Subtract 1.5. A women's 7 is about a 5.5Y. Women above 8.5 are usually past the 
 
 A teenager in a 7Y can move to a men's 7 or a women's 8.5 at about the same length. The adult shoe may be wider or stiffer, so try both on if you can. For children with low arches, see [best kids' shoes for flat feet](/best-kids-shoes-for-flat-feet/) and [flat feet in children](/guides/flat-feet-in-children/).
 
+## Adult shoes to compare with a youth pair
+
+If you need support rather than a low price, compare the youth version with an adult shoe first. Check that the listing shows your women's size.
+
+{{buy:nb-1540v4-w}} {{buy:brooks-adrenaline-gts}}
+
+See every pick in [best shoes for women with flat feet](/best-shoes-for-flat-feet-women/).
+
 ## Frequently asked questions
 
 **What is a 4Y in women's?**

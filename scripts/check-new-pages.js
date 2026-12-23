@@ -113,7 +113,8 @@ function runCalculator(formId, fields) {
     if (new Set(ids).size !== ids.length) fail(p.path, "duplicate id");
     // 4 and 5. Amazon links and disclosure
     const amazon = (body.match(/<a\b[^>]*>/g) || []).filter((a) => /href="https?:\/\/[^"]*(amazon\.|amzn\.)/.test(a));
-    for (const a of amazon) if (!/\/dp\/[A-Z0-9]{10}\?tag=flatfeetshoeg-20"/.test(a) || !a.includes(REL)) fail(p.path, `bad Amazon link ${a}`);
+    for (const a of amazon) if (!/\/dp\/[A-Z0-9]{10}\?(?:[^"]*&amp;)?tag=flatfeetshoeg-20["&]/.test(a) || !a.includes(REL)) fail(p.path, `bad Amazon link ${a}`);
+    if (!amazon.length) fail(p.path, "no affiliate product link");
     if (amazon.length && body.indexOf('class="disclosure-banner"') === -1) fail(p.path, "buy button without an affiliate disclosure");
     if (amazon.length && body.indexOf('class="disclosure-banner"') > body.indexOf("amazon.com/dp/")) fail(p.path, "disclosure comes after the first buy button");
     // 6. internal links in page content, menus and footers not counted

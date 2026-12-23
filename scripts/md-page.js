@@ -4,7 +4,7 @@
  * "## " headings, paragraphs, "-" and "1." lists, tables, **bold**, *italic*,
  * links, and two placeholders on their own line:
  *
- *   {{buy:id}} {{buy:id2}}   buy buttons; a product without an ASIN renders nothing
+ *   {{buy:id}} {{buy:id2}}   buy buttons; a product without an ASIN or link renders nothing
  *   {{widget:name}}          a calculator from the `widgets` option
  *
  * The first paragraph is the lede. The "Frequently asked questions" section
@@ -15,7 +15,7 @@
 "use strict";
 const fs = require("fs");
 const path = require("path");
-const { NEW_TAB, REL } = require("./shop-components");
+const { NEW_TAB, REL, escAmp } = require("./shop-components");
 const ROOT = path.resolve(__dirname, "..");
 const TAG = "flatfeetshoeg-20";
 
@@ -37,13 +37,13 @@ function mdPage(markdown, { batch, buy = {}, widgets = {}, rowIds = {} }) {
     const items = ids.map((id) => {
       if (!(id in buy)) throw new Error(`Unknown product "${id}"`);
       return buy[id];
-    }).filter((p) => p.asin);
+    }).filter((p) => p.asin || p.href);
     if (!items.length) return "";
     hasBuy = true;
     return `        <div class="grid grid-2" style="margin-block:1.5rem;">
 ${items.map((p) => `          <div class="card">
             <h3>${esc(p.name)}</h3>
-            <a class="btn btn-primary btn-sm" href="https://www.amazon.com/dp/${p.asin}?tag=${TAG}" ${REL}>Check Price on Amazon${NEW_TAB}</a>
+            <a class="btn btn-primary btn-sm" href="${escAmp(p.href || `https://www.amazon.com/dp/${p.asin}?tag=${TAG}`)}" ${REL}>Check Price on Amazon${NEW_TAB}</a>
           </div>`).join("\n")}
         </div>`;
   };

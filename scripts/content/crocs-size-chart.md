@@ -75,6 +75,14 @@ This differs from many sneaker brands, where the gap is 1.5. If you usually conv
 3. Your heel should not hang over the back edge.
 4. Walk ten steps. The heel may lift slightly in a clog, but your toes should stay relaxed.
 
+## Other slip-on options
+
+If the Crocs fit does not work for you, here are two other options. Read the [OOFOS OOahh review](/shoe-reviews/oofos-ooahh-review/), or find your size in the [Birkenstock size chart](/birkenstock-size-chart/).
+
+{{buy:oofos-ooahh}} {{buy:birkenstock-arizona}}
+
+See every pick in [best sandals for flat feet](/best-sandals-for-flat-feet/).
+
 ## Frequently asked questions
 
 **Do Crocs run big?**

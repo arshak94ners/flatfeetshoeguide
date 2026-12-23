@@ -56,6 +56,14 @@ One example: a men's US 8.5 is EU 42 in Nike, ASICS and adidas. A men's US 8 is 
 
 For whole sizes from EU 35 to 50, use the main [EU to US shoe size chart](/shoe-size-conversion-chart/). For sandals and clogs in whole sizes, see the [Birkenstock size chart](/birkenstock-size-chart/).
 
+## Supportive shoes to check in your size
+
+Use the brand's own chart on the listing to match your EU size, then check the width.
+
+{{buy:brooks-adrenaline-gts}} {{buy:hoka-arahi-9-m}} {{buy:nb-1540v4-w}}
+
+See every pick in [best running shoes for flat feet](/best-running-shoes-flat-feet/).
+
 ## Frequently asked questions
 
 **What is EU 37.5 in US women's?**

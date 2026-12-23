@@ -62,6 +62,14 @@ Before you order:
 
 [How to measure your feet](/guides/how-to-measure-your-feet/) has the full method. If you already know your length, use the [foot length to shoe size tool](/foot-length-to-shoe-size/).
 
+## Supportive shoes to check in your US size
+
+Once you know your US size, check that the listing has it in your width.
+
+{{buy:brooks-adrenaline-gts}} {{buy:hoka-arahi-9-m}} {{buy:nb-928}}
+
+See every pick in [best shoes for flat feet](/best-shoes-for-flat-feet/).
+
 ## Frequently asked questions
 
 **What is Japanese size 25 in US?**
