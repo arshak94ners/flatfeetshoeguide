@@ -86,7 +86,7 @@ ${NOTE("this page is based on the maker's listed features, not on wearing the sh
       {
         id: "why", h2: "Why people with flat feet look at the 990",
         html: `${P("The 990 line is a stable, cushioned sneaker with a firm heel and a supportive midsole. The feature that matters most for flat feet is the width range: New Balance offers the 990 from narrow to extra wide, so you can fit the shoe to your foot rather than squeezing into a standard width. Flat feet are often broader because the arch has dropped and the foot spreads out.")}
-${P("Read our full <a href=\"/shoe-reviews/new-balance-990-review/\">New Balance 990 review</a> for how it performs, or the comparison with the <a href=\"/compare/\">928 and other shoes</a>.")}`
+${P("Read our full <a href=\"/shoe-reviews/new-balance-990-review/\">New Balance 990 review</a> for how it performs, or the comparison with the <a href=\"/compare/\">928 and other shoes</a>. Not set on the 990? <a href=\"/best-new-balance-shoes-for-flat-feet/\">Our New Balance guide for flat feet</a> covers nine models.")}`
       },
       {
         id: "width", h2: "How to choose the width",

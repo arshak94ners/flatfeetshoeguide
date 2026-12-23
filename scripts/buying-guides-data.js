@@ -460,7 +460,7 @@ const PAGES = [
     picks: [
       {
         id: "danskoProfessional", bestFor: "Classic nursing clog",
-        blurb: "There's a reason you see Dansko Professionals on every hospital ward. The clog has a contoured footbed, a firm inner frame that keeps the foot stable, and a rocker bottom that rolls you forward so your arches and calves do less work over a long shift. It's one of the most-rated work shoes on Amazon.",
+        blurb: "There's a reason you see Dansko Professionals on every hospital ward. The clog has a contoured footbed, a firm inner frame that keeps the foot stable, and a rocker bottom that rolls you forward so your arches and calves do less work over a long shift. It's one of the most-rated work shoes on Amazon. Foam clogs are softer but hold the heel less; see <a href=\"/guides/are-crocs-good-for-flat-feet/\">Crocs and flat feet on long shifts</a>.",
         pros: ["Contoured footbed with firm, stable base", "Rocker bottom reduces fatigue over long shifts", "Leather upper wipes clean", "Enormous base of buyer feedback from healthcare workers"],
         cons: ["Stiff and heavy compared with sneakers", "Open back means less heel lockdown", "European sizing; fit is personal, so check the size guide", "Rocker sole takes a few days to get used to"],
         buyFor: "Nurses who stand more than they walk and want a durable, easy-clean shoe.",
@@ -567,7 +567,7 @@ const PAGES = [
       },
       {
         id: "haflingerGrizzly", bestFor: "Best natural-material clog",
-        blurb: "Haflinger's boiled-wool clogs have a cork-latex footbed that molds to your foot over time, with a contoured heel seat, so the support becomes yours, a little like a Birkenstock for the house. Wool keeps feet warm in winter and wicks moisture year-round.",
+        blurb: "Haflinger's boiled-wool clogs have a cork-latex footbed that molds to your foot over time, with a contoured heel seat, so the support becomes yours, a little like a Birkenstock for the house. Wool keeps feet warm in winter and wicks moisture year-round. Foam clogs are a different story; see <a href=\"/guides/are-crocs-good-for-flat-feet/\">what podiatrists say about Crocs</a>.",
         pros: ["Cork-latex footbed molds to your arch", "Contoured heel seat", "Boiled wool is warm and breathable", "Slip-resistant rubber sole for indoor and outdoor use"],
         cons: ["Firm at first while the footbed molds", "European sizing; measure before you order", "Open back"],
         buyFor: "Anyone who likes cork footbeds and natural materials.",

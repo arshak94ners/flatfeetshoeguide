@@ -45,7 +45,7 @@ ${NOTE("I'm describing both sandals from what the brands say about them, and I h
       },
       {
         id: "support", h2: "How each one supports a flat foot",
-        html: `        <p>The <strong>Arizona</strong> relies on its footbed: a raised arch area, a deep heel cup and a firm base. Two straps let you tighten it across the forefoot and instep so the foot stays seated on the arch instead of sliding forward. Many people with flat feet find the contour pushy at first, so give it time before judging. A very high, rigid arch can also feel uncomfortable on a flexible, fully collapsed foot.</p>
+        html: `        <p>The <strong>Arizona</strong> relies on its footbed: a raised arch area, a deep heel cup and a firm base. Two straps let you tighten it across the forefoot and instep so the foot stays seated on the arch instead of sliding forward. Many people with flat feet find the contour pushy at first, so give it time before judging. A very high, rigid arch can also feel uncomfortable on a flexible, fully collapsed foot. <a href="/guides/are-birkenstocks-good-for-flat-feet/">Our Birkenstock guide for flat feet</a> has a quick check for your foot type.</p>
         <p>The <strong>Tide II</strong> is built around a toe post. That style keeps the foot in place by gripping with the toes, which some people find tiring and some with big-toe or forefoot pain avoid altogether. The footbed has arch support and a heel cup, which makes it a step up from a flat flip-flop. It is generally less structured than the Arizona.</p>
         <p>If you aren't sure whether you need a firmer or gentler arch, our <a href="/guides/arch-support-vs-cushioning/">arch support vs. cushioning</a> guide explains the trade-off.</p>`
       },
@@ -292,7 +292,7 @@ ${NOTE("these sandals are described from the manufacturers' information, and I h
       },
       {
         id: "what", h2: "What recovery footwear should do",
-        html: `        <p>Recovery sandals are for the hours when you are not exercising. A flat foot still needs some arch contour and a bit of heel hold when relaxed, otherwise the arch can tire. Softer foam helps after hard impact, but a very soft slide with no shape can leave the arch with nothing to rest on.</p>
+        html: `        <p>Recovery sandals are for the hours when you are not exercising. A flat foot still needs some arch contour and a bit of heel hold when relaxed, otherwise the arch can tire. Softer foam helps after hard impact, but a very soft slide with no shape can leave the arch with nothing to rest on. That is also the usual worry with <a href="/guides/are-crocs-good-for-flat-feet/">Crocs for flat feet</a>.</p>
         <p>Look for a contoured footbed, a heel that is not flat, a slide or strap that actually holds your foot, and enough width. For the trade-off between soft and supportive, read <a href="/guides/arch-support-vs-cushioning/">arch support vs. cushioning</a>.</p>`
       },
       {
@@ -376,7 +376,7 @@ ${NOTE("I've only worn Brooks. The other brands are described from their own inf
         <h3>Saucony</h3>
         <p>The Hurricane 25 is cushioned stability with medial support, and the <a href="/shoe-reviews/saucony-guide-review/">Guide</a> is the lighter option. See <a href="/comparisons/asics-gt-2000-14-vs-saucony-hurricane-25/">GT-2000 14 vs. Hurricane 25</a>.</p>
         <h3>New Balance</h3>
-        <p>Traditional medial-post stability, as in the 860 v14, with Fresh Foam X cushioning. New Balance often offers several widths. See the <a href="/shoe-reviews/new-balance-928-review/">928</a> and <a href="/shoe-reviews/new-balance-990-review/">990</a> reviews, and <a href="/comparisons/new-balance-860-v14-vs-brooks-adrenaline-gts/">860 v14 vs. Adrenaline GTS</a>.</p>
+        <p>Traditional medial-post stability, as in the 860 v14, with Fresh Foam X cushioning. New Balance often offers several widths. See the <a href="/shoe-reviews/new-balance-928-review/">928</a> and <a href="/shoe-reviews/new-balance-990-review/">990</a> reviews, and <a href="/comparisons/new-balance-860-v14-vs-brooks-adrenaline-gts/">860 v14 vs. Adrenaline GTS</a>. For the whole range, see <a href="/best-new-balance-shoes-for-flat-feet/">which New Balance models suit flat feet</a>.</p>
         <h3>Mizuno</h3>
         <p>The Wave Inspire 22 uses a Wave plate for stability and a firmer, springier feel. See <a href="/comparisons/mizuno-wave-inspire-22-vs-asics-gt-2000-14/">Wave Inspire 22 vs. GT-2000 14</a>.</p>`
       },

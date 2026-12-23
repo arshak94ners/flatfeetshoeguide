@@ -553,7 +553,7 @@ ${kidsTable("big", "en", KIDS_HEAD)}
       {
         id: "why", h2: "Why basic flip-flops are hard on flat feet",
         html: `        <ul>
-          <li><strong>No arch support.</strong> A flat foam sole lets a low arch collapse fully with every step, which strains the plantar fascia and the posterior tibial tendon.</li>
+          <li><strong>No arch support.</strong> A flat foam sole lets a low arch collapse fully with every step, which strains the plantar fascia and the posterior tibial tendon. Foam clogs raise the same question: <a href="/guides/are-crocs-good-for-flat-feet/">are Crocs good for flat feet?</a></li>
           <li><strong>No heel control.</strong> There's nothing to stop the heel rolling inward, so overpronation goes unchecked.</li>
           <li><strong>Toe gripping.</strong> To keep a thong on, your toes claw with every step. Over a day, that tires the small foot muscles and can irritate the forefoot.</li>
           <li><strong>A changed walking pattern.</strong> Gait studies of flip-flop wearers have found shorter strides and altered ankle motion compared with regular shoes.</li>
@@ -563,7 +563,7 @@ ${kidsTable("big", "en", KIDS_HEAD)}
       {
         id: "look-for", h2: "What a supportive flip-flop or slide needs",
         html: `        <ul>
-          <li><strong>A contoured footbed</strong> with a visible arch, not a flat slab. Press the middle: it should feel firm.</li>
+          <li><strong>A contoured footbed</strong> with a visible arch, not a flat slab. Press the middle: it should feel firm. <a href="/guides/are-birkenstocks-good-for-flat-feet/">Birkenstock footbeds and flat feet</a> covers a well-known example.</li>
           <li><strong>A deep heel cup</strong> that cradles the heel and limits inward roll.</li>
           <li><strong>A sole that resists twisting.</strong> Hold the heel and toe and wring it like a towel. A good one barely twists.</li>
           <li><strong>A sole that bends only at the toes,</strong> not in the middle.</li>
@@ -1371,7 +1371,7 @@ ${require("./new-pages-en-11").LOCK_LACES_EN}`
       {
         id: "tips", h2: "10 ways to make long shifts easier",
         html: `        <ol>
-          <li><strong>Wear shoes built for standing.</strong> A firm heel counter, wide stable base, cushioning and a removable insole. See <a href="/best-shoes-for-nurses-with-flat-feet/">shoes for nurses and standing all day</a> and <a href="/best-work-shoes-flat-feet/">work shoes</a>.</li>
+          <li><strong>Wear shoes built for standing.</strong> A firm heel counter, wide stable base, cushioning and a removable insole. See <a href="/best-shoes-for-nurses-with-flat-feet/">shoes for nurses and standing all day</a> and <a href="/best-work-shoes-flat-feet/">work shoes</a>. If you are looking at Hoka, <a href="/comparisons/hoka-bondi-vs-hoka-clifton/">Bondi or Clifton</a> covers hard floors.</li>
           <li><strong>Add arch support.</strong> A semi-rigid insole like the <a href="/shoe-reviews/powerstep-pinnacle-review/">Powerstep Pinnacle</a> keeps the arch from sinking through the shift.</li>
           <li><strong>Rotate two pairs.</strong> Foam recovers between wears. See <a href="/guides/shoe-lifespan-and-rotation/">shoe rotation</a>.</li>
           <li><strong>Stand on an anti-fatigue mat</strong> where you can. CCOHS notes mats reduce fatigue on hard floors, but work best with good footwear, not instead of it.</li>

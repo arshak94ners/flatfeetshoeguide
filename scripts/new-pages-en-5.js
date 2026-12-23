@@ -505,7 +505,7 @@ ${UL([
           "you get shin, knee or arch pain after activity, or",
           "you run higher mileage."
         ])}
-${P("If none of those apply, try a neutral shoe or an insole first. Our <a href=\"/guides/flat-feet-shoe-quiz/\">flat feet shoe quiz</a> and <a href=\"/shoe-finder/\">Shoe Finder</a> can help, and <a href=\"/guides/stability-vs-neutral-vs-motion-control/\">stability vs. neutral vs. motion control</a> explains the choice. Keep in mind that research on whether stability shoes prevent injuries is mixed, so comfort matters most: the best shoe is one that feels good on your foot.")}`
+${P("If none of those apply, try a neutral shoe or an insole first. Our <a href=\"/guides/flat-feet-shoe-quiz/\">flat feet shoe quiz</a> and <a href=\"/shoe-finder/\">Shoe Finder</a> can help, and <a href=\"/guides/stability-vs-neutral-vs-motion-control/\">stability vs. neutral vs. motion control</a> explains the choice. Keep in mind that research on whether stability shoes prevent injuries is mixed, so comfort matters most: the best shoe is one that feels good on your foot. For one brand's neutral and guided shoes side by side, see <a href=\"/comparisons/brooks-ghost-vs-brooks-adrenaline-gts/\">Brooks Ghost vs. Adrenaline GTS</a>.")}`
       },
       {
         id: "myths", h2: "Common myths about guide and stability shoes",

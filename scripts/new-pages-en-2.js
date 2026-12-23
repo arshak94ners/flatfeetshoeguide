@@ -181,7 +181,7 @@ const PAGES = [
           ["Want the softest landing", "<strong>Hoka Gaviota 5</strong>"],
           ["Are in-between and unsure", "Try the Arahi first; step up if you need more"]
         ])}
-        <p>If you want a neutral, more cushioned shoe instead, the <a href="/shoe-reviews/hoka-bondi-review/">Hoka Bondi</a> is the usual starting point. For more help choosing, try the <a href="/shoe-finder/">shoe finder</a>, or read about <a href="/guides/running-with-flat-feet/">running with flat feet</a>. The <a href="/guides/is-hoka-arahi-9-good-for-flat-feet/">is the Arahi 9 good for flat feet?</a> guide covers the lighter model in more depth.</p>`
+        <p>If you want a neutral, more cushioned shoe instead, the <a href="/shoe-reviews/hoka-bondi-review/">Hoka Bondi</a> is the usual starting point. For more help choosing, try the <a href="/shoe-finder/">shoe finder</a>, or read about <a href="/guides/running-with-flat-feet/">running with flat feet</a>. The <a href="/guides/is-hoka-arahi-9-good-for-flat-feet/">is the Arahi 9 good for flat feet?</a> guide covers the lighter model in more depth. For Hoka's neutral pair, read <a href="/comparisons/hoka-bondi-vs-hoka-clifton/">Hoka Bondi vs. Hoka Clifton</a>.</p>`
       },
       {
         id: "use-cases", h2: "Use-case breakdown",

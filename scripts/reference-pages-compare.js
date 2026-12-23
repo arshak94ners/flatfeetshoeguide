@@ -44,7 +44,7 @@ ${SCORES_NOTE}`
       {
         id: "support", h2: "Support: wide base vs. GuideRails",
         html: `        <p>The <strong>Adrenaline GTS</strong> uses Brooks' GuideRails system, which limits excess inward roll without a stiff, obviously corrective feel. That's what makes it the better choice for overpronation. Over four months of wear, its support held up longer than its cushioning did.</p>
-        <p>The <strong>Bondi</strong> doesn't have dedicated stability features. Its stability comes from a very wide platform under a tall stack of foam, which keeps it from wobbling. That's enough for many people with flat feet, but it's softer, less targeted support than the Adrenaline.</p>`
+        <p>The <strong>Bondi</strong> doesn't have dedicated stability features. Its stability comes from a very wide platform under a tall stack of foam, which keeps it from wobbling. That's enough for many people with flat feet, but it's softer, less targeted support than the Adrenaline. The Clifton is neutral too; see <a href="/comparisons/hoka-bondi-vs-hoka-clifton/">how the Bondi and Clifton differ</a>.</p>`
       },
       {
         id: "cushioning", h2: "Cushioning and feel",

@@ -8,8 +8,6 @@ const DATE = "2026-12-12";
 const P = (s) => `        <p>${s}</p>`;
 const UL = (items) => `        <ul>\n${items.map((i) => `          <li>${i}</li>`).join("\n")}\n        </ul>`;
 const NOTE = "        <p class=\"muted\">Research-based: this list is built from the makers' descriptions and general fit patterns, and the shoes were not wear-tested by the author. Models and colors change each year, so check the current listing for widths, sizes and materials.</p>";
-// For pages that still have a product with search:true.
-const NOTE_SEARCH = NOTE.replace("</p>", " Some buttons open an Amazon search for the model, so pick the exact version you want there.</p>");
 const mk = (o) => ({ lang: "en", crumbs: [{ name: "Guides", path: "guides/" }], date: DATE, ...o });
 
 const PAGES = [
@@ -99,7 +97,7 @@ ${NOTE}` }
         "<strong>Wet or greasy floors:</strong> choose a shoe sold as slip-resistant and replace it when the tread wears down.",
         "<strong>Easy on and off:</strong> a slip-on such as the Crocs works, but add an insole if the footbed is flat."
       ])}${P("See also <a href=\"/best-work-shoes-flat-feet/\">best work shoes for flat feet</a> and <a href=\"/best-shoes-for-nurses-with-flat-feet/\">best shoes for nurses with flat feet</a>.")}
-${NOTE_SEARCH}` }
+${NOTE}` }
     ],
     shop: { h2: "Check current prices", ids: [["skechersWorkArchFitSr", "Skechers Work Arch Fit SR"], ["hokaBondiSr", "Hoka Bondi SR"], ["keenFlint2", "KEEN Utility Flint II"], ["crocsOnTheClock", "Crocs On-The-Clock Work Slip-On"], ["superfeetBlue", "Superfeet Blue insoles"]], all: ["/best-work-shoes-flat-feet/", "See more work shoes &rarr;"] },
     faq: [
@@ -188,7 +186,7 @@ ${NOTE}` }
         "<strong>Balega Hidden Comfort:</strong> low-cut socks with cushioning and a snug heel.",
         "<strong>Thorlo Experia:</strong> cushioned socks with padding in high-pressure spots."
       ])}${P("More in <a href=\"/best-compression-socks-for-flat-feet/\">best socks for flat feet</a>.")}
-${NOTE_SEARCH}` }
+${NOTE}` }
     ],
     shop: { h2: "Check current prices", ids: [["spencoTotalSupportMax", "Spenco Total Support Max"], ["drScholls", "Dr. Scholl's PF Orthotics"], ["currexRunPro", "Currex RunPro"], ["protalusM100", "Protalus M100"], ["treadLabsPace", "Tread Labs Pace"], ["proStretchPlus", "ProStretch Plus"], ["triggerPointMb1", "TriggerPoint MB1"], ["balegaHiddenComfort", "Balega Hidden Comfort"]], all: ["/best-insoles-for-flat-feet/", "See more insoles &rarr;"] },
     faq: [

@@ -514,7 +514,7 @@ const PAGES = [
       },
       {
         id: "vs", h2: "Compared with the usual alternatives",
-        html: `        <p>The <a href="/comparisons/new-balance-860-v14-vs-brooks-adrenaline-gts/">860 v14 vs. Brooks Adrenaline GTS</a> comparison covers the closest rival: the Adrenaline's GuideRails guide the foot more actively, while the 860's medial post is more traditional. For a different brand's take, the <a href="/comparisons/asics-gt-2000-14-vs-saucony-hurricane-25/">ASICS GT-2000 14 and Saucony Hurricane 25</a> are worth considering. For an everyday sneaker rather than a running-style shoe, the <a href="/shoe-reviews/new-balance-990-review/">New Balance 990</a> is a firmer, premium alternative.</p>`
+        html: `        <p>The <a href="/comparisons/new-balance-860-v14-vs-brooks-adrenaline-gts/">860 v14 vs. Brooks Adrenaline GTS</a> comparison covers the closest rival: the Adrenaline's GuideRails guide the foot more actively, while the 860's medial post is more traditional. For a different brand's take, the <a href="/comparisons/asics-gt-2000-14-vs-saucony-hurricane-25/">ASICS GT-2000 14 and Saucony Hurricane 25</a> are worth considering. For an everyday sneaker rather than a running-style shoe, the <a href="/shoe-reviews/new-balance-990-review/">New Balance 990</a> is a firmer, premium alternative. <a href="/best-new-balance-shoes-for-flat-feet/">More New Balance shoes for flat feet</a> covers the rest of the range.</p>`
       }
     ],
     more: [

@@ -1,6 +1,7 @@
 /*
  * Batch 14 (English), 2026-12-23: size charts for Birkenstock, Crocs, Japanese,
- * EU half and youth sizes, plus two comparisons. The copy is in scripts/content/*.md;
+ * EU half and youth sizes, two comparisons, then five more pages (Brooks Ghost,
+ * Hoka Clifton, New Balance, Birkenstock, Crocs). The copy is in scripts/content/*.md;
  * this file holds the page settings, products and calculators. Research-based:
  * the author has not worn or tested these products.
  *
@@ -35,6 +36,16 @@ const BUY = {
   "hoka-arahi-9-m": { name: "Hoka Arahi 9 (Men's)", asin: "B0FXFJYJBH", img: drawing("running", "running shoe") },
   // Same link as on /shoe-reviews/oofos-ooahh-review/.
   "oofos-ooahh": { name: "OOFOS OOahh", href: "https://www.amazon.com/OOFOS-Unisex-Ooahh-Slide-Sandal/dp/B00BRC4L14?linkCode=ll2&tag=flatfeetshoeg-20&linkId=1a9d9cebda9ba05c16969a587b084c31&language=en_US&ref_=as_li_ss_tl", img: drawing("sandal", "sandal") },
+  "birkenstock-boston": { name: "Birkenstock Boston", asin: "B000JIICQM", img: drawing("slipper", "clog") },
+  "hoka-gaviota-5-m": { name: "Hoka Gaviota 5 (Men's)", asin: "B0FWT71W84", img: drawing("running", "running shoe") },
+  "hoka-gaviota-5-w": { name: "Hoka Gaviota 5 (Women's)", asin: "B0HS8ZSM7G", img: drawing("running", "running shoe") },
+  "hoka-ora-slide-3": { name: "Hoka Ora Recovery Slide 3", asin: "B0BLHFG13H", img: drawing("sandal", "sandal") },
+  // Same link as on /shoe-reviews/hoka-bondi-review/.
+  "hoka-bondi": { name: "Hoka Bondi", href: "https://www.amazon.com/Hoka-Bondi-Sneaker-Black-White/dp/B0D5GCZYVJ?linkCode=ll2&tag=flatfeetshoeg-20&linkId=154e623ea0a5e8ea2442f31050983005&language=en_US&ref_=as_li_ss_tl", img: drawing("running", "running shoe") },
+  "nb-860v14-m": { name: "New Balance 860 v14 (Men's)", asin: "B0DJV4KJRB", img: drawing("running", "running shoe") },
+  "brooks-ghost": { name: "Brooks Ghost" },
+  "hoka-clifton": { name: "Hoka Clifton" },
+  "crocs-literide-360": { name: "Crocs LiteRide 360 Clog" },
   "powerstep-pinnacle": { name: "PowerStep Pinnacle", asin: "B000KPKMU8", img: drawing("insole", "insole") },
   "powerstep-pinnacle-plus-met": { name: "PowerStep Pinnacle Plus Met", asin: "B00WIY97S2", img: drawing("insole", "insole") },
   "powerstep-original": { name: "PowerStep Original" },
@@ -87,6 +98,8 @@ const ROW_IDS = { "eu-half-sizes-to-us-chart": euId, "adidas-sizes-with-thirds-4
 
 const TOOL = { crumbs: [{ name: "Shoe Size Chart", path: "shoe-size-conversion-chart/" }], eyebrow: "Sizing tool" };
 const VS = { crumbs: [{ name: "Comparisons", path: "comparisons/" }], eyebrow: "Comparison" };
+const GUIDE = { crumbs: [{ name: "Guides", path: "guides/" }], eyebrow: "Guide" };
+const RT = "https://www.rtings.com/running-shoes/tools/compare/";
 const SCRIPT = "/assets/js/size-tools.js";
 const NIKE = [["https://www.nike.com/bg/size-fit/mens-footwear", "Nike: men's footwear size chart"], ["https://www.nike.com/bg/size-fit/womens-footwear", "Nike: women's footwear size chart"]];
 const ADIDAS = ["https://www.marathonsports.com/size-guide/25801", "Marathon Sports: adidas shoe size chart"];
@@ -142,6 +155,41 @@ const DEFS = [
     description: "PowerStep Original vs Pinnacle: same arch shape, different thickness. See which insole fits tight shoes, sneakers, wide feet and flat feet.",
     h1: "PowerStep Original vs Pinnacle for Flat Feet",
     sources: [["https://powerstep.com/products/original-insoles", "PowerStep: Original insoles"], ["https://powerstep.com/products/pinnacle-insoles", "PowerStep: Pinnacle insoles"], ["https://powerstep.com/products/pinnacle-plus-met-insoles", "PowerStep: Pinnacle Plus Met insoles"], ["https://powerstep.com/blogs/news/solutions-to-common-questions-about-insoles", "PowerStep: solutions to common questions about insoles"]]
+  },
+  {
+    ...VS, path: "comparisons/brooks-ghost-vs-brooks-adrenaline-gts", content: "brooks-ghost-vs-adrenaline-gts", crumbName: "Brooks Ghost vs. Adrenaline GTS",
+    title: "Brooks Ghost vs Adrenaline GTS for Flat Feet: Which One?",
+    description: "Brooks Ghost vs Adrenaline GTS for flat feet: the GuideRails difference, heel drop, weight and widths, and a quick test to see which one you need.",
+    h1: "Brooks Ghost vs Brooks Adrenaline GTS for Flat Feet",
+    sources: [["https://www.brooksrunning.com/en_us/blog/gear-stories/adrenaline-ghost-comparison.html", "Brooks: Adrenaline GTS and Ghost compared"], ["https://www.brooksrunning.com/en_us/mens/shoes/road-running-shoes/adrenaline-gts-26/110509.html", "Brooks: Adrenaline GTS 26"], ["https://www.brooksrunning.com/en_us/featured/shoes-in-widths/", "Brooks: shoes available in widths"], [RT + "brooks-ghost-17-vs-brooks-adrenaline-gts-25/81057/115172", "RTINGS: Ghost 17 vs. Adrenaline GTS 25"], [RT + "brooks-ghost-18-vs-brooks-adrenaline-gts-25/123434/115172", "RTINGS: Ghost 18 vs. Adrenaline GTS 25"], [RT + "brooks-adrenaline-gts-26-vs-brooks-adrenaline-gts-25/157240/115172", "RTINGS: Adrenaline GTS 26 vs. GTS 25"]]
+  },
+  {
+    ...VS, path: "comparisons/hoka-bondi-vs-hoka-clifton", content: "hoka-bondi-vs-clifton", crumbName: "Hoka Bondi vs. Hoka Clifton",
+    title: "Hoka Bondi vs Clifton for Flat Feet: Honest Comparison",
+    description: "Hoka Bondi vs Clifton for flat feet: weight, drop and stability compared. Neither is a stability shoe, so see when to choose the Arahi or Gaviota.",
+    h1: "Hoka Bondi vs Hoka Clifton for Flat Feet",
+    sources: [[RT + "hoka-bondi-9-hoka-clifton-10/81068/81070", "RTINGS: Bondi 9 vs. Clifton 10"], [RT + "hoka-clifton-9-vs-hoka-clifton-10/56768/81070", "RTINGS: Clifton 9 vs. Clifton 10"], ["https://www.fleetfeet.com/blog/hoka-bondi-versus-hoka-clifton", "Fleet Feet: Hoka Bondi versus Hoka Clifton"]]
+  },
+  {
+    crumbs: [], eyebrow: "Brand guide", path: "best-new-balance-shoes-for-flat-feet", content: "new-balance-for-flat-feet", crumbName: "New Balance Shoes for Flat Feet",
+    title: "Best New Balance Shoes for Flat Feet: 860, 928, 1540 & 574",
+    description: "Which New Balance shoes work for flat feet? A clear yes, maybe or no for the 860, 928, 1540, 880, 1080, 990, 574, 9060 and 530, with width advice.",
+    h1: "New Balance Shoes for Flat Feet: Which Numbers Work?",
+    sources: [["https://www.newbalance.co.uk/running-advice/equipment/guides/best-running-shoes-for-flat-feet/", "New Balance: best running shoes for flat feet"], ["https://www.newbalance.com/faqs/product-sizing/", "New Balance: product sizing"], ["https://www.newbalance.com/pd/928v3/MW928BR3-B-12.html", "New Balance: 928v3"], ["https://www.fleetfeet.com/blog/new-balance-880-versus-new-balance-860", "Fleet Feet: New Balance 880 versus 860"]]
+  },
+  {
+    ...GUIDE, path: "guides/are-birkenstocks-good-for-flat-feet", content: "are-birkenstocks-good-for-flat-feet", crumbName: "Are Birkenstocks Good for Flat Feet?",
+    title: "Are Birkenstocks Good for Flat Feet? Yes, With 2 Limits",
+    description: "Birkenstocks can suit flexible flat feet because the footbed has a firm arch and deep heel cup. See who should avoid them and which styles to try.",
+    h1: "Are Birkenstocks Good for Flat Feet?",
+    sources: [["https://www.today.com/shop/best-birkenstocks-t262601", "TODAY: podiatrist comments on Birkenstocks"], ["https://www.michiganfootdoctors.com/birkenstocks-for-flat-feet-podiatrist/", "Michigan Foot Doctors: Birkenstocks for flat feet"], ["https://www.birkenstock.com/us/us-service-fittingguide.html", "Birkenstock: fit and size guide"], ["https://www.birkenstock.com/gb/blog/birkenstock-soft-footbed-vs-regular/", "Birkenstock: soft footbed vs. regular footbed"]]
+  },
+  {
+    ...GUIDE, path: "guides/are-crocs-good-for-flat-feet", content: "are-crocs-good-for-flat-feet", crumbName: "Are Crocs Good for Flat Feet?",
+    title: "Are Crocs Good for Flat Feet? What Podiatrists Say",
+    description: "Crocs are fine for short wear with flat feet, but podiatrists warn about weak arch support and heel hold. See the best uses, styles and alternatives.",
+    h1: "Are Crocs Good for Flat Feet?",
+    sources: [["https://www.healthline.com/health/are-crocs-bad-for-your-feet", "Healthline: are Crocs bad for your feet?"], ["https://www.aol.com/im-podiatrist-one-thing-wish-232500022.html", "AOL (Parade): podiatrists on Crocs"], ["https://www.sheknows.com/health-and-wellness/articles/2483921/podiatrists-crocs-foot-pain/", "SheKnows: do podiatrists hate your Crocs?"], ["https://www.npr.org/2024/10/10/nx-s1-5148628/are-crocs-bad-for-kids-feet", "NPR: are Crocs bad for kids' feet?"]]
   }
 ];
 
