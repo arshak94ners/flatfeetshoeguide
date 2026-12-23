@@ -137,7 +137,7 @@ How it works: each page has three marked regions (`<!-- layout:head -->`, `<!-- 
 Menu links are written without a language prefix (`best-running-shoes-flat-feet/`). For each language the build links to the translated page if it exists and falls back to English otherwise; a link to a page that doesn't exist yet is skipped with a warning. The build also keeps these in sync automatically:
 
 - **hreflang tags:** listed only for translations that actually exist (never pointing at a redirect).
-- **sitemap.xml:** regenerated from the real pages, with `<lastmod>` taken from git history.
+- **sitemap.xml:** regenerated from the real pages. `<lastmod>` is the date a page's own content last changed, tracked in `scripts/lastmod.json` (see `scripts/lastmod.js`); layout or cache-busting changes do not touch it.
 - **_redirects language fallbacks:** `/ru/some-page/` → `/some-page/` until that translation exists.
 - **CSS/JS cache-busting:** every `/assets/...css|js` reference gets `?v=<content hash>`, so browsers pick up changes right after a deploy.
 

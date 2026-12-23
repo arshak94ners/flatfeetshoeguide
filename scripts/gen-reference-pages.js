@@ -248,7 +248,7 @@ ${crumbs.map((b, i) => (i === crumbs.length - 1 ? `      <li>${b.name}</li>` : `
         <h1>${page.h1}</h1>
         <p class="muted">${ui.updated} <time datetime="${page.date}">${new Date(page.date + "T00:00:00Z").toLocaleDateString(page.lang, { month: "long", year: "numeric", timeZone: "UTC" })}</time> &middot; <a href="/${home}about/">Arshak Nersisyan</a></p>
         <p class="lede">${page.lede}</p>
-${(() => { const m = NEWER_PATH.find(([k]) => page.path.includes(k)); return m ? "        " + newerNote(page.lang, ...NEWER[m[1]]) : ""; })()}
+${page.intro ? page.intro + "\n" : ""}${page.disclosure ? `        <div class="disclosure-banner">This post contains Amazon affiliate links. We may earn a commission on qualifying purchases at no extra cost to you. See our <a href="/affiliate-disclosure/">affiliate disclosure</a>.</div>\n` : ""}${(() => { const m = NEWER_PATH.find(([k]) => page.path.includes(k)); return m ? "        " + newerNote(page.lang, ...NEWER[m[1]]) : ""; })()}
 ${hero}
         <div class="toc">
           <h2>${ui.onThisPage}</h2>

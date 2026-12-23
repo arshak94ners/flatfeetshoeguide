@@ -15,7 +15,7 @@
  *
  * It also keeps three site-wide files in sync with the pages that exist:
  *   - <link rel="alternate" hreflang> tags (only for translations that exist)
- *   - sitemap.xml (every indexable page, <lastmod> from git history)
+ *   - sitemap.xml (every indexable page, <lastmod> = when that page's content last changed)
  *   - the language-fallback block in _redirects (/ru/page/ -> /page/ until translated)
  *
  * The output is still plain static HTML (no client-side includes), so search
@@ -31,6 +31,7 @@ const crypto = require("crypto");
 const ROOT = path.resolve(__dirname, "..");
 const LAYOUT = path.join(ROOT, "layout");
 const config = require(path.join(LAYOUT, "config.js"));
+const lastmod = require("./lastmod");
 
 const CHECK = process.argv.includes("--check");
 const QUIET = process.argv.includes("--quiet");
@@ -316,31 +317,22 @@ function applyHreflang(html, ctx) {
 
 const today = new Date().toISOString().slice(0, 10);
 
-function gitLastModified() {
-  // Last commit date for every tracked file, from one `git log` pass.
-  const dates = {};
-  try {
-    const out = require("child_process").execSync("git log --format=@%cs --name-only --no-renames", {
-      cwd: ROOT, encoding: "utf8", maxBuffer: 64 * 1024 * 1024
-    });
-    let current = null;
-    for (const line of out.split("\n")) {
-      if (line.startsWith("@")) current = line.slice(1);
-      else if (line && current && !(line in dates)) dates[line] = current;
-    }
-  } catch (e) {
-    warnings.add("git unavailable, sitemap lastmod falls back to today");
+/** A page keeps its date until its own content changes; see scripts/lastmod.js. */
+function updateLastmod(pages) {
+  const known = lastmod.read();
+  const data = {};
+  for (const p of pages) {
+    const old = known[p.ctx.rel];
+    data[p.ctx.rel] = old && old[0] === p.fingerprint ? old : [p.fingerprint, today];
   }
-  return dates;
+  return data;
 }
 
-function renderSitemap(pages) {
-  const dates = gitLastModified();
+function renderSitemap(pages, dates) {
   const urls = pages
     .filter((p) => p.ctx.relPath !== null && !p.noindex)
     .map((p) => {
-      const lastmod = p.changed || !dates[p.ctx.rel] ? today : dates[p.ctx.rel];
-      return { loc: config.siteUrl + urlFor(p.ctx.lang, p.ctx.relPath), lastmod, depth: p.ctx.relPath.split("/").length, lang: p.ctx.lang };
+      return { loc: config.siteUrl + urlFor(p.ctx.lang, p.ctx.relPath), lastmod: dates[p.ctx.rel][1], depth: p.ctx.relPath.split("/").length, lang: p.ctx.lang };
     })
     // English first, then by URL depth, then alphabetically — stable and readable.
     .sort((a, b) => (a.lang === "en") === (b.lang === "en")
@@ -394,7 +386,7 @@ function writeIfChanged(file, content, changed) {
 // every indexable English page with its title and meta description, grouped.
 const LLMS_GROUPS = [
   ["Best shoes for flat feet (roundups)", (p) => p.startsWith("best-")],
-  ["Sizing tools", (p) => /^(shoe-size-conversion-chart|shoe-width-chart|kids-shoe-size-chart|womens-to-mens-shoe-size-conversion|foot-length-to-shoe-size)\/$/.test(p)],
+  ["Sizing tools", (p) => /^(shoe-size-conversion-chart|shoe-width-chart|kids-shoe-size-chart|womens-to-mens-shoe-size-conversion|foot-length-to-shoe-size|birkenstock-size-chart|crocs-size-chart|japanese-shoe-size-to-us|eu-half-shoe-sizes-to-us|youth-to-womens-shoe-size)\/$/.test(p)],
   ["Interactive tools", (p) => /^(shoe-finder|foot-pain|compare|shoe-database)\/$/.test(p)],
   ["Guides", (p) => p.startsWith("guides/")],
   ["Shoe reviews", (p) => p.startsWith("shoe-reviews/")],
@@ -454,15 +446,11 @@ function build() {
       changed.push(ctx.rel);
       if (!CHECK) fs.writeFileSync(file, html);
     }
-    pages.push({ ctx, changed: pageChanged, noindex: /<meta name="robots" content="[^"]*noindex/.test(html) });
+    pages.push({ ctx, fingerprint: lastmod.fingerprint(html.replace(/\r\n/g, "\n")), noindex: /<meta name="robots" content="[^"]*noindex/.test(html) });
   }
-  // A page edited since the last commit counts as changed today for <lastmod>.
-  try {
-    const dirty = require("child_process").execSync("git status --porcelain", { cwd: ROOT, encoding: "utf8" });
-    const dirtySet = new Set(dirty.split("\n").map((l) => l.slice(3).trim().replace(/^"|"$/g, "")));
-    for (const p of pages) if (dirtySet.has(p.ctx.rel)) p.changed = true;
-  } catch (e) { /* not a git checkout: lastmod falls back to today */ }
-  writeIfChanged("sitemap.xml", renderSitemap(pages), changed);
+  const dates = updateLastmod(pages);
+  writeIfChanged("scripts/lastmod.json", lastmod.serialize(dates), changed);
+  writeIfChanged("sitemap.xml", renderSitemap(pages, dates), changed);
   writeIfChanged("_redirects", renderRedirects(pages, fs.readFileSync(path.join(ROOT, "_redirects"), "utf8").replace(/\r\n/g, "\n")), changed);
   writeIfChanged("llms.txt", renderLlms(pages), changed);
 
@@ -481,3 +469,7 @@ function build() {
 }
 
 build();
+
+// Fail the build when one of the pages made from scripts/content/ breaks a rule.
+const checks = require("child_process").spawnSync(process.execPath, [path.join(__dirname, "check-new-pages.js")], { stdio: ["ignore", QUIET ? "ignore" : "inherit", "inherit"] });
+if (checks.status !== 0) process.exit(1);

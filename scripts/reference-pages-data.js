@@ -77,7 +77,7 @@ ${womensWidthTable("en", WOMEN_HEAD)}
           <li><strong>Brooks</strong> offers most running shoes in narrow, medium, wide and extra wide (men's D, 2E, 4E; women's B, D, 2E).</li>
           <li><strong>ASICS</strong> sells key models in 2E and 4E for men and D for women.</li>
           <li><strong>Hoka</strong> lists Regular, Wide and X-Wide on popular models.</li>
-          <li><strong>European brands</strong> often use their own fit labels instead of US letters. German brands, for example, commonly use letters such as G (normal) and H or K (wider). Look up the brand's own chart for those.</li>
+          <li><strong>European brands</strong> often use their own fit labels instead of US letters. German brands, for example, commonly use letters such as G (normal) and H or K (wider). Look up the brand's own chart for those. Birkenstock, for instance, sells Narrow and Regular; the <a href="/birkenstock-size-chart/">Birkenstock width table in mm</a> shows both.</li>
         </ul>`
       }
     ],
@@ -121,7 +121,7 @@ ${womensWidthTable("en", WOMEN_HEAD)}
       },
       {
         id: "toddler", h2: "Toddler sizes (1C&ndash;10C)", toc: "Toddler sizes",
-        html: `        <p>"C" stands for child. Toddler sizes cover roughly the first walking shoes up to about age four.</p>
+        html: `        <p>"C" stands for child. Toddler sizes cover roughly the first walking shoes up to about age four. Crocs uses C and J sizes with its own lengths; see <a href="/crocs-size-chart/">kids' Crocs sizes in cm</a>.</p>
 ${kidsTable("toddler", "en", KIDS_HEAD)}`
       },
       {
@@ -131,7 +131,7 @@ ${kidsTable("little", "en", KIDS_HEAD)}`
       },
       {
         id: "big-kid", h2: "Big kid sizes (3.5Y&ndash;7Y)", toc: "Big kid sizes",
-        html: `        <p>Big kid sizes line up with adult sizing. A 7Y is about a US men's 7 or a US women's 8.5.</p>
+        html: `        <p>Big kid sizes line up with adult sizing. A 7Y is about a US men's 7 or a US women's 8.5. The <a href="/youth-to-womens-shoe-size/">youth to women's size chart</a> lists every step from 3.5Y to 7Y.</p>
 ${kidsTable("big", "en", KIDS_HEAD)}
         <p class="muted">Foot lengths are from Nike's published kids' chart. Other brands land within about half a size of these numbers, so check the brand's own chart when your child is between rows.</p>`
       },
@@ -181,7 +181,7 @@ ${kidsTable("big", "en", KIDS_HEAD)}
           <li><strong>Men's to women's (US):</strong> add 1.5. Men's 10 = women's 11.5.</li>
           <li><strong>UK and EU:</strong> usually the same number for men and women. Some brands, including Nike, use one unisex UK scale. A few UK brands label women's half a size differently, so check the listing.</li>
         </ul>
-        <p>Some brands use a 1-size or 2-size difference instead of 1.5, especially for sneakers marked "unisex". If a listing shows both men's and women's sizes, trust the listing.</p>`
+        <p>Some brands use a 1-size or 2-size difference instead of 1.5, especially for sneakers marked "unisex". If a listing shows both men's and women's sizes, trust the listing. For big kids' sizes, see <a href="/youth-to-womens-shoe-size/">converting a Y size to women's</a>.</p>`
       },
       {
         id: "chart", h2: "Full conversion chart",
@@ -204,7 +204,7 @@ ${kidsTable("big", "en", KIDS_HEAD)}
         <ul>
           <li><strong>Recovery slides</strong> such as the <a href="/shoe-reviews/oofos-ooahh-review/">OOFOS OOahh</a> often list both scales on the box. Check which one the listing uses.</li>
           <li><strong>Birkenstock</strong> uses EU sizes for everyone. See the <a href="/shoe-reviews/birkenstock-arizona-review/">Birkenstock Arizona review</a>.</li>
-          <li><strong>Clogs</strong> like the Dansko Professional use EU sizing for men and women. See the <a href="/best-shoes-for-nurses-with-flat-feet/">best shoes for nurses</a>.</li>
+          <li><strong>Clogs</strong> like the Dansko Professional use EU sizing for men and women. See the <a href="/best-shoes-for-nurses-with-flat-feet/">best shoes for nurses</a>. Crocs prints both scales, such as M7/W9, with a gap of 2; see <a href="/crocs-size-chart/">men's and women's Crocs sizes</a>.</li>
         </ul>`
       }
     ],
@@ -263,7 +263,7 @@ ${kidsTable("big", "en", KIDS_HEAD)}
       {
         id: "convert", h2: "Step 4: Turn the numbers into a size",
         html: `        <ul>
-          <li><strong>Length to size:</strong> use the <a href="/shoe-size-conversion-chart/">shoe size conversion chart</a>. It covers US, UK, EU and cm.</li>
+          <li><strong>Length to size:</strong> use the <a href="/shoe-size-conversion-chart/">shoe size conversion chart</a>. It covers US, UK, EU and cm. If the label shows only a JP or cm number, use the <a href="/japanese-shoe-size-to-us/">JP to US converter</a>.</li>
           <li><strong>Width to letter:</strong> use the <a href="/shoe-width-chart/">shoe width chart</a>.</li>
           <li><strong>Children:</strong> use the <a href="/kids-shoe-size-chart/">kids' shoe size chart</a> and add 1 to 1.5 cm of growing room.</li>
           <li><strong>Switching between men's and women's:</strong> see the <a href="/womens-to-mens-shoe-size-conversion/">women's to men's conversion</a>.</li>
@@ -817,7 +817,7 @@ ${footLengthTable("en", ["Foot length", "EU", "US men's", "US women's", "UK"])}
       {
         id: "foot-vs-insole", h2: "Foot length vs. insole length",
         html: `        <p>Some brand charts list the length of the shoe's insole instead of the foot. An insole is normally about 1 to 1.5 cm longer than the foot it fits, because you need room in front of the toes. If a listing gives "insole length", add about 1 cm to your foot length before comparing.</p>
-        <p>Japanese and Mondopoint sizing (used for ski boots and many Asian brands) are labeled directly in centimeters or millimeters of foot length, so you can use your measurement as is.</p>`
+        <p>Japanese and Mondopoint sizing (used for ski boots and many Asian brands) are labeled directly in centimeters or millimeters of foot length, so you can use your measurement as is. To turn a JP number into a US size, see <a href="/japanese-shoe-size-to-us/">Japanese shoe sizes in US men's and women's</a>.</p>`
       },
       {
         id: "flat-feet", h2: "Tips for flat feet",
@@ -1498,7 +1498,7 @@ ${require("./new-pages-en-11").LOCK_LACES_EN}`
 // More English guides and the head-to-head comparisons live in their own files.
 PAGES.push(...require("./reference-pages-guides2").PAGES);
 PAGES.push(...require("./reference-pages-compare").PAGES);
-for (const n of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]) {
+for (const n of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]) {
   const f = require("path").join(__dirname, `new-pages-en-${n}.js`);
   if (require("fs").existsSync(f)) PAGES.push(...require(f).PAGES);
 }

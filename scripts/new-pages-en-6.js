@@ -19,6 +19,9 @@ const DATA = {
   47: ["13", "14.5", "12", 30.5], 48: ["13.5", "—", "12.5", 31], 49: ["14.5", "—", "13.5", 31.5], 50: ["15.5", "—", "14.5", 32.5]
 };
 const SIZES = Object.keys(DATA).map(Number);
+// English pages that point to the half-size chart.
+const half = (n, text) => ` Between ${n} and ${n + 1}? See <a href="/eu-half-shoe-sizes-to-us/">${text}</a>.`;
+const HALF = { 38: half(38, "EU 38.5 in US sizes"), 40: half(40, "what EU 40.5 is in US sizes"), 42: half(42, "EU 42.5 and 42 2/3 converted to US"), 44: half(44, "the EU 44.5 conversion") };
 
 const T = {
   en: {
@@ -95,7 +98,7 @@ function page(n, lang) {
   const sections = en ? [
     { id: "answer", h2: `EU ${n} in cm, US and UK at a glance`, html:
 `${table(t.cols, rows)}
-${P(`These are the same numbers as our <a href="/shoe-size-conversion-chart/">shoe size conversion chart</a>. Brands do not agree on one conversion, so ${/–/.test(um) ? "the ranges above reflect half-size differences between brands" : "expect the fit to differ by about half a size between brands"}.${womenNone ? " US women's sizes are generally not produced this large, which is why that cell is blank rather than guessed." : ""}`)}
+${P(`These are the same numbers as our <a href="/shoe-size-conversion-chart/">shoe size conversion chart</a>. Brands do not agree on one conversion, so ${/–/.test(um) ? "the ranges above reflect half-size differences between brands" : "expect the fit to differ by about half a size between brands"}.${womenNone ? " US women's sizes are generally not produced this large, which is why that cell is blank rather than guessed." : ""}${HALF[n] || ""}`)}
 ${UL([
   `<strong>Foot length:</strong> about ${nums.len} cm (${nums.mm} mm, ${nums.inch} in), measured from the heel to the longest toe.`,
   `<strong>Inside length of the shoe:</strong> about ${nums.last} cm. European sizes are based on the shoe last in 'Paris points', where one size step is 2/3 of a centimeter, so ${n} &times; 2/3 = ${nums.last} cm.`,

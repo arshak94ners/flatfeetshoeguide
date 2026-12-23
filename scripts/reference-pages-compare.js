@@ -181,7 +181,7 @@ ${SCORES_NOTE}`
           <li><strong>Price:</strong> the 990 sits at a premium price for a sneaker. The 928 usually costs less, which is why it scores higher for value.</li>
           <li><strong>Running:</strong> neither is a running shoe. See <a href="/best-running-shoes-flat-feet/">running shoes for flat feet</a> for that.</li>
         </ul>
-        <p>Full reviews: <a href="/shoe-reviews/new-balance-990-review/">New Balance 990</a> and <a href="/shoe-reviews/new-balance-928-review/">New Balance 928</a>.</p>`
+        <p>Full reviews: <a href="/shoe-reviews/new-balance-990-review/">New Balance 990</a> and <a href="/shoe-reviews/new-balance-928-review/">New Balance 928</a>. Want the 928's control in a running shoe? Read <a href="/comparisons/new-balance-928-vs-new-balance-1540/">928 vs. 1540 for flat feet</a>.</p>`
       }
     ],
     shop: {
@@ -344,7 +344,7 @@ ${SCORES_NOTE}`
           <li><strong>Fit:</strong> both are trim-to-fit and replace your shoe's factory insole.</li>
           <li><strong>Break-in:</strong> the Pinnacle may need a few days to get used to. See <a href="/guides/how-to-break-in-orthotics/">how to break in orthotics</a>.</li>
         </ul>
-        <p>Full reviews: <a href="/shoe-reviews/powerstep-pinnacle-review/">Powerstep Pinnacle</a> and <a href="/shoe-reviews/sof-sole-plantar-fasciitis-insoles-review/">Sof Sole</a>. Need firmer support? See <a href="/comparisons/superfeet-green-vs-powerstep-pinnacle/">Superfeet GREEN vs. Powerstep Pinnacle</a>.</p>`
+        <p>Full reviews: <a href="/shoe-reviews/powerstep-pinnacle-review/">Powerstep Pinnacle</a> and <a href="/shoe-reviews/sof-sole-plantar-fasciitis-insoles-review/">Sof Sole</a>. Need firmer support? See <a href="/comparisons/superfeet-green-vs-powerstep-pinnacle/">Superfeet GREEN vs. Powerstep Pinnacle</a>. Pinnacle too thick for your shoe? See <a href="/comparisons/powerstep-original-vs-pinnacle/">how the PowerStep Original differs</a>.</p>`
       }
     ],
     shop: {

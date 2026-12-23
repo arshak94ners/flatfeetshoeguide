@@ -45,7 +45,7 @@ Progressive only — all content is in the HTML. Mobile nav, dropdowns/language 
 
 Unchanged workflow: data file → `scripts/gen-*.js`, or copy the nearest page folder; keep the three `<!-- layout:… -->` marker pairs; run `node scripts/build.js`. Use the markup of a sibling page — a roundup copies `best-running-shoes-flat-feet/`, a review copies `shoe-reviews/brooks-adrenaline-gts-review/`, a comparison copies a page under `comparisons/`. Affiliate links must keep `rel="sponsored nofollow noopener" target="_blank"` and the disclosure banner stays at the top of the content.
 
-> Note: `scripts/build.js` rewrites `sitemap.xml` `<lastmod>` from git history. After a redesign build, don't commit that churn — restore it with `git checkout sitemap.xml`.
+> Note: `sitemap.xml` `<lastmod>` only moves when a page's own text or links change (`scripts/lastmod.js`), so a redesign build leaves the dates alone.
 
 ## Fonts
 
