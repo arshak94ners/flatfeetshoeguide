@@ -33,6 +33,16 @@ function mdPage(markdown, { batch, buy = {}, widgets = {}, rowIds = {} }) {
     .replace(/\*([^*]+)\*/g, "<em>$1</em>");
   let hasBuy = false;
 
+  const picture = ({ src, alt, note, by, source, license, licenseUrl }) => {
+    const ext = (url, text) => `<a href="${escAmp(url)}" rel="noopener" target="_blank">${text}${NEW_TAB}</a>`;
+    const credit = by ? `Photo: ${ext(source, esc(by))}, ${ext(licenseUrl, license)}, edited for size.` : "";
+    return `            <figure class="buy-figure">
+              <img src="${src}" alt="${esc(alt)}" width="640" height="426" loading="lazy" decoding="async">
+              <figcaption>${[note, credit].filter(Boolean).join(" ")}</figcaption>
+            </figure>
+`;
+  };
+
   const buttons = (ids) => {
     const items = ids.map((id) => {
       if (!(id in buy)) throw new Error(`Unknown product "${id}"`);
@@ -42,7 +52,7 @@ function mdPage(markdown, { batch, buy = {}, widgets = {}, rowIds = {} }) {
     hasBuy = true;
     return `        <div class="grid grid-2" style="margin-block:1.5rem;">
 ${items.map((p) => `          <div class="card">
-            <h3>${esc(p.name)}</h3>
+${p.img ? picture(p.img) : ""}            <h3>${esc(p.name)}</h3>
             <a class="btn btn-primary btn-sm" href="${escAmp(p.href || `https://www.amazon.com/dp/${p.asin}?tag=${TAG}`)}" ${REL}>Check Price on Amazon${NEW_TAB}</a>
           </div>`).join("\n")}
         </div>`;

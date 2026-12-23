@@ -13,19 +13,30 @@ const path = require("path");
 const { mdPage } = require("./md-page");
 const DATE = "2026-12-23";
 
+// Product pictures. Only photos with an open license, from Wikimedia Commons, each
+// showing the named product; everything else gets the site's own drawing.
+// The license needs the credit line and the note that the photo was changed.
+const BY_SA = { license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" };
+const PHOTOS = {
+  arizona: { src: "/assets/images/products/birkenstock-arizona-cc.webp", alt: "Blue Birkenstock Arizona two-strap sandal, side view", by: "Karldmartini", source: "https://commons.wikimedia.org/w/index.php?curid=109289261", ...BY_SA },
+  adrenaline: { src: "/assets/images/products/brooks-adrenaline-gts-18-cc.webp", alt: "Brooks Adrenaline GTS 18 running shoe on a store shelf", note: "Older GTS 18 shown.", by: "JSFarman", source: "https://commons.wikimedia.org/w/index.php?curid=72159627", ...BY_SA },
+  crocs: { src: "/assets/images/products/crocs-clogs-cc.webp", alt: "Pair of dark Crocs clogs on a wooden floor", note: "Crocs clogs; the style on the listing may differ.", by: "Skyeyemx", source: "https://commons.wikimedia.org/wiki/File:Crocs-synthetic-clogs.jpg", ...BY_SA }
+};
+const drawing = (file, what) => ({ src: `/assets/images/finder/${file}.svg`, alt: "", note: `Drawing of a ${what}, not the product.`.replace("a insole", "an insole") });
+
 // No ASIN or href: the button stays hidden. Add one only for a listing the owner has confirmed.
 const BUY = {
-  "birkenstock-arizona": { name: "Birkenstock Arizona", asin: "B000W0GWYQ" },
-  "crocs-classic-clog": { name: "Crocs Classic Clog", asin: "B0014C0LUC" },
-  "nb-928": { name: "New Balance 928", asin: "B01MXNYU7O" },
-  "nb-1540v4-m": { name: "New Balance 1540v4 (Men's)", asin: "B0CLB9FYZ5" },
-  "nb-1540v4-w": { name: "New Balance 1540v4 (Women's)", asin: "B0CLBDXRJG" },
-  "brooks-adrenaline-gts": { name: "Brooks Adrenaline GTS", asin: "B0DM37CZS8" },
-  "hoka-arahi-9-m": { name: "Hoka Arahi 9 (Men's)", asin: "B0FXFJYJBH" },
+  "birkenstock-arizona": { name: "Birkenstock Arizona", asin: "B000W0GWYQ", img: PHOTOS.arizona },
+  "crocs-classic-clog": { name: "Crocs Classic Clog", asin: "B0014C0LUC", img: PHOTOS.crocs },
+  "nb-928": { name: "New Balance 928", asin: "B01MXNYU7O", img: drawing("walk", "walking shoe") },
+  "nb-1540v4-m": { name: "New Balance 1540v4 (Men's)", asin: "B0CLB9FYZ5", img: drawing("running", "running shoe") },
+  "nb-1540v4-w": { name: "New Balance 1540v4 (Women's)", asin: "B0CLBDXRJG", img: drawing("running", "running shoe") },
+  "brooks-adrenaline-gts": { name: "Brooks Adrenaline GTS", asin: "B0DM37CZS8", img: PHOTOS.adrenaline },
+  "hoka-arahi-9-m": { name: "Hoka Arahi 9 (Men's)", asin: "B0FXFJYJBH", img: drawing("running", "running shoe") },
   // Same link as on /shoe-reviews/oofos-ooahh-review/.
-  "oofos-ooahh": { name: "OOFOS OOahh", href: "https://www.amazon.com/OOFOS-Unisex-Ooahh-Slide-Sandal/dp/B00BRC4L14?linkCode=ll2&tag=flatfeetshoeg-20&linkId=1a9d9cebda9ba05c16969a587b084c31&language=en_US&ref_=as_li_ss_tl" },
-  "powerstep-pinnacle": { name: "PowerStep Pinnacle", asin: "B000KPKMU8" },
-  "powerstep-pinnacle-plus-met": { name: "PowerStep Pinnacle Plus Met", asin: "B00WIY97S2" },
+  "oofos-ooahh": { name: "OOFOS OOahh", href: "https://www.amazon.com/OOFOS-Unisex-Ooahh-Slide-Sandal/dp/B00BRC4L14?linkCode=ll2&tag=flatfeetshoeg-20&linkId=1a9d9cebda9ba05c16969a587b084c31&language=en_US&ref_=as_li_ss_tl", img: drawing("sandal", "sandal") },
+  "powerstep-pinnacle": { name: "PowerStep Pinnacle", asin: "B000KPKMU8", img: drawing("insole", "insole") },
+  "powerstep-pinnacle-plus-met": { name: "PowerStep Pinnacle Plus Met", asin: "B00WIY97S2", img: drawing("insole", "insole") },
   "powerstep-original": { name: "PowerStep Original" },
   "powerstep-pinnacle-wide": { name: "PowerStep Pinnacle Wide" }
 };

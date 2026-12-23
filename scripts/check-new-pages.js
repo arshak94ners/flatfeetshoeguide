@@ -117,6 +117,11 @@ function runCalculator(formId, fields) {
     if (!amazon.length) fail(p.path, "no affiliate product link");
     if (amazon.length && body.indexOf('class="disclosure-banner"') === -1) fail(p.path, "buy button without an affiliate disclosure");
     if (amazon.length && body.indexOf('class="disclosure-banner"') > body.indexOf("amazon.com/dp/")) fail(p.path, "disclosure comes after the first buy button");
+    // Pictures: never from Amazon, and an openly licensed photo needs its credit
+    for (const src of all(body, /<img\b[^>]*\bsrc="([^"]*)"/g)) {
+      if (!src.startsWith("/")) fail(p.path, `image from another site: ${src}`);
+      if (/-cc\.webp/.test(src) && !new RegExp(src.split("?")[0].replace(/[.]/g, "\\.") + '[\\s\\S]{0,300}<figcaption>[^\\n]*Photo: [^\\n]*creativecommons\\.org').test(body)) fail(p.path, `photo without a credit: ${src}`);
+    }
     // 6. internal links in page content, menus and footers not counted
     if ((inbound[url] || []).length < 3) fail(p.path, `only ${(inbound[url] || []).length} pages link here`);
     // 7. JSON-LD
