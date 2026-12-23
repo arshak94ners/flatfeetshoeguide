@@ -42,6 +42,12 @@ Do not size up to get width. PowerStep advises people in wide shoes to use the P
 
 {{buy:powerstep-pinnacle-wide}}
 
+## If you want a pad under the ball of the foot
+
+The Pinnacle Plus Met is a third option. PowerStep makes it like the Pinnacle, with a neutral arch, and adds a foam metatarsal pad that sits just behind the ball of the foot. The pad is the reason to choose it. It is not a wide version, and it is not a thinner insole for tight shoes.
+
+{{buy:powerstep-pinnacle-plus-met}}
+
 ## How to break them in
 
 PowerStep suggests one hour on the first day, then one more hour each day for five days. Some pressure under the arch is normal at first. Sharp pain is not. If it still hurts after a couple of weeks, read [why arch supports hurt](/guides/why-do-arch-supports-hurt/).

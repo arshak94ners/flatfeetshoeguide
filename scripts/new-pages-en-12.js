@@ -25,6 +25,7 @@ const BUY = {
   // Same link as on /shoe-reviews/oofos-ooahh-review/.
   "oofos-ooahh": { name: "OOFOS OOahh", href: "https://www.amazon.com/OOFOS-Unisex-Ooahh-Slide-Sandal/dp/B00BRC4L14?linkCode=ll2&tag=flatfeetshoeg-20&linkId=1a9d9cebda9ba05c16969a587b084c31&language=en_US&ref_=as_li_ss_tl" },
   "powerstep-pinnacle": { name: "PowerStep Pinnacle", asin: "B000KPKMU8" },
+  "powerstep-pinnacle-plus-met": { name: "PowerStep Pinnacle Plus Met", asin: "B00WIY97S2" },
   "powerstep-original": { name: "PowerStep Original" },
   "powerstep-pinnacle-wide": { name: "PowerStep Pinnacle Wide" }
 };
@@ -129,7 +130,7 @@ const DEFS = [
     title: "PowerStep Original vs Pinnacle: Which Insole Fits You?",
     description: "PowerStep Original vs Pinnacle: same arch shape, different thickness. See which insole fits tight shoes, sneakers, wide feet and flat feet.",
     h1: "PowerStep Original vs Pinnacle for Flat Feet",
-    sources: [["https://powerstep.com/products/original-insoles", "PowerStep: Original insoles"], ["https://powerstep.com/products/pinnacle-insoles", "PowerStep: Pinnacle insoles"], ["https://powerstep.com/blogs/news/solutions-to-common-questions-about-insoles", "PowerStep: solutions to common questions about insoles"]]
+    sources: [["https://powerstep.com/products/original-insoles", "PowerStep: Original insoles"], ["https://powerstep.com/products/pinnacle-insoles", "PowerStep: Pinnacle insoles"], ["https://powerstep.com/products/pinnacle-plus-met-insoles", "PowerStep: Pinnacle Plus Met insoles"], ["https://powerstep.com/blogs/news/solutions-to-common-questions-about-insoles", "PowerStep: solutions to common questions about insoles"]]
   }
 ];
 
