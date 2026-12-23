@@ -292,7 +292,21 @@
       valueInput.placeholder = PLACEHOLDERS[systemSelect.value] || "";
     }
 
-    systemSelect.addEventListener("change", syncBoundsToSystem);
+    // Convert as the visitor types. Only valid results show live; errors wait
+    // for Convert, so typing "4" on the way to "42" doesn't flash a warning.
+    var timer = null;
+    function liveUpdate() {
+      clearTimeout(timer);
+      timer = setTimeout(function () {
+        if (valueInput.value === "") { result.hidden = true; return; }
+        var r = convert(systemSelect.value, valueInput.value);
+        if (r.error) { result.hidden = true; return; }
+        renderResult(result, systemSelect.value, r);
+      }, 250);
+    }
+
+    systemSelect.addEventListener("change", function () { syncBoundsToSystem(); liveUpdate(); });
+    valueInput.addEventListener("input", liveUpdate);
     syncBoundsToSystem();
 
     form.addEventListener("submit", function (event) {

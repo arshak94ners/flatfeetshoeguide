@@ -110,11 +110,11 @@ const AUTHOR_BOX = `<section class="section section-alt" style="padding-block:2.
     <div class="container">
       <div class="author-box">
         <div class="author-avatar">
-          <img src="/assets/images/logo-icon.svg" alt="" width="56" height="56" loading="lazy">
+          <img src="/assets/images/brand/avatar.svg" alt="" width="56" height="56" loading="lazy">
         </div>
         <div>
           <h3>Written by Arshak Nersisyan</h3>
-          <p>I'm 32, based in Yerevan, Armenia, and I have grade 2 flat feet myself. Roundups like this one combine that first-hand perspective with manufacturer specifications and verified buyer feedback, not clinical training. Read more <a href="/about/">about my approach</a>, or see my <a href="/medical-disclaimer/">medical disclaimer</a>.</p>
+          <p>I'm the author and editor of Flat Feet Shoe Guide, and I have grade 2 flat feet myself. Roundups like this one combine that first-hand perspective with manufacturer specifications and verified buyer feedback, not clinical training. Read more <a href="/about/">about my approach</a>, or see my <a href="/medical-disclaimer/">medical disclaimer</a>.</p>
         </div>
       </div>
     </div>
@@ -140,9 +140,9 @@ function renderPage(page) {
       headline: stripTags(page.h1),
       description: page.metaDescription,
       author: { "@type": "Person", name: "Arshak Nersisyan", url: `${SITE}/about/` },
-      publisher: { "@type": "Organization", name: "Flat Feet Shoe Guide", logo: { "@type": "ImageObject", url: `${SITE}/assets/images/apple-touch-icon.png` } },
+      publisher: { "@type": "Organization", name: "Flat Feet Shoe Guide", logo: { "@type": "ImageObject", url: `${SITE}/assets/images/brand/apple-touch-icon.png` } },
       mainEntityOfPage: url,
-      image: `${SITE}/assets/images/og-default.png`,
+      image: `${SITE}/assets/images/brand/og-image.png`,
       datePublished: page.date,
       dateModified: page.date
     },
@@ -180,13 +180,13 @@ function renderPage(page) {
 <meta property="og:title" content="${page.title}">
 <meta property="og:description" content="${page.metaDescription}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="${SITE}/assets/images/og-default.png">
+<meta property="og:image" content="${SITE}/assets/images/brand/og-image.png">
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${page.title}">
 <meta name="twitter:description" content="${page.metaDescription}">
-<meta name="twitter:image" content="${SITE}/assets/images/og-default.png">
+<meta name="twitter:image" content="${SITE}/assets/images/brand/og-image.png">
 
 <!-- layout:head -->
 <!-- /layout:head -->

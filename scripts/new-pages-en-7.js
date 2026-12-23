@@ -109,7 +109,7 @@ ${NOTE("this guide is based on the brand's listings and general fit patterns, an
     ],
     shop: {
       h2: "Check current prices and widths",
-      ids: [["newBalance990", "New Balance 990 (our review pair)"], ["nb990Marblehead", "New Balance 990, Reflection/Marblehead"], ["newBalance928", "New Balance 928 (walking)"], ["superfeetBlue", "Superfeet Blue insoles"]],
+      ids: [["newBalance990", "New Balance 990 (our review pair)"], ["nb990Marblehead", "Same 990, another colorway"], ["newBalance928", "New Balance 928 (walking)"], ["superfeetBlue", "Superfeet Blue insoles"]],
       all: ["/best-shoes-for-wide-flat-feet/", "See more wide-fit picks &rarr;"]
     },
     faq: [

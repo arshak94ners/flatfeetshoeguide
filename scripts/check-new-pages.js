@@ -13,7 +13,7 @@ const fs = require("fs");
 const http = require("http");
 const path = require("path");
 const vm = require("vm");
-const { PAGES } = require("./new-pages-en-12");
+const { PAGES } = require("./new-pages-en-14");
 const ROOT = path.resolve(__dirname, "..");
 const SITE = "https://flatfeetshoeguide.com";
 const REL = 'rel="sponsored nofollow noopener" target="_blank"';

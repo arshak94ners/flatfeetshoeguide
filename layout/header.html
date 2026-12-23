@@ -2,8 +2,10 @@
 <header class="site-header">
   <div class="container">
     <a class="brand" href="{{homeHref}}">
-      <img src="/assets/images/logo-icon.svg" alt="" width="32" height="32">
-      <span>Flat Feet Shoe Guide<span class="brand-sub">{{tagline}}</span></span>
+      <picture>
+        <source srcset="/assets/images/brand/logo-reversed.svg" media="(prefers-color-scheme: dark)">
+        <img src="/assets/images/brand/logo.svg" alt="Flat Feet Shoe Guide" width="243" height="36">
+      </picture>
     </a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
       <span class="bar"></span>

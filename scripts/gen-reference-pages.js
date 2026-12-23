@@ -35,7 +35,7 @@ const UI = {
     cta: "Check Price", newTab: " (opens in a new tab)",
     note: `Affiliate links: if you buy through them, I may earn a commission at no extra cost to you. See the <a href="/affiliate-disclosure/">affiliate disclosure</a>.`,
     author: "Written by Arshak Nersisyan",
-    bio: `I'm 32, based in Yerevan, Armenia, and I have grade 2 flat feet myself. Guides like this one combine that first-hand perspective with published medical and sizing sources, not clinical training. Read more <a href="/about/">about my approach</a>, or see my <a href="/medical-disclaimer/">medical disclaimer</a>.`
+    bio: `I'm the author and editor of Flat Feet Shoe Guide, and I have grade 2 flat feet myself. Guides like this one combine that first-hand perspective with published medical and sizing sources, not clinical training. Read more <a href="/about/">about my approach</a>, or see my <a href="/medical-disclaimer/">medical disclaimer</a>.`
   },
   ru: {
     updated: "Обновлено",
@@ -43,7 +43,7 @@ const UI = {
     cta: "Узнать цену", newTab: " (открывается в новой вкладке)",
     note: `Партнёрские ссылки: если вы покупаете по ним, я могу получить комиссию без дополнительных затрат для вас. Подробнее — в <a href="/ru/affiliate-disclosure/">раскрытии партнёрских связей</a>.`,
     author: "Автор: Arshak Nersisyan",
-    bio: `Мне 32, я живу в Ереване, Армения, и у меня самого плоскостопие 2-й степени. Этот гид сочетает мой личный опыт с опубликованными медицинскими источниками и данными о размерах, а не с клинической подготовкой. Узнайте больше <a href="/ru/about/">о моём подходе</a> или посмотрите мой <a href="/ru/medical-disclaimer/">медицинский дисклеймер</a>.`
+    bio: `Я автор и редактор Flat Feet Shoe Guide, и у меня самого плоскостопие 2-й степени. Этот гид сочетает мой личный опыт с опубликованными медицинскими источниками и данными о размерах, а не с клинической подготовкой. Узнайте больше <a href="/ru/about/">о моём подходе</a> или посмотрите мой <a href="/ru/medical-disclaimer/">медицинский дисклеймер</a>.`
   },
   // cta/newTab/note match scripts/add-shop-blocks.js; author boxes match the
   // existing translated pages.
@@ -53,7 +53,7 @@ const UI = {
     cta: "Дізнатися ціну", newTab: " (відкриється в новій вкладці)",
     note: `Партнерські посилання: якщо ви купуєте за ними, я можу отримати комісію без додаткових витрат для вас. Докладніше — у <a href="/uk/affiliate-disclosure/">розкритті партнерських зв'язків</a>.`,
     author: "Автор: Arshak Nersisyan",
-    bio: `Мені 32 роки, я живу в Єревані, Вірменія, і сам маю плоскостопість 2 ступеня. Цей гід поєднує мій власний досвід з опублікованими медичними джерелами та даними про розміри, а не з клінічною освітою. Читайте більше <a href="/uk/about/">про мій підхід</a> або ознайомтеся з <a href="/uk/medical-disclaimer/">медичним застереженням</a>.`
+    bio: `Я автор і редактор Flat Feet Shoe Guide, і сам маю плоскостопість 2 ступеня. Цей гід поєднує мій власний досвід з опублікованими медичними джерелами та даними про розміри, а не з клінічною освітою. Читайте більше <a href="/uk/about/">про мій підхід</a> або ознайомтеся з <a href="/uk/medical-disclaimer/">медичним застереженням</a>.`
   },
   hy: {
     updated: "Թարմացվել է",
@@ -61,7 +61,7 @@ const UI = {
     cta: "Տեսնել գինը", newTab: " (բացվում է նոր ներդիրում)",
     note: `Աֆիլիեյթ հղումներ. եթե գնում եք դրանցով, ես կարող եմ կոմիսիոն ստանալ՝ առանց ձեզ համար լրացուցիչ ծախսի։ Տեսեք <a href="/hy/affiliate-disclosure/">աֆիլիեյթ բացահայտումը</a>։`,
     author: "Հեղինակ՝ Arshak Nersisyan",
-    bio: `Ես 32 տարեկան եմ, ապրում եմ Երևանում, Հայաստան, և ինքս ունեմ 2-րդ աստիճանի տափակ ոտքեր։ Այս ուղեցույցը համադրում է իմ անձնական փորձը հրապարակված բժշկական աղբյուրների և չափսերի տվյալների հետ, ոչ թե կլինիկական պատրաստվածություն։ Կարդացեք ավելին <a href="/hy/about/">իմ մոտեցման մասին</a>, կամ տեսեք իմ <a href="/hy/medical-disclaimer/">բժշկական հրաժարումը</a>։`
+    bio: `Ես Flat Feet Shoe Guide-ի հեղինակն ու խմբագիրն եմ, և ինքս ունեմ 2-րդ աստիճանի տափակ ոտքեր։ Այս ուղեցույցը համադրում է իմ անձնական փորձը հրապարակված բժշկական աղբյուրների և չափսերի տվյալների հետ, ոչ թե կլինիկական պատրաստվածություն։ Կարդացեք ավելին <a href="/hy/about/">իմ մոտեցման մասին</a>, կամ տեսեք իմ <a href="/hy/medical-disclaimer/">բժշկական հրաժարումը</a>։`
   },
   kk: {
     updated: "Жаңартылған",
@@ -69,7 +69,7 @@ const UI = {
     cta: "Бағасын көру", newTab: " (жаңа бетте ашылады)",
     note: `Серіктестік сілтемелер: олар арқылы сатып алсаңыз, мен сізге қосымша шығынсыз комиссия алуым мүмкін. <a href="/kk/affiliate-disclosure/">Серіктестік ашықтығын</a> қараңыз.`,
     author: "Автор: Arshak Nersisyan",
-    bio: `Мен 32 жастамын, Ереван, Армения қаласында тұрамын, және өзімде 2-дәрежелі жалпақ табан бар. Бұл нұсқаулық менің жеке тәжірибемді жарияланған медициналық дереккөздермен және өлшем деректерімен біріктіреді, клиникалық дайындыққа емес. <a href="/kk/about/">Тәсілім туралы</a> толығырақ оқыңыз, немесе <a href="/kk/medical-disclaimer/">медициналық ескертуімді</a> қараңыз.`
+    bio: `Мен Flat Feet Shoe Guide сайтының авторы әрі редакторымын, және өзімде 2-дәрежелі жалпақ табан бар. Бұл нұсқаулық менің жеке тәжірибемді жарияланған медициналық дереккөздермен және өлшем деректерімен біріктіреді, клиникалық дайындыққа емес. <a href="/kk/about/">Тәсілім туралы</a> толығырақ оқыңыз, немесе <a href="/kk/medical-disclaimer/">медициналық ескертуімді</a> қараңыз.`
   },
   uz: {
     updated: "Yangilangan",
@@ -77,7 +77,48 @@ const UI = {
     cta: "Narxni ko'rish", newTab: " (yangi oynada ochiladi)",
     note: `Hamkorlik havolalari: ular orqali xarid qilsangiz, sizga qo'shimcha xarajatsiz komissiya olishim mumkin. <a href="/uz/affiliate-disclosure/">Hamkorlik oshkoraligini</a> ko'ring.`,
     author: "Muallif — Arshak Nersisyan",
-    bio: `Men 32 yoshdaman, Armaniston, Yerevan shahrida yashayman va o'zimda 2-darajali yassi tovon bor. Ushbu qo'llanma shaxsiy tajribamni nashr etilgan tibbiy manbalar va o'lcham ma'lumotlari bilan birlashtiradi, klinik ta'limga emas. <a href="/uz/about/">Yondashuvim haqida</a> batafsil o'qing yoki <a href="/uz/medical-disclaimer/">tibbiy ogohlantirishimni</a> ko'ring.`
+    bio: `Men Flat Feet Shoe Guide saytining muallifi va muharririman, o'zimda 2-darajali yassi tovon bor. Ushbu qo'llanma shaxsiy tajribamni nashr etilgan tibbiy manbalar va o'lcham ma'lumotlari bilan birlashtiradi, klinik ta'limga emas. <a href="/uz/about/">Yondashuvim haqida</a> batafsil o'qing yoki <a href="/uz/medical-disclaimer/">tibbiy ogohlantirishimni</a> ko'ring.`
+  },
+  // Smaller languages: no translated about/legal pages yet, so those links go to English.
+  hi: {
+    updated: "अपडेट किया गया",
+    home: "होम", crumbsLabel: "Breadcrumb", onThisPage: "इस पेज पर", faq: "अक्सर पूछे जाने वाले सवाल", faqToc: "सवाल-जवाब", sources: "स्रोत",
+    cta: "कीमत देखें", newTab: " (नए टैब में खुलता है)",
+    note: `एफ़िलिएट लिंक: इनसे खरीदारी करने पर मुझे कमीशन मिल सकता है, आपको कोई अतिरिक्त खर्च नहीं। <a href="/affiliate-disclosure/">एफ़िलिएट डिस्क्लोज़र</a> देखें।`,
+    author: "लेखक: Arshak Nersisyan",
+    bio: `मैं Flat Feet Shoe Guide का लेखक और संपादक हूँ, और मेरे खुद के पैर ग्रेड 2 फ्लैट फीट वाले हैं। यह गाइड मेरे अपने अनुभव को प्रकाशित चिकित्सा स्रोतों और साइज़ डेटा के साथ जोड़ता है, क्लिनिकल ट्रेनिंग के साथ नहीं। <a href="/about/">मेरे तरीके के बारे में</a> पढ़ें या <a href="/medical-disclaimer/">मेडिकल डिस्क्लेमर</a> देखें (अंग्रेज़ी में)।`
+  },
+  ka: {
+    updated: "განახლდა",
+    home: "მთავარი", crumbsLabel: "Breadcrumb", onThisPage: "ამ გვერდზე", faq: "ხშირად დასმული კითხვები", faqToc: "კითხვები", sources: "წყაროები",
+    cta: "ფასის ნახვა", newTab: " (იხსნება ახალ ჩანართში)",
+    note: `პარტნიორული ბმულები: თუ მათი გავლით შეიძენთ, შესაძლოა საკომისიო მივიღო, თქვენთვის დამატებითი ხარჯის გარეშე. იხილეთ <a href="/affiliate-disclosure/">პარტნიორობის განცხადება</a>.`,
+    author: "ავტორი: Arshak Nersisyan",
+    bio: `მე ვარ Flat Feet Shoe Guide-ის ავტორი და რედაქტორი და თავად მაქვს მე-2 ხარისხის ბრტყელტერფიანობა. ეს გზამკვლევი აერთიანებს ჩემს პირად გამოცდილებას გამოქვეყნებულ სამედიცინო წყაროებთან და ზომების მონაცემებთან და არა კლინიკურ განათლებას. წაიკითხეთ <a href="/about/">ჩემი მიდგომის შესახებ</a> ან <a href="/medical-disclaimer/">სამედიცინო გაფრთხილება</a> (ინგლისურად).`
+  },
+  "pt-br": {
+    updated: "Atualizado em",
+    home: "Início", crumbsLabel: "Breadcrumb", onThisPage: "Nesta página", faq: "Perguntas frequentes", faqToc: "Perguntas", sources: "Fontes",
+    cta: "Ver preço", newTab: " (abre em uma nova aba)",
+    note: `Links de afiliado: se você comprar por eles, posso receber uma comissão sem custo extra para você. Veja a <a href="/affiliate-disclosure/">divulgação de afiliados</a>.`,
+    author: "Por Arshak Nersisyan",
+    bio: `Sou autor e editor do Flat Feet Shoe Guide e tenho pé chato grau 2. Este guia une minha experiência pessoal a fontes médicas publicadas e dados de tamanho, não a formação clínica. Leia mais <a href="/about/">sobre minha abordagem</a> ou veja o <a href="/medical-disclaimer/">aviso médico</a> (em inglês).`
+  },
+  tr: {
+    updated: "Güncellendi",
+    home: "Ana sayfa", crumbsLabel: "Breadcrumb", onThisPage: "Bu sayfada", faq: "Sık sorulan sorular", faqToc: "SSS", sources: "Kaynaklar",
+    cta: "Fiyatı gör", newTab: " (yeni sekmede açılır)",
+    note: `Bağlı kuruluş bağlantıları: bunlar üzerinden alışveriş yaparsanız, size ek maliyet olmadan komisyon kazanabilirim. <a href="/affiliate-disclosure/">Bağlı kuruluş bilgilendirmesine</a> göz atın.`,
+    author: "Yazar: Arshak Nersisyan",
+    bio: `Flat Feet Shoe Guide'ın yazarı ve editörüyüm; benim de 2. derece düztabanım var. Bu rehber kişisel deneyimimi yayımlanmış tıbbi kaynaklar ve numara verileriyle birleştirir, klinik eğitimle değil. <a href="/about/">Yaklaşımım hakkında</a> daha fazlasını okuyun ya da <a href="/medical-disclaimer/">tıbbi uyarıya</a> bakın (İngilizce).`
+  },
+  zh: {
+    updated: "更新于",
+    home: "首页", crumbsLabel: "Breadcrumb", onThisPage: "本页内容", faq: "常见问题", faqToc: "常见问题", sources: "来源",
+    cta: "查看价格", newTab: "（在新标签页中打开）",
+    note: `联盟链接：如果你通过这些链接购买，我可能获得佣金，你无需额外付费。详见<a href="/affiliate-disclosure/">联盟披露声明</a>。`,
+    author: "作者：Arshak Nersisyan",
+    bio: `我是 Flat Feet Shoe Guide 的作者和编辑，我自己也有二度扁平足。本指南结合我的亲身经历与已发表的医学资料和尺码数据，而非临床培训。了解<a href="/about/">我的方法</a>，或查看<a href="/medical-disclaimer/">医疗免责声明</a>（英文）。`
   }
 };
 
@@ -93,7 +134,7 @@ function localizeLinks(html, lang) {
   return html.replace(/href="\/([^"#]*)"/g, (whole, rel) => {
     if (rel.startsWith("assets/")) return whole;
     const en = rel.startsWith(`${lang}/`) ? rel.slice(lang.length + 1) : rel;
-    if (/^(hy|kk|ru|uk|uz)\//.test(en)) return whole;
+    if (/^(hi|hy|ka|kk|pt-br|ru|tr|uk|uz|zh)\//.test(en)) return whole;
     return pageExists(`/${lang}/${en}`) ? `href="/${lang}/${en}"` : `href="/${en}"`;
   });
 }
@@ -169,6 +210,7 @@ function renderPage(page) {
   }
   const url = `${SITE}/${page.path}/`;
   const home = page.lang === "en" ? "" : `${page.lang}/`;
+  const aboutHome = fs.existsSync(path.join(ROOT, home, "about", "index.html")) ? home : "";
   const crumbs = [{ name: ui.home, path: home }, ...page.crumbs, { name: page.crumbName, path: `${page.path}/` }];
 
   const schema = [
@@ -183,17 +225,17 @@ function renderPage(page) {
       headline: stripTags(page.h1),
       description: page.description,
       inLanguage: page.lang,
-      author: { "@type": "Person", name: "Arshak Nersisyan", url: `${SITE}/${home}about/` },
-      publisher: { "@type": "Organization", name: "Flat Feet Shoe Guide", logo: { "@type": "ImageObject", url: `${SITE}/assets/images/apple-touch-icon.png` } },
+      author: { "@type": "Person", name: "Arshak Nersisyan", url: `${SITE}/${aboutHome}about/` },
+      publisher: { "@type": "Organization", name: "Flat Feet Shoe Guide", logo: { "@type": "ImageObject", url: `${SITE}/assets/images/brand/apple-touch-icon.png` } },
       mainEntityOfPage: url,
-      image: page.ogImage || `${SITE}/assets/images/og-default.png`,
+      image: page.ogImage || `${SITE}/assets/images/brand/og-image.png`,
       datePublished: page.date,
       dateModified: page.date
     },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      mainEntity: page.faq.map((f) => ({ "@type": "Question", name: stripTags(f.q), acceptedAnswer: { "@type": "Answer", text: stripTags(f.a) } }))
+      mainEntity: page.faq.map((f) => ({ "@type": "Question", name: stripTags(f.q), acceptedAnswer: { "@type": "Answer", text: Array.isArray(f.a) ? stripTags(f.a.join(" ").replace(/<\/li>/g, "</li> ")).replace(/\s+/g, " ").trim() : stripTags(f.a) } }))
     }
   ];
 
@@ -221,7 +263,7 @@ ${page.sources.map(([href, text]) => `          <li><a href="${href}" rel="noope
 <meta property="og:title" content="${page.title}">
 <meta property="og:description" content="${page.description}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="${page.ogImage || `${SITE}/assets/images/og-default.png`}">
+<meta property="og:image" content="${page.ogImage || `${SITE}/assets/images/brand/og-image.png`}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${page.title}">
 <meta name="twitter:description" content="${page.description}">
@@ -246,7 +288,7 @@ ${crumbs.map((b, i) => (i === crumbs.length - 1 ? `      <li>${b.name}</li>` : `
       <div class="article-body">
         <p class="eyebrow">${page.eyebrow}</p>
         <h1>${page.h1}</h1>
-        <p class="muted">${ui.updated} <time datetime="${page.date}">${new Date(page.date + "T00:00:00Z").toLocaleDateString(page.lang, { month: "long", year: "numeric", timeZone: "UTC" })}</time> &middot; <a href="/${home}about/">Arshak Nersisyan</a></p>
+        <p class="muted">${ui.updated} <time datetime="${page.date}">${new Date(page.date + "T00:00:00Z").toLocaleDateString(page.lang, { month: "long", year: "numeric", timeZone: "UTC" })}</time> &middot; <a href="/${aboutHome}about/">Arshak Nersisyan</a></p>
         <p class="lede">${page.lede}</p>
 ${page.intro ? page.intro + "\n" : ""}${page.disclosure ? `        <div class="disclosure-banner">This post contains Amazon affiliate links. We may earn a commission on qualifying purchases at no extra cost to you. See our <a href="/affiliate-disclosure/">affiliate disclosure</a>.</div>\n` : ""}${(() => { const m = NEWER_PATH.find(([k]) => page.path.includes(k)); return m ? "        " + newerNote(page.lang, ...NEWER[m[1]]) : ""; })()}
 ${hero}
@@ -262,7 +304,9 @@ ${page.shop ? shopBox(page) : ""}
         <h2 id="faq">${ui.faq}</h2>
 ${page.faq.map((f) => `        <details class="faq-item">
           <summary>${f.q}</summary>
-          <p class="faq-answer">${f.a}</p>
+${Array.isArray(f.a)
+    ? `          <div class="faq-answer">\n${f.a.map((p) => (/^<(ul|ol|table|div)/.test(p) ? `            ${p}` : `            <p>${p}</p>`)).join("\n")}\n          </div>`
+    : `          <p class="faq-answer">${f.a}</p>`}
         </details>`).join("\n")}
 ${sources}
       </div>
@@ -273,7 +317,7 @@ ${sources}
     <div class="container">
       <div class="author-box">
         <div class="author-avatar">
-          <img src="/assets/images/logo-icon.svg" alt="" width="56" height="56" loading="lazy">
+          <img src="/assets/images/brand/avatar.svg" alt="" width="56" height="56" loading="lazy">
         </div>
         <div>
           <h3>${ui.author}</h3>

@@ -5,7 +5,7 @@
  * scripts/lastmod.json keeps, per page, a fingerprint of its content and the date
  * that content last changed. scripts/build.js compares fingerprints: a page keeps
  * its date until its own title, description, text or links change. New markup,
- * header/footer edits and ?v= cache-busting do not count.
+ * header/footer edits, the author box and ?v= cache-busting do not count.
  *
  *   node scripts/lastmod.js --seed   rebuild lastmod.json from git history (one-off)
  */
@@ -20,6 +20,7 @@ const FILE = path.join(__dirname, "lastmod.json");
 function fingerprint(html) {
   const pick = (re) => (html.match(re) || [])[1] || "";
   const main = pick(/<main\b[^>]*>([\s\S]*?)<\/main>/)
+    .replace(/<div class="author-box">[\s\S]*?<\/section>/g, " ") // same bio on every page
     .replace(/<!--[\s\S]*?-->|<(script|style|svg)\b[\s\S]*?<\/\1>/g, " ");
   const links = [...main.matchAll(/<a\b[^>]*\bhref="([^"]*)"/g)].map((m) => m[1]);
   const text = main.replace(/<[^>]+>/g, " ");

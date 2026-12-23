@@ -27,6 +27,8 @@
 const fs = require("fs");
 const path = require("path");
 const crypto = require("crypto");
+const { fixPickLabels } = require("./pick-labels");
+const { applyTitleYear } = require("./title-year");
 
 const ROOT = path.resolve(__dirname, "..");
 const LAYOUT = path.join(ROOT, "layout");
@@ -70,6 +72,31 @@ function pageExists(lang, relPath) {
 
 function urlFor(lang, relPath) {
   return lang === config.defaultLang ? "/" + relPath : "/" + lang + "/" + relPath;
+}
+
+/**
+ * In-content links to a translation that doesn't exist yet (/ka/about/ before
+ * there is a Georgian About page) point straight at the English page, instead
+ * of costing a redirect hop through _redirects. Links to pages missing in
+ * every language are left alone so check-links.js still reports them.
+ */
+const LANG_LINK_RE = new RegExp(`href="/(${config.langs.filter((l) => l !== config.defaultLang).join("|")})/([^"#?]*)([#?][^"]*)?"`, "g");
+function fixMissingTranslationLinks(html) {
+  return html.replace(LANG_LINK_RE, (all, lang, relPath, rest = "") => {
+    if (relPath && !relPath.endsWith("/")) return all; // files, not pages
+    if (pageExists(lang, relPath)) return all;
+    return pageExists(config.defaultLang, relPath) ? `href="/${relPath}${rest}"` : all;
+  });
+}
+
+/**
+ * Sizing pages hold short numeric tables; class "size-chart" lets them fit a
+ * phone screen instead of scrolling sideways (see style.css).
+ */
+const SIZE_PAGE_RE = /^(?:[a-z-]+\/)?(?:shoe-size-conversion-chart|womens-to-mens-shoe-size-conversion|kids-shoe-size-chart|foot-length-to-shoe-size|guides\/eu-\d+-shoe-size-in-cm|guides\/womens-[\d-]+-in-mens-shoe-size|guides\/uk-[\d-]+-shoe-size-in-us-and-eu)\/index\.html$/;
+function markSizeTables(html, rel) {
+  if (!SIZE_PAGE_RE.test(rel.replace(/\\/g, "/"))) return html;
+  return html.replace(/<table class="compare">/g, '<table class="compare size-chart">');
 }
 
 /** Translated page if it exists, else the English one, else null (skip link). */
@@ -435,6 +462,12 @@ function build() {
       html = html.replace(regionRe(name), () => block);
     }
     html = applyHreflang(html, ctx);
+    // Product cards whose label only repeats the product name get a "what it's for" label.
+    html = fixPickLabels(html, ctx.lang);
+    html = fixMissingTranslationLinks(html);
+    // Year in titles, headings and link text follows config.titleYear.
+    html = applyTitleYear(html, config.titleYear);
+    html = markSizeTables(html, ctx.rel);
     // Cache-bust every local stylesheet/script reference outside the regions too.
     html = html.replace(
       /(href|src)="(\/assets\/[^"?]+\.(?:css|js))(?:\?v=[^"]*)?"/g,
